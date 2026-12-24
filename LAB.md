@@ -106,6 +106,7 @@
 | 62 | 更正 h54–h61 的 train() 原地变异 bug；修正后每臂 .copy() 同起点重跑 H57 | 每臂 .copy()；重跑 5-class damped EWC；λ=100 R>0 且 p<0.05 ⇒ H57 结论成立 | 本地 numpy 30 种子；p 用 math:permtest | **H62 SUPPORTED（更正后 H57 仍成立）**：修正后 λ=100 R=+0.627（30/30、p<0.00005）；与 H57 原值几乎一致（λ=10 0.521 vs 0.510；λ=3 0.326 vs 0.302）；control 精确 −0.900。**h54–h61 8 个脚本全有该 bug，其余 7 个待重跑** | `H62-PREREG.md`、`H62-ANALYSIS.md`、`h62/intervene.py`、`h62/result.json` | H63 若续：用修正 harness 重跑 h54–h56 / h58–h61 的关键结论 | |
 | 63 | 用修正 harness 重跑 2-class 核心 H54–H56（每臂 .copy()） | 原判定是否复现：clamp R≤0；homeo 无显著正；ewc λ=1 R>0 显著；damped λ 单调 R>0 显著 | 30 种子；p 用 math:permtest；隐私 scan 135 文件 0 hit | **H63 SUPPORTED（复跑一致）**：clamp R=−0.002（p=0.99，原 REFUTED 成立）；homeo λ=0.1 +0.003（p=0.055）→ REFUTED 成立；ewc λ=1 +0.185（28/30）；damped +0.194→+0.301 单调（30/30）；rehearsal +0.242 | `H63-PREREG.md`、`H63-ANALYSIS.md`、`h63/intervene.py`、`h63/result.json` | H64 若续：重跑 h58–h61（5-class 系列） | |
 | 64 | 用修正 harness 重跑 5-class 系列 H58–H61 | 对比原判定：H59 守恒、H58 机械互补、H61 净增益、H60 无头寸 | 30 种子；p 用 math:permtest；隐私 scan | **H64 SUPPORTED（复跑一致）**：H59 cyclic avgAcc ewc−ctrl −0.0052（p=0.99）；H61 rotated +0.0929（30/30、p<0.00005）；H60 dual ewc100 −0.0056（p=1.0）、reh −0.0008（p=0.93，无头寸）；H58 comb100−ewc +0.2170（30/30） | `H64-PREREG.md`、`H64-ANALYSIS.md`、`h64/intervene.py`、`h64/result.json` | H65 若续：回到新研究（扫旋转角/共享度，或换结局） | |
+| 65 | 扫旋转角 θ∈{0,30,45,60,90}：damped EWC 的 avgAcc 净增益是否中间显著>0、两端不显著（倒 U） | 存在中间角 gain 显著>0 且 θ=0,90 不显著>0 ⇒ SUPPORTED；30 种子；修正 harness；p math:permtest | 30 种子；修正 harness | **H65 SUPPORTED**：θ=30 +0.0193（28/30）、45 +0.0929（30/30，精确复现 H61）、60 +0.1514（30/30）；θ=0 −0.0031（p=0.999）、90 −0.0052（p=0.991）；峰在 60°，非对称；ctrl avgAcc 0.927→0.832→0.676→0.518→0.473 | `H65-PREREG.md`、`H65-ANALYSIS.md`、`h65/intervene.py`、`h65/result.json` | H66 若续：细扫 60–90 定位崩塌点，或换结局 | |
 
 ## 经验
 - 本轮为续研，不继承旧根 LAB 的工程线判定；只继承已落盘的 REPORT v0.4 与 research-cybernetics 证据。
@@ -196,3 +197,5 @@
 - （H63）**修正后 2-class 核心结论不变**：每臂 .copy() 重跑 H54–H56：clamp R=−0.002（p=0.99；原 +0.0126 方向仍坏/不改善）；homeo λ=0.1 +0.003（p=0.055，不显著）；ewc λ=1 +0.185（28/30）；damped +0.194→+0.301 单调（30/30）。数值略有差异但所有原判定成立。
 - （H63 防护）上传前对 135 个研究文件 `priv:scan`：0 hit（无密钥/PII/本机路径）。
 - （H64）**5-class 系列在修正 harness 下全部复现**：H59 守恒（−0.0052, p=0.99）、H61 净增益（+0.0929, 30/30）、H60 无头寸（reh −0.0008, p=0.93）、H58 机械互补（+0.217）。至此 h54–h61 的 bug 审计完成：三个重跑（H62/H63/H64）都复现原判定。
+- （H65）**净增益随共享度非单调**：旋转角 θ=0（B=A）无增益、30° +0.019、45° +0.093（精确复现 H61）、60° +0.151 峰、90°（标签置换→守恒）回到 −0.005；ctrl avgAcc 随 θ 0.927→0.473。中间角 EWC 净增益显著、两端不显著（峰在 60°，非对称倒 U）。
+- （H65 方法）首跑漏 ×3 缩放（θ=0 没到天花板、45 不复现 H61）→ 以「θ=45 复现 H61」作 harness 校验，修正后数字精确一致（0.09288）。
