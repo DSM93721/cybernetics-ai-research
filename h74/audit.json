@@ -1,0 +1,23 @@
+{
+  "permutation_tests": {
+    "context_gain_bit": {"mean": 0.004883333333, "p": "<0.00005", "n_pos": 28, "n": 30, "alternative": "greater"},
+    "context_gain_head": {"mean": 0.4533, "p": "<0.00005", "n_pos": 30, "n": 30, "alternative": "greater"},
+    "ewc_gain_none": {"mean": -0.005183333333, "p": 0.9902, "n_pos": 11, "n": 30, "alternative": "greater"},
+    "ewc_gain_bit": {"mean": 0.028866666667, "p": "<0.00005", "n_pos": 27, "n": 30, "alternative": "greater"},
+    "ewc_gain_head": {"mean": -0.005633333333, "p": 1.0, "n_pos": 5, "n": 30, "alternative": "greater"},
+    "bit_correct_minus_wrong_context_ctrl": {"mean": 0.0134, "p": "<0.00005", "n_pos": 28, "n": 30, "alternative": "greater"},
+    "bit_correct_minus_wrong_context_ewc": {"mean": 0.08445, "p": "<0.00005", "n_pos": 29, "n": 30, "alternative": "greater"}
+  },
+  "permutation_P": 20000,
+  "reproduction_anchors": {
+    "none_ctrl": 0.47253333333333336,
+    "none_ewc": 0.46735,
+    "h64_cyclic_ewc": 0.46735,
+    "head_ctrl": 0.9258333333333332,
+    "head_ewc": 0.9202,
+    "h64_dual_ewc100": 0.9202,
+    "accA_before_none": 0.9208666666666667,
+    "accA_before_head": 0.9208666666666667,
+    "note": "H60's pre-fix head EWC 0.9176166667 is stale; H64 corrected dual ewc100 is 0.9202."
+  }
+}
