@@ -4,7 +4,7 @@
 
 ## 目标
 
-按 H84 预注册固定 θ=60°、N_A=100 与 ind200 Fisher，交叉 B 样本量 N_B∈{5,100} 与 B 训练步数 T_B∈{50,300,600}，检验 B 侧效应来自暴露时长还是样本量；附证据并同步 GitHub。
+按 H87 预注册修复 control 准确率匹配：固定 θ=60°、N_A=100、ind200 Fisher，N_B=5 长训(lr=.1,600步) 对比 N_B=100 以 lr=.01、burn-in 100步自适应早停到同验证 avgAcc；检验匹配总 C 后样本量效应是否仍在；附证据并同步 GitHub。
 
 ## 循环
 
@@ -126,8 +126,13 @@
 | 82 | 把 A100 早停到与 A5 相同 A_before 后，净增益会否回落到 A5？ | θ60、N_B=100、ind200 Fisher；H82a G(early)−G(full)≤−.04 显著；H82b abs(G(early)−G(A5))≤.03 且不显著>0；操纵 abs(A_before early−A5)≤.03 | 20 seeds（240–259）、3 A 条件（A5 300步、A100 12步、A100 300步）、180 次训练 | **H82 不确认（操纵失败）**：A_before A5 .7477、early .6914（差 −.05635 >.03）、full .9210。G .0645/.0523/.1538；H82a −.10155（20/20、p<.00005）方向支持，H82b 差 −.0122（p=.9845）界内，但 early 未匹配 A_before | `H82-PREREG.md`、`H82-ANALYSIS.md`、`h82/intervene.py`、`h82/result.json`、`h82/audit.json` | 不确认；H83 用验证集自适应早停重做 | |
 | 83 | 用验证集自适应早停严格匹配 A_before 后，gain 是否随 A_before 走？ | θ60、N_B=100、ind200 Fisher；操纵 abs(A_before early−A5)≤.03 且 full−A5≥.08；H83a G(early)−G(full)≤−.04 显著；H83b abs(G(early)−G(A5))≤.03 且不显著>0 | 20 新 seeds（260–279）、A5、A100 早停（验证 500/类、stop 均值16）、A100 满训；180 次训练 | **H83 SUPPORTED**：A_before .7490/.7575/.9186（early−A5 +.0085，full−A5 +.1696）；G .0762/.0811/.1583。early−full −.07715（20/20、p<.00005）；early−A5 +.0049（p=.1076，界内） | `H83-PREREG.md`、`H83-ANALYSIS.md`、`h83/intervene.py`、`h83/result.json`、`h83/audit.json` | H84：固定 N_A=100/ind200 Fisher，操纵 B 学习强度或匹配 C，拆 B 侧；不改插件 | |
 | 84 | B 侧效应来自 B 训练更久（更多遗忘）还是 B 样本量？ | θ60、N_A=100、ind200 Fisher；H84a N_B100: G(600)−G(50)≥.03；H84b T600: G(N_B100)−G(N_B5)≥.08；H84c T300: 同样差≥.08；均 p<.05 | 20 新 seeds（300–319）、N_B∈{5,100}×T_B∈{50,300,600}、260 次训练 | **H84 SUPPORTED**：N_B100 G .0920/.1522/.1569（T=50/300/600）；N_B5 G −.0044/.0152/.0235。H84a +.0649、H84b +.1334、H84c +.1370（全 20/20、p<.00005）；ctrl100 50−600 +.0648（20/20）。EWC 在 N_B100 恒 .665，时长效应主要移 baseline | `H84-PREREG.md`、`H84-ANALYSIS.md`、`h84/intervene.py`、`h84/result.json`、`h84/audit.json` | H85：匹配 ctrl C/遗忘深度比较 N_B；不改插件 | |
+| 85 | 匹配 control 准确率后，N_B 样本量效应是否仍在？ | θ60、N_A100、ind200 Fisher；NB5 T600 lr.1 ref；NB100 lr.1 逐步早停到 ref 的验证 avgAcc；H85a G差≥.03 显著；H85b abs≤.03 且不显著正 | 20 seeds（400–419）、5 次训练/seed | **H85 不确认（字面 H85b 成立但匹配无效）**：G differ −.00465（p=.716），C diff −.02165，均值界过；但 14/20 个 seed T_B*=1，只训一步就“达到”目标，EWC 未训练；仅均值界抓不住。 | `H85-PREREG.md`、`H85-ANALYSIS.md`、`h85/intervene.py`、`h85/result.json`、`h85/audit.json` | 不纳入确认；H86 lr.01 重做并加 per-seed 界 |
+| 86 | lr=.01 能否让 N_B100 的早停匹配更细？ | 同 H85，但 match B lr=.01；操纵：abs mean C diff≤.02 且所有 T_B*≥50、均值≥150 | 20 新 seeds（420–439） | **H86 不确认（操纵失败）**：ctrl diff −.028 超界；17/20 T_B*=5，其余575/655/705；G diff −.0146。仍停在第5步的瞬时崩塌，lr小也避开不了；需 burn-in。 | `H86-PREREG.md`、`H86-ANALYSIS.md`、`h86/intervene.py`、`h86/result.json`、`h86/audit.json` | H87 burn-in 100后匹配 |
+| 87 | burn-in 100 后匹配总 ctrl avgAcc，N_B 样本量效应是否仍在？ | 同 H86 但只在 step≥100 后检查；操纵 abs mean C diff≤.02、所有 T_B*≥100、mean≥150；H87a Gdiff≥.03 p<.05；H87b abs≤.03 且不显著正 | 20 新 seeds（440–459）、20×5=100 次训练；ref NB5 lr.1 600步；match NB100 lr.01 | **H87a SUPPORTED（H87b 不成立）**：ref C .61065/E .63965/G .0290；match C .60843/E .67225/G .0638；C diff −.00223，T_B* 190–730（均389.5）；G diff +.0348（19/20、p<.00005）> .03。匹配总 C 后仍有 +3.48pp 样本量效应；但 match 用 lr.01，非纯 N_B 因果 | `H87-PREREG.md`、`H87-ANALYSIS.md`、`h87/intervene.py`、`h87/result.json`、`h87/audit.json` | 下一步匹配 acc_A/acc_B 组成或做纯 N_B 固定 lr；不改插件 | |
 
 ## 经验
+- H85/H86 方法教训：验证准确率轨迹非单调时，“首次 ≤ 目标”的早停会停在第一步暂时崩塌；lr=.1 的 14/20、lr=.01 的 17/20 个 seed 都停≤5步。必须 burn-in 并报告逐 seed 停机分布，不能只看均值界。
+- H87：burn-in 后 N_B100（lr=.01,~390步）与 N_B5（lr=.1,600步）的 ctrl 准确率匹配到 .608 vs .611，但 G 仍 +.0638 vs .0290（差 +3.48pp，19/20、p<.00005）。N_B 有不由总 ctrl C 解释的贡献；但优化路径 lr/步数也变，且总 C 未匹配 A/B 组成。
 - H84：B 侧有两个成分。N_B=100 时 B 训练 50→600 步，ctrl 从 .573 降到 .508、EWC 恒 .665，G 从 .092 升到 .157（+6.49pp，20/20、p<.00005）；这是 baseline 移动。T=600 时 N_B100 比 5 的 G 高 +13.34pp（20/20），小样本长训仍追不上：样本量本身也重要。
 - H84：EWC 输出在 N_B=100 几乎不随 B 步数变（.6650/.6652/.6652），G 的变化主要由 ctrl 遗忘驱动；EWC 仍让 acc_B 低于 ctrl（如 .486 vs .850），不能宣称双项都优于 ctrl。 
 - H83：A 侧 gain 随 A 学到的状态走。固定 Fisher 与 B 预算，A_before .749/.758/.919 时 G=+.076/.081/.158；早停到 A5 水平的 N_A=100 与 A5 几乎同 gain，满训才跳到 .158（early−full −7.7pp，20/20、p<.00005）。 

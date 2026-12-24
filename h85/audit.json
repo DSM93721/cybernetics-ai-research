@@ -1,0 +1,9 @@
+{
+  "permutation_P": 20000,
+  "seeds": "400..419",
+  "stops": [1, 1, 1, 46, 1, 73, 1, 1, 1, 1, 1, 134, 1, 1, 1, 60, 34, 1, 40, 1],
+  "n_stop1": 14,
+  "G_match_minus_ref": {"mean": -0.00465, "greater_p": 0.71605, "n_pos": 9, "n": 20},
+  "C_match_minus_ref_mean": -0.02165,
+  "note": "literal H85b holds but matching is invalid (14/20 one-step)."
+}
