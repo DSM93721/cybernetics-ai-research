@@ -4,7 +4,7 @@
 
 ## 目标
 
-按 H88 预注册匹配 ctrl 的 **acc_A**：固定 θ=60°、N_A=100、ind200 Fisher，N_B=5（lr=.1,600步）对比 N_B=100（lr=.01,burn-in100,早停到同 A 验证准确率），检验 H87 的正样本量效应是否由 A/B 组成解释；附证据并同步 GitHub。
+在 H88 已对齐 ctrl acc_A 的基础上，固定同一 B 学习率（lr=.01）再对齐 ctrl 的 **acc_A≈.60**，比较 N_B=5 与 N_B=100 的 EWC 净增益，检验 H88 的负结果是否由 lr=.1/.01 混淆造成；附证据并同步 GitHub。
 
 ## 循环
 
@@ -130,8 +130,11 @@
 | 86 | lr=.01 能否让 N_B100 的早停匹配更细？ | 同 H85，但 match B lr=.01；操纵：abs mean C diff≤.02 且所有 T_B*≥50、均值≥150 | 20 新 seeds（420–439） | **H86 不确认（操纵失败）**：ctrl diff −.028 超界；17/20 T_B*=5，其余575/655/705；G diff −.0146。仍停在第5步的瞬时崩塌，lr小也避开不了；需 burn-in。 | `H86-PREREG.md`、`H86-ANALYSIS.md`、`h86/intervene.py`、`h86/result.json`、`h86/audit.json` | H87 burn-in 100后匹配 |
 | 87 | burn-in 100 后匹配总 ctrl avgAcc，N_B 样本量效应是否仍在？ | 同 H86 但只在 step≥100 后检查；操纵 abs mean C diff≤.02、所有 T_B*≥100、mean≥150；H87a Gdiff≥.03 p<.05；H87b abs≤.03 且不显著正 | 20 新 seeds（440–459）、20×5=100 次训练；ref NB5 lr.1 600步；match NB100 lr.01 | **H87a SUPPORTED（H87b 不成立）**：ref C .61065/E .63965/G .0290；match C .60843/E .67225/G .0638；C diff −.00223，T_B* 190–730（均389.5）；G diff +.0348（19/20、p<.00005）> .03。匹配总 C 后仍有 +3.48pp 样本量效应；但 match 用 lr.01，非纯 N_B 因果 | `H87-PREREG.md`、`H87-ANALYSIS.md`、`h87/intervene.py`、`h87/result.json`、`h87/audit.json` | 下一步匹配 acc_A/acc_B 组成或做纯 N_B 固定 lr；不改插件 | |
 | 88 | H87 的 +3.48pp 是样本量本身，还是 A/B 组成？ | θ60、N_A100、ind200 Fisher；ref NB5 lr.1 600步；match NB100 lr.01 burn-in100，早停到同 A 验证准确率；操纵 abs ctrlA diff≤.02、T*≥100、mean≥150；H88a Gdiff≥.03 p<.05；H88b abs≤.03 且不显著正 | 20 新 seeds（460–479）、每 seed 5 次训练；记录 accA/accB 分项 | **H88b SUPPORTED、H88a 不成立**：ctrl A .6006 vs .5979（差 −.00275）；G .0154 vs .00455（match−ref −.01088，p=.9962）；ctrl B .634 vs .721、ctrl avg .617 vs .659、EWC A .867 vs .849、EWC B .398 vs .480。匹配 acc_A 后正向 N_B 优势消失，甚至略低 | `H88-PREREG.md`、`H88-ANALYSIS.md`、`h88/intervene.py`、`h88/result.json`、`h88/audit.json` | H89 综合而非盲目再加匹配；不改插件 | |
+| 89 | H88 的样本量优势消失，是否因两组使用不同 lr（.1 vs .01）？ | θ60、N_A100、ind200 Fisher、两臂均 lr=.01、burn-in 100；两臂都早停到 ctrl A 验证准确率首次 ≤.60；操纵 abs mean ctrlA diff≤.02、各 T≥100；H89a G(NB100−NB5)≥.03 且 greater p<.05；H89b abs≤.03 且 p≥.05 | 20 新 seeds（480–499）、每 seed 5 次训练；仅用 560–562 校准可达性，不计证据；记录 A/B 分项 | **H89b SUPPORTED、H89a 不成立**：同 lr=.01 后 NB5/NB100 ctrl A=.6109/.5974（差−.01345），G=.0141/.0068，差−.00725（5/20 正、p=.97905）；ctrl B .637/.725、EWC B .416/.484；NB100 的 B 侧 EWC 代价更大抵消。3/20 NB5 在8000步截尾，敏感性扩至16000后差−.00858、方向不变 | `H89-PREREG.md`、`H89-ANALYSIS.md`、`h89/intervene.py`、`h89/result.json`、`h89/audit.json`、`h89/sensitivity-extend.json` | lr 不是 H88 负结果的原因；同 lr 匹配 A 后 NB100 仍无净增益优势；不改插件，继续拆 A/B 代价 | |
 
 ## 经验
+- H89：固定两臂同 lr=.01 并均值匹配 ctrl A（.611 vs .597）后，NB100 的 G 仍低 .73pp（p=.97905）；H88 的负结果不是 lr=.1/.01 混淆。NB100 的 ctrl B 高 8.85pp，但 EWC 对 B 的代价也更大（ΔB −.221→−.241），净优势消失。控制学习率只能排除一条竞争解释，不能把不同 N_B 的停机/路径差异变成纯因果。
+- H89 方法：实验脚本若跨臂复用全局学习率，必须在每臂前断言其值；首跑在循环里误把 c.LR 重置为 .1，结果与预注册不符、已作废归档。预注册与代码常量都要跑后对账（T=100 的异常批量早停是信号）。
 - H88：把 ctrl acc_A 对齐到 .601 vs .598 后，NB100 的 G 反而低 1.09pp（p=.9962）；NB100 的 ctrl_B 高 8.8pp、EWC_A 低 1.8pp。H87 的 +3.48pp 是“超出总 C 但由 A/B 组成解释”，不是独立于 A 保留的样本量效应。
 - H88/H87 方法轴：匹配总 avgAcc 会留下 A/B 组成差异；要看分项。一个“匹配后仍有差异”的结论，通常下一步必须匹配到竞争性分项（A/B、组成），否则差异可能是未匹配的组成。
 - H85/H86 方法教训：验证准确率轨迹非单调时，“首次 ≤ 目标”的早停会停在第一步暂时崩塌；lr=.1 的 14/20、lr=.01 的 17/20 个 seed 都停≤5步。必须 burn-in 并报告逐 seed 停机分布，不能只看均值界。

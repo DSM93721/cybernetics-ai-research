@@ -1,0 +1,29 @@
+{
+  "permutation_P": 20000,
+  "seeds": "480..499",
+  "lr": 0.01,
+  "target_ctrl_A_val": 0.60,
+  "burn_in": 100,
+  "max_steps": 8000,
+  "T_B_nb5": [4075, 1975, 5695, 2140, 3265, 1420, 8000, 2140, 1585, 8000, 2795, 490, 870, 8000, 3845, 650, 1445, 3790, 625, 600],
+  "T_B_nb100": [205, 195, 180, 180, 175, 160, 230, 180, 185, 220, 185, 185, 190, 215, 170, 180, 220, 185, 170, 200],
+  "censored_nb5": [486, 489, 493],
+  "mean_T_B_nb5": 3070.25,
+  "mean_T_B_nb100": 190.5,
+  "ctrlA_nb100_minus_nb5_mean": -0.01345,
+  "ctrlB_nb100_minus_nb5_mean": 0.0885,
+  "G_nb100_minus_nb5": {"mean": -0.00725, "median": -0.0095, "min": -0.033, "max": 0.0225, "n_pos": 5, "n_neg": 15, "p_greater": 0.97905, "n": 20},
+  "means": {
+    "nb5": {"ctrl_A": 0.61085, "ctrl_B": 0.63655, "ctrl": 0.6237, "ewc_A": 0.86, "ewc_B": 0.41555, "ewc": 0.637775, "G": 0.014075},
+    "nb100": {"ctrl_A": 0.5974, "ctrl_B": 0.72505, "ctrl": 0.661225, "ewc_A": 0.85205, "ewc_B": 0.48405, "ewc": 0.66805, "G": 0.006825}
+  },
+  "decomposition": {
+    "deltaA_nb5": 0.24915,
+    "deltaA_nb100": 0.25465,
+    "deltaB_nb5": -0.221,
+    "deltaB_nb100": -0.241,
+    "net_half_deltaA_plus_deltaB_nb5": 0.014075,
+    "net_half_deltaA_plus_deltaB_nb100": 0.006825
+  },
+  "invalid_run_archived": "INVALID-result-lr-reset.json; harness reset c.LR to 0.1 before arms, violating prereg lr=.01; excluded"
+}
