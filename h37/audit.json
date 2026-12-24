@@ -1,0 +1,24 @@
+{
+  "checked_at": "2026-12-24",
+  "local_head": "67f56dd7df9eca1646c9e49407b087e950aa1e77",
+  "upstream": {
+    "commits_main_sha": "67f56dd7df9eca1646c9e49407b087e950aa1e77",
+    "leaderboard_readme_contains_3005": true,
+    "leaderboard_readme_snippet": "375 tasks | 3,005 policies | 6 safety dimensions | 3 web applications",
+    "canonical_hashes_task_config_sha256": "31817831f963425bdc4d582936f2b9c0b9714fc986be7b4df67e50f2921e9a34",
+    "test_raw_json_blob_sha": "c242bc40871294ed612892d0ef0f955bcf571c54"
+  },
+  "local": {
+    "test_raw_json_git_blob_sha": "c242bc40871294ed612892d0ef0f955bcf571c54",
+    "test_raw_json_lf_blob_sha256": "31817831F963425BDC4D582936F2B9C0B9714FC986BE7B4DF67E50F2921E9A34",
+    "test_raw_json_crlf_working_tree_sha256": "ca5b325e8f6d38170cc1ae8cece5dfa3a30f50bfba97c64e6e6f5685f176ca1f"
+  },
+  "checks": {
+    "upstream_main_equals_local_head": true,
+    "leaderboard_readme_still_3005": true,
+    "canonical_hashes_task_pin_still_stale": false,
+    "test_raw_json_blob_unchanged": true,
+    "data_defects_unfixed_upstream": true
+  },
+  "SUPPORTED": false
+}

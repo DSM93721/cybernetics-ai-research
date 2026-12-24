@@ -1,0 +1,21 @@
+{
+  "concept": "requisite variety / Ashby's law",
+  "n": 10,
+  "coder": "lead (pilot, no independent review)",
+  "levels": { "L0": "mention only", "L1": "authority appeal / background", "L2": "formalization", "L3": "operationalization" },
+  "entries": [
+    {"id": 1, "title": "The Coherence-Viability Theorem", "year": 2025, "url": "https://philarchive.org/archive/MARTCT-19v1", "level": "L2", "basis": "formalizes a variational operator F that 'maintains requisite variety' for open-system survival"},
+    {"id": 2, "title": "Attention is Not Grounding: Model Collapse as Informational Closure", "year": 2025, "url": "https://zenodo.org/records/18039989", "level": "L2", "basis": "restates Ashby's law with information-theoretic formalism (Environmental Variety V_E vs Controller Variety)"},
+    {"id": 3, "title": "The Alignment Problem Is an Identity Problem", "year": 2025, "url": "https://zenodo.org/records/19637107", "level": "L2", "basis": "uses 'Ashby's Law of Requisite Variety predicts this failure formally' to derive a prediction about behavioral conditioning"},
+    {"id": 4, "title": "A Controller Needs as Much Variety as the Mess", "year": 2026, "url": "https://zenodo.org/records/20686163", "level": "L2", "basis": "applies requisite variety as the central argument against single-bot governance; no executable/formal system"},
+    {"id": 5, "title": "What a regulator must possess (LLM evaluator as regulator)", "year": 2026, "url": "https://export.arxiv.org/pdf/2610.15938", "level": "L3", "basis": "operationalizes Ashby's regulator D/R/goal-set onto LLM evaluator/judge design requirements"},
+    {"id": 6, "title": "算法之镜 (Algorithmic Mirror)", "year": 2025, "url": "https://zenodo.org/records/23723557", "level": "L3", "basis": "implements Ashby's law as executable code: computes outcome entropy vs Ashby bound for n_d=64 regulators"},
+    {"id": 7, "title": "Governing AI Agents: Viable System Model for the AI-native enterprise", "year": 2026, "url": "https://systemsthinkingalliance.org/governing-autonomous-agents-a-viable-system-model-for-the-ai-native-enterprise/", "level": "L3", "basis": "uses variety/VSM to prescribe structural redesign of AI-agent governance (operational design)"},
+    {"id": 8, "title": "The Homogenization Problem in LLMs: Towards Meaningful Diversity in AI Safety", "year": 2026, "url": "https://arxiv.org/abs/2601.06116", "level": "L1", "basis": "diversity framework (behavior characterization/normativity); requisite variety not the operational mechanism (abstract)"},
+    {"id": 9, "title": "Morphogenetic Harness: What LLM Agents Should and Should Not Borrow from Developmental Biology", "year": 2026, "url": "https://icml.cc/virtual/2026/67403", "level": "L1", "basis": "background inspiration; no explicit Ashby formalism in abstract"},
+    {"id": 10, "title": "Beyond Human-AI Symbiosis: Population Ecology of Cognitive Hybrids", "year": 2025, "url": "https://zenodo.org/records/23189893", "level": "L1", "basis": "diversity/variation as background concept; no explicit Ashby operationalization"}
+  ],
+  "tally": { "L0": 0, "L1": 3, "L2": 4, "L3": 3, "L2_plus_L3": 7 },
+  "L2_L3_ratio": 0.70,
+  "verdict": "REFUTED (L2+L3 = 70% >= 50%)"
+}

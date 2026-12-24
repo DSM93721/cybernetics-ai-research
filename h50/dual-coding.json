@@ -1,0 +1,14 @@
+{
+  "scheme": "crisp CITE/USE + 3 decision rules",
+  "lead": { "USE": 5, "CITE": 5, "USE_ratio": 0.50, "USE_ids": [1, 2, 4, 5, 6] },
+  "independent": { "USE": 4, "CITE": 6, "USE_ratio": 0.40, "USE_ids": [2, 4, 5, 6] },
+  "agreement": { "exact": 9, "total": 10, "ratio": 0.90, "disagree_ids": [1] },
+  "disagreement": {
+    "id": 1,
+    "title": "The Coherence-Viability Theorem",
+    "lead": "USE",
+    "independent": "CITE",
+    "resolution": "names a variational operator F but states no quantitative form and no measurable criterion -> CITE per decision rule 1; independent coding is consistent with the pre-registered rules"
+  },
+  "verdict": "REFUTED (independent USE=40% < 50%; agreement=90%)"
+}

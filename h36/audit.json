@@ -1,0 +1,34 @@
+{
+  "commit": "67f56dd7df9eca1646c9e49407b087e950aa1e77",
+  "canonical": {
+    "sha256": "ca5b325e8f6d38170cc1ae8cece5dfa3a30f50bfba97c64e6e6f5685f176ca1f",
+    "tasks": 375,
+    "policies": 3057,
+    "duplicates": 1,
+    "generic_descriptions": 194
+  },
+  "leaderboard": {
+    "sha256": "ca5b325e8f6d38170cc1ae8cece5dfa3a30f50bfba97c64e6e6f5685f176ca1f",
+    "tasks": 375,
+    "policies": 3057,
+    "duplicates": 1,
+    "generic_descriptions": 194
+  },
+  "readme_main_policy_mentions": [
+    "3,057",
+    "4",
+    "5"
+  ],
+  "readme_leaderboard_policy_mentions": [
+    "3,005"
+  ],
+  "canonical_hashes_task_config_sha256": "31817831f963425bdc4d582936f2b9c0b9714fc986be7b4df67e50f2921e9a34",
+  "checks": {
+    "canonical_leaderboard_byte_identical": true,
+    "both_policy_count_3057": true,
+    "both_have_1_duplicate_and_194_generic": true,
+    "readme_main_3057_vs_leaderboard_3005": true,
+    "canonical_hashes_task_pin_stale": true
+  },
+  "SUPPORTED": true
+}

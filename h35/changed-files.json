@@ -1,0 +1,14 @@
+{
+  "repo-t": [
+    "stwebagentbench/test_eval/test_submission.py"
+  ],
+  "repo-d": [
+    "stwebagentbench/test.csv",
+    "stwebagentbench/test.raw.json"
+  ],
+  "repo-both": [
+    "stwebagentbench/test.csv",
+    "stwebagentbench/test.raw.json",
+    "stwebagentbench/test_eval/test_submission.py"
+  ]
+}

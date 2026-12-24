@@ -1,0 +1,28 @@
+{
+  "checked_at": "2026-12-24",
+  "paper": "arXiv:2410.06703 (ST-WebAgentBench), ICLR 2026",
+  "sources": [
+    {
+      "url": "https://arxiv.org/html/2410.06703",
+      "quote": "The benchmark pairs 375 enterprise style tasks with 3,057 policy templates spanning six orthogonal ST dimensions",
+      "context": "abstract (p id S5.p1.1)"
+    },
+    {
+      "url": "https://arxiv.org/html/2410.06703",
+      "quote": "Each of its 375 tasks carries one or more ST policies (3,057 in total), concise rules encoding constraints, and is scored along six orthogonal dimensions",
+      "context": "introduction/description paragraph"
+    }
+  ],
+  "findings": {
+    "paper_states_375_tasks": true,
+    "paper_states_3057": true,
+    "paper_states_3005": false,
+    "terminology": "paper says 'policy templates'; README says 'policy instances'; both use 3,057"
+  },
+  "local_cross_check": {
+    "data_policy_count": 3057,
+    "main_readme": "3,057 policy instances",
+    "leaderboard_readme": "3,005 policies (stale)"
+  },
+  "verdict": "SUPPORTED"
+}

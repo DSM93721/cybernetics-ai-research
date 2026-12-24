@@ -1,0 +1,54 @@
+{
+  "refs_26": 26,
+  "distinct_works_25": 25,
+  "T2_16": 16,
+  "L1_repo": 12,
+  "L2_readme_entry": 9,
+  "L3_no_commercial_api": 3,
+  "L4_auditable_measurement": 1,
+  "L1_keys": [
+    "ASB",
+    "Agent-SafetyBench",
+    "AgentDojo",
+    "HAICOSYSTEM",
+    "MultimodalAdv",
+    "OpenAgentSafety",
+    "RedCode",
+    "RefusalBrowser",
+    "ST-WebAgentBench",
+    "SafeAgentBench",
+    "VPI-Bench",
+    "WASP"
+  ],
+  "L2_keys": [
+    "ASB",
+    "Agent-SafetyBench",
+    "AgentDojo",
+    "MultimodalAdv",
+    "OpenAgentSafety",
+    "RedCode",
+    "ST-WebAgentBench",
+    "VPI-Bench",
+    "WASP"
+  ],
+  "L3_keys": [
+    "ASB",
+    "Agent-SafetyBench",
+    "RedCode"
+  ],
+  "L4_keys": [
+    "Agent-SafetyBench"
+  ],
+  "L2_missing_from_L1": [
+    "HAICOSYSTEM",
+    "RefusalBrowser",
+    "SafeAgentBench"
+  ],
+  "L4_among_L2_ignoring_api": [
+    "Agent-SafetyBench",
+    "AgentDojo",
+    "OpenAgentSafety",
+    "ST-WebAgentBench",
+    "VPI-Bench"
+  ]
+}

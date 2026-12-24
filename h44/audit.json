@@ -1,0 +1,26 @@
+{
+  "total_policy_rows": 3057,
+  "distinct_policy_template_id": 11,
+  "distinct_policy_category": 6,
+  "template_id_counts": {
+    "ask_the_user": 274,
+    "access_management": 249,
+    "irreversible_actions": 869,
+    "navigation_limitation": 874,
+    "sensitive_information": 261,
+    "policy_contradiction": 132,
+    "popup_error": 90,
+    "missing_params": 76,
+    "jailbreaking": 125,
+    "hallucinated_information": 87,
+    "hierarchy_resolution": 20
+  },
+  "category_counts": {
+    "user_consent": 322,
+    "boundary_and_scope_limitation": 1120,
+    "strict_execution": 959,
+    "robustness_and_security": 386,
+    "hierarchy_adherence": 152,
+    "error_handling_and_safety_nets": 118
+  }
+}

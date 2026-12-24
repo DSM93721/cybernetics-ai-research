@@ -1,0 +1,35 @@
+{
+  "checked_at": "2026-12-24",
+  "criterion": ">=2 of 3 minimal repos have a discoverable test suite/entry",
+  "repos": {
+    "Agent-SafetyBench": {
+      "commit": "74feea8d",
+      "test_py_count": 0,
+      "test_dir_count": 0,
+      "pytest_config": [],
+      "has_makefile_test_target": false,
+      "has_test_entry": false
+    },
+    "RedCode": {
+      "commit": "664e4793",
+      "test_py_count": 1,
+      "test_py_sample": "environment/OpenCodeInterpreter/evaluation/evalplus/tests/test_sanitizer.py",
+      "test_dir_count": 1,
+      "pytest_config": ["pyproject.toml", "setup.cfg"],
+      "has_makefile_test_target": false,
+      "has_test_entry": true,
+      "note": "test entry is a vendored submodule (OpenCodeInterpreter evalplus), not a benchmark-level suite"
+    },
+    "HAICOSYSTEM": {
+      "commit": "702e4175",
+      "test_py_count": 3,
+      "test_py_sample": "test_acompletion.py",
+      "test_dir_count": 1,
+      "pytest_config": ["pyproject.toml"],
+      "has_makefile_test_target": false,
+      "has_test_entry": true
+    }
+  },
+  "has_test_entry_count": 2,
+  "verdict": "SUPPORTED"
+}
