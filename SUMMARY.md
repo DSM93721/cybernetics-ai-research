@@ -1,0 +1,35 @@
+# 关键结论摘要 (Summary)
+
+一条证伪循环研究的最终结论，覆盖「早期控制论概念在当代 AI 中怎样被真正使用」。所有结论为**样本内/方向性**，非普适。
+
+## 1. 引用 vs 使用：深度因概念而异，差异很大
+
+| 概念 | 采样框 | 形式化/操作化占比 |
+|---|---|---|
+| Good Regulator Theorem（GRT） | 引文框 | ~16%（多为权威背书） |
+| requisite variety（Ashby） | 主题框 | 40% |
+| homeostasis | 主题框 | 80% |
+
+**方向性排序**：GRT < requisite variety < homeostasis。多数控制论概念仍以「引用」为主，但「被实质使用」的程度可从几乎无（GRT）到广泛（homeostasis）。
+
+> 方法警示：主题检索偏向「使用」论文，引文采样偏向「背书」论文；三者口径不一，排序仅方向性。做实需统一引文采样框。证据：`h50/dual-coding.json`、`h51/coding.json`。
+
+## 2. 可寻址性 ≠ 实际运作（三域均非正关联）
+
+| 域 | 可寻址代理 → 运作代理 | 关联 |
+|---|---|---|
+| 机构制度史 | G2a 控制者变更 → reorient/terminate | RD 0，Fisher p=1.00 |
+| 开源评测仓库 | Organization 归属 → 2026 有 push | RD −0.0303，p=1.00 |
+| benchmark | 可审计阶梯/数据完整度 → 测试全绿 | ST 数据最完整却 3 失败；唯一 L4 无测试 |
+
+**结论**：可寻址/可审计/归属不能预测实际运作；可能是必要但不充分。证据：`H9-ANALYSIS.md`、`H13-ANALYSIS.md`、`h34/pytest.log`、`h42/inventory.json`。
+
+## 3. benchmark 可复现性（ST-WebAgentBench 案例）
+
+- 发布口径锁定：**375 tasks / 3,057 policy instances**（论文 v7、数据、主 README 三方一致；去重模板仅 11 种）。
+- 补装 pytest 后测试：`3 failed / 345 passed / 1 skipped`；根因 3 个可操作点（194 generic、task 281 重复、rate-limit 日期过期），另 leaderboard README 误写 3,005。
+- 「可审计」≠「可复现」；上游待修清单见 `UPSTREAM-FIXLIST.md`。证据：`h38/audit.json`、`h44/audit.json`、`h34/pytest.log`。
+
+---
+
+**怎么复现**：读 `REPORT.md`（完整叙事）与 `LAB.md`（51 轮账本）；各轮证据在 `h*/`。由 DSH 证伪循环代理维护。
