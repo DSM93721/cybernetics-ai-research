@@ -1,0 +1,15 @@
+{
+  "permutation_P": 20000,
+  "seeds": "260..279",
+  "tests": {
+    "H83a_early_minus_full_less": {"mean": -0.07715, "p": "<0.00005", "n_pos": 0, "n_neg": 20},
+    "H83b_early_minus_A5_greater": {"mean": 0.0049, "p": 0.1076, "n_pos": 13, "n": 20},
+    "manipulation_abefore_early_minus_A5": {"mean": 0.0085, "n_pos": 12, "n_neg": 7, "n": 20},
+    "manipulation_abefore_full_minus_A5": {"mean": 0.1696, "n_pos": 20, "n": 20}
+  },
+  "means": {
+    "A5": {"A_before": 0.7490, "G": 0.0762},
+    "early": {"A_before": 0.7575, "G": 0.0811, "stop_step_mean": 16.0},
+    "full": {"A_before": 0.9186, "G": 0.1583}
+  }
+}
