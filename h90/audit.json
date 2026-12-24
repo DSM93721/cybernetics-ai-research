@@ -1,0 +1,35 @@
+{
+  "permutation_P": 20000,
+  "seeds": "500..519",
+  "lr": 0.01,
+  "target_ctrl_A_val": 0.60,
+  "burn_in": 100,
+  "max_steps": 8000,
+  "lambdas": [3, 10, 30, 100, 300],
+  "T_B_nb5": [1285, 6640, 6630, 1225, 1070, 620, 8000, 995, 2250, 2945, 240, 2615, 1510, 1480, 8000, 820, 8000, 850, 455, 3895],
+  "T_B_nb100": [195, 190, 205, 170, 170, 170, 190, 180, 190, 205, 175, 190, 175, 180, 200, 165, 205, 190, 200, 225],
+  "censored_nb5": [506, 514, 516],
+  "mean_T_B_nb5": 2976.25,
+  "mean_T_B_nb100": 188.5,
+  "ctrlA_nb100_minus_nb5_mean": -0.01385,
+  "ctrlB_nb100_minus_nb5_mean": 0.09195,
+  "G_nb100_lam30_minus_lam100": {"mean": 0.0007, "sd": 0.00138653, "n_pos": 11, "n_zero": 3, "p_greater": 0.02445},
+  "G_nb100_lam3_minus_lam100_exploratory": {"mean": 0.00875, "n_pos": 20, "p_greater": "<0.00005"},
+  "G_nb100_minus_nb5_lam100": {"mean": -0.011375, "sd": 0.0157836, "n_pos": 5, "p_greater": 0.9964},
+  "G_nb100_minus_nb5_lam3": {"mean": -0.004175, "sd": 0.01744081, "n_pos": 6, "p_greater": 0.8416},
+  "means": {
+    "nb5": {
+      "ctrl_A": 0.60755, "ctrl_B": 0.63745, "ctrl": 0.6225,
+      "G_by_lambda": {"3": 0.017875, "10": 0.016975, "30": 0.016175, "100": 0.016325, "300": 0.0161},
+      "deltaA_by_lambda": {"3": 0.23835, "10": 0.24585, "30": 0.2468, "100": 0.24805, "300": 0.248},
+      "deltaB_by_lambda": {"3": -0.2026, "10": -0.2119, "30": -0.21445, "100": -0.2154, "300": -0.2158}
+    },
+    "nb100": {
+      "ctrl_A": 0.5937, "ctrl_B": 0.7294, "ctrl": 0.66155,
+      "G_by_lambda": {"3": 0.0137, "10": 0.00755, "30": 0.00565, "100": 0.00495, "300": 0.00455},
+      "deltaA_by_lambda": {"3": 0.2358, "10": 0.2496, "30": 0.25425, "100": 0.2559, "300": 0.2565},
+      "deltaB_by_lambda": {"3": -0.2084, "10": -0.2345, "30": -0.24295, "100": -0.246, "300": -0.2474}
+    }
+  },
+  "verdict_note": "H90a requires effect >=.03: not met (effect .0007). H90b requires abs<=.03 AND p>=.05: p=.02445, so literal H90b also not met. Grey zone from prereg conjunction; main effect is tiny and decisively below .03; lambda3 improvement is exploratory."
+}
