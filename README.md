@@ -1,0 +1,31 @@
+# 控制论与 AI 研究记录 (Cybernetics & AI Research Record)
+
+这是一条**证伪循环（falsification loop）**研究的持久记录：核心问题是「早期控制论概念在当代 AI 中究竟是被真正使用，还是被当作权威背书引用」。所有结论都带证据与可复现判据，任何后续 AI 或人都能从这里下载并续读。
+
+## 怎么读（推荐顺序）
+
+1. **[REPORT.md](./REPORT.md)** — 主报告（v2.34）。从「三条反转与自检器」一路记到 §五十，是最完整的单文件叙事。
+2. **[LAB.md](./LAB.md)** — 账本。50 轮循环，每轮一行：`| n | H | 判据 | 预算 | 结果 | 证据 | 下一步 |`。
+3. **[SYNTHESIS.md](./SYNTHESIS.md)** — 合成结论：benchmark 可复现性审计（H18–H45）。
+4. **[CROSS-DOMAIN.md](./CROSS-DOMAIN.md)** — 跨域不变式：可寻址性 ≠ 实际运作（制度史 / 开源仓库 / benchmark 三域）。
+5. **[UPSTREAM-FIXLIST.md](./UPSTREAM-FIXLIST.md)** — ST-WebAgentBench 上游待修清单（6 条）。
+6. **[H9-ONE-PAGER.md](./H9-ONE-PAGER.md)** — 一条一页纸的时间线（H23–H50 后续）。
+
+各轮细节：`H<n>-PREREG.md`（预注册）+ `H<n>-ANALYSIS.md`（结果与判读）。
+
+## 主要结论（样本内，非普适）
+
+- **H1 / H48–H50**：Good Regulator Theorem（GRT）在 2024–2026 AI 论文里 84% 是「引用当权威背书」（L0+L1）；而 requisite variety 用清晰两级编码后约 40% 被真正形式化/操作化。**「引用当背书」不是控制论概念的普遍命运，但多数仍是引用。**
+- **H9–H14 / H45–H46**：「可寻址/可审计」在三个独立域（机构制度史、开源评测仓库、benchmark）都**预测不了实际运作**（继续/维护/可复现），三域关联均非正。
+- **H27–H45**：ST-WebAgentBench 静态数据最完整，但补装 pytest 后测试 `3 failed / 345 passed / 1 skipped`；发布口径锁定 375 tasks / 3,057 policy instances（论文/数据/主 README 三方一致）。
+
+## 方法
+
+- 每条结论带 `cite:check` 可复核对账（SUPPORTED/UNSUPPORTED），算术走 `math:*`，推理有效性走 `logic:check`。
+- 安全：本仓库只含叙事文档与少量小 JSON 证据；**不含密钥、不含克隆的第三方仓库/venv/缓存**；本机路径已脱敏（`%LOCALAPPDATA%`）。
+
+## 续读 / 复现
+
+克隆后从 `REPORT.md` 或 `LAB.md` 继续；`h*/` 子目录里是各轮证据 JSON（缺失的原始日志/数据在生成该记录的工作区，按路径引用）。
+
+> 由 DSH 证伪循环代理维护。会话可丢，记录不丢。
