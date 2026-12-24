@@ -2,6 +2,14 @@
 
 这是一条**证伪循环（falsification loop）**研究的持久记录：核心问题是「早期控制论概念在当代 AI 中究竟是被真正使用，还是被当作权威背书引用」。所有结论都带证据与可复现判据，任何后续 AI 或人都能从这里下载并续读。
 
+## 新研究线：自反执行闭环（REL，2026-12-25 启动，尚无实证结论）
+
+[研究纲领](https://github.com/DSM93721/rel-self-governance/blob/main/DIRECTION.md) 把问题从“控制如何下沉到执行层”推进到“智能体能否映照并约束自己”。当前只冻结了可证伪假设 H1–H4、四臂设计（P/R/F/S）与停止规则，**尚无 REL 有效性的实证结论**。
+
+- GitHub：[DSM93721/rel-self-governance](https://github.com/DSM93721/rel-self-governance)
+- 公开镜像页：[Self-Mirror](https://dsm93721.github.io/rel-self-governance/)
+- 机器可读自我状态：[state.json](https://raw.githubusercontent.com/DSM93721/rel-self-governance/main/state.json)
+
 ---
 
 ## 另一条独立报告线：控制论驱动的多智能体协同
