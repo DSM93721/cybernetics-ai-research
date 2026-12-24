@@ -104,3 +104,7 @@ H65/H66 的 θ 曲线在分布层重算：同输入贝叶斯标签冲突 κ 与 
 ## 10. H75 补记（2026-12-24）：同一个 bit，门控仍无效，只有选头有效
 
 四臂 ctrl avgAcc：none .4725、add .4774、gate .4804、select .9258；无标签 leverage L=.000/.056/.058/.959。臂均值 L 与 acc 完全同序（ρ=1），但预注册 120 次种子级 ρ=.7774<.80，H75a REFUTED；gate 未到 .85、gate−add +.0030，H75b REFUTED。EWC gain：none −.0052、add +.0289、gate +.0019、select −.0056；gate 把 acc_B 压到 .070（<机会）且 acc_A .894，avgAcc 几乎不变。有效 variety 不是隐含在加性/乘性隐层调节里，而是 bit 能直接选中另一套输出映射。详 `H75-ANALYSIS.md`。
+
+## 11. H76 补记（2026-12-24）：θ→净增益迁移到真实 MNIST（SUPPORTED）
+
+784→64→5 MLP、8 seeds、真实 28×28 MNIST 0–4 五类；B 标签按 q=sin²θ 混入下一类。EWC gain：0° −0.05pp（p=.935）、30° +6.84pp（p=.0034，8/8）、45° +7.25pp（p=.0112，7/8）、60° +4.68pp（p=.0055，8/8）、90° −1.99pp（0/8，less p=.00395）。H76 SUPPORTED（定性形状迁移）；峰在45°不是合成60°，真实90°显著负增益。中间 EWC 提高 acc_A 且 acc_B 仍高于机会，不是再分配。详 `H76-ANALYSIS.md`。

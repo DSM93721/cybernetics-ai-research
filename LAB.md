@@ -4,7 +4,7 @@
 
 ## 目标
 
-按 H75 预注册固定 90° 两任务的同一个 1-bit，比较无上下文 / 加性偏置 / 乘性隐层门控 / 直接选两套读出头；检验无标签 context leverage L 是否预测 ctrl 表现、门控能否让 bit 有效；附证据并同步 GitHub。
+按 H76 预注册把 θ 曲线搬到真实 MNIST 784 维像素（标签混合 q=sin²θ）：θ∈{0,30,45,60,90}、8 seeds、784→64→5 MLP；检验中间是否存在显著正 EWC 净增益、两端是否无正增益；附证据并同步 GitHub。
 
 ## 循环
 
@@ -117,8 +117,11 @@
 | 73 | 同输入贝叶斯标签冲突 κ(θ) 能否预测 avgAcc 的 Bayes 上界 U 与 damped EWC 净增益 G | κ 的预注册二次单变量模型留一角：U R²≥0.80 且 G R²≥0.50 ⇒ SUPPORTED；否则 REFUTED | H65/H66 的 10 个角度；每角度 4×500k MC；纯 numpy，无重训 | **H73 REFUTED（a、b 均未过）**：U LOOCV R²=0.7239（但 ρ(κ,U)=−1.000）；G R²=−0.9610（ρ=−0.152）；所有实测臂均值均低于 U（最小余量 ctrl .0128、EWC .0180、reh .0109）；U 预测 gain R²=.790；头寸 R²=.994 但共享 −ctrl 项，仅诊断 | `H73-PREREG.md`、`H73-ANALYSIS.md`、`h73/intervene.py`、`h73/result.json` | 不把 κ 单独叫定律；H74 做 B（上下文 variety）或构造同 κ 异 U 的任务对 | |
 | 74 | requisite variety：上下文状态数 V 达到任务数 K=2 是否预测 ctrl 表现与 damped EWC 净增益 | 预注册：none ctrl≤0.70，bit/head ctrl 均≥0.85 且对 none 的 C>0/p<.05（a）；abs(head−bit)≤.05（b）；bit/head 的 G 均>0 显著（c） | 30 种子 × 3 上下文 × ctrl/EWC；θ=90；λ=100；无新任务 | **H74 主判定 REFUTED（a、b、c 均未过）**：none ctrl .4725；bit ctrl .4774；head ctrl .9258；bit−head 差 .4484。EWC G：none −.0052（p=.990）、bit +.0289（27/30、p<.00005）、head −.0056（5/30、p=1）。bit 用上下文（correct−wrong ctrl +.0134、p<.00005）但有效 variety 很低 | `H74-PREREG.md`、`H74-ANALYSIS.md`、`h74/intervene.py`、`h74/result.json`、`h74/audit.json` | 下一步固定同一 1-bit 比较加性/乘性/选择头，测 effective variety；或构造同 κ 异 U | |
 | 75 | 同一个 1-bit 的进入位置（加性偏置 / 乘性隐层门控 / 直接选头）是否形成有效 variety，L 是否预测 ctrl 表现 | H75a：120 个 ctrl 模型 Spearman(L, avgAcc)≥0.80；H75b：gate ctrl≥0.85 且 gate−add≥0.20、p<0.05 | 30 种子 × 4 臂 × ctrl/EWC=240 次训练；θ=90；λ=100；L 无标签 | **H75 主判定 REFUTED**：ctrl none .4725、add .4774、gate .4804、select .9258；L ctrl 0/.0561/.0582/.9595。H75a 种子级 ρ=.7774<.80（臂均值 ρ=1.0）；H75b gate−add +.0030（p=.00065）但 gate<.85、差<.20。gate EWC G +.0019（p=.142），acc_B .928→.070 低于机会 | `H75-PREREG.md`、`H75-ANALYSIS.md`、`h75/intervene.py`、`h75/result.json`、`h75/audit.json` | 有效 variety 仅在选头时大；H76 用真实任务/独立响应探针或 C 方向，别再加复杂门控 | |
+| 76 | H65/H66 的 θ→EWC 净增益曲线能否迁移到真实 MNIST 像素 | 至少一个 θ∈{30,45,60} 的 G>0 且单侧 p<.05；θ=0、90 的 G≤0 或 p≥.05 ⇒ SUPPORTED；8 seeds；λ=100 | 真实 MNIST 0–4，每类 300 train/100 test；784→64→5，300 步；5 θ×8 seeds×2 机制 + 每 seed A 一次 | **H76 SUPPORTED（定性迁移）**：G：θ0 −.0005（p=.9348）、30 +.0684（p=.0034）、45 +.0725（p=.0112）、60 +.0468（p=.0055）、90 −.0199（greater p=1.0，less p=.00395）。峰在45°不是60°（差 +.0258、p=.1068）；90° 显著负增益 | `H76-PREREG.md`、`H76-ANALYSIS.md`、`h76/mnist_transfer.py`、`h76/result.json`、`h76/audit.json` | 换 canonical permuted-MNIST/10-class 或 3-task；真实任务上测 1-bit context 救场 | |
 
 ## 经验
+- H76：θ→净增益的定性形状能在真实像素上迁移：中间 30/45/60° 的 EWC G 都显著正（+6.8/+7.3/+4.7pp，8 seeds），两端无正增益（0°≈0，90° −2.0pp 且显著负）。不再只是高斯类均值现象。
+- H76：迁移的是形状，不是峰位/效应量：真实任务峰在45°（与60°差 +2.58pp 不显著，p=.1068），而合成峰在60° +15.1pp；90° 在合成仅不显著归零，真实任务则 EWC 变成显著负增益。别用“曲线长得像”代替逐点外推。
 - H75：同一个 1-bit，隐层乘性门控 gate 与加性偏置 add 几乎无差（ctrl .480 vs .477；L .058 vs .056），只有直接选 W2_A/W2_B 的 select 跳到 .926（L .959）。加门控 ≠ 产生第二套可调用响应；位置/耦合到输出映射才是关键。
 - H75 统计：L 在 4 臂均值上把 ctrl 完全排对（ρ=1），但 120 个种子级 ρ=.777<.80 未过预注册门槛，臂内相关也弱；不要把 n=4 的完美排序包装成已证定律。报告两个层级并如实记录 REFUTED。
 - H75 净增益陷阱更清楚了：gate 的 EWC 把 acc_B 压到 .070（<20% 机会）却把 acc_A 拉到 .894，avgAcc 几乎不变；高 avgAcc≠两项能力。EWC G add +.0289、gate +.0019、select −.0056，仍不是 variety 定律。
