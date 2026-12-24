@@ -4,7 +4,7 @@
 
 ## 目标
 
-按 H83 预注册固定 θ=60°、N_B=100 与 ind200 Fisher，用验证集自适应早停把 A100 的 A_before 对到 A5，再检验 EWC 净增益是否随 A_before 走；H82 的固定12步失败保留为未确认；附证据并同步 GitHub。
+按 H84 预注册固定 θ=60°、N_A=100 与 ind200 Fisher，交叉 B 样本量 N_B∈{5,100} 与 B 训练步数 T_B∈{50,300,600}，检验 B 侧效应来自暴露时长还是样本量；附证据并同步 GitHub。
 
 ## 循环
 
@@ -125,8 +125,11 @@
 | 81 | H80 的 A 侧效应是 A 学到的表示，还是 Fisher 估计质量？ | θ60、N_B=100；H81a：N_A=5 时 G(ind200)−G(self)≥.03 p<.05；H81b：ind200 Fisher 下 G(N_A100)−G(N_A5)≥.05 p<.05；H81c anchor>0 p<.05 | 20 新 seeds（220–239）、N_A∈{5,100}×5 Fisher 来源、280 次训练；λ=100 | **H81 拆解（H81b 支持、H81a 否）**：N_A=5 的 G 在 self/ind5/25/100/200 均 .067–.070；ind200−self +.0025（p=.152）。固定 ind200 Fisher，N_A100−5 的 G +.0770（20/20、p<.00005）；N_A100 self G .1470（20/20、p<.00005） | `H81-PREREG.md`、`H81-ANALYSIS.md`、`h81/intervene.py`、`h81/result.json`、`h81/audit.json` | A 侧主要是 A 表示/预训练，不是 Fisher 样本量；H82 操纵 A_before 或 B 侧学习强度；不改插件 | |
 | 82 | 把 A100 早停到与 A5 相同 A_before 后，净增益会否回落到 A5？ | θ60、N_B=100、ind200 Fisher；H82a G(early)−G(full)≤−.04 显著；H82b abs(G(early)−G(A5))≤.03 且不显著>0；操纵 abs(A_before early−A5)≤.03 | 20 seeds（240–259）、3 A 条件（A5 300步、A100 12步、A100 300步）、180 次训练 | **H82 不确认（操纵失败）**：A_before A5 .7477、early .6914（差 −.05635 >.03）、full .9210。G .0645/.0523/.1538；H82a −.10155（20/20、p<.00005）方向支持，H82b 差 −.0122（p=.9845）界内，但 early 未匹配 A_before | `H82-PREREG.md`、`H82-ANALYSIS.md`、`h82/intervene.py`、`h82/result.json`、`h82/audit.json` | 不确认；H83 用验证集自适应早停重做 | |
 | 83 | 用验证集自适应早停严格匹配 A_before 后，gain 是否随 A_before 走？ | θ60、N_B=100、ind200 Fisher；操纵 abs(A_before early−A5)≤.03 且 full−A5≥.08；H83a G(early)−G(full)≤−.04 显著；H83b abs(G(early)−G(A5))≤.03 且不显著>0 | 20 新 seeds（260–279）、A5、A100 早停（验证 500/类、stop 均值16）、A100 满训；180 次训练 | **H83 SUPPORTED**：A_before .7490/.7575/.9186（early−A5 +.0085，full−A5 +.1696）；G .0762/.0811/.1583。early−full −.07715（20/20、p<.00005）；early−A5 +.0049（p=.1076，界内） | `H83-PREREG.md`、`H83-ANALYSIS.md`、`h83/intervene.py`、`h83/result.json`、`h83/audit.json` | H84：固定 N_A=100/ind200 Fisher，操纵 B 学习强度或匹配 C，拆 B 侧；不改插件 | |
+| 84 | B 侧效应来自 B 训练更久（更多遗忘）还是 B 样本量？ | θ60、N_A=100、ind200 Fisher；H84a N_B100: G(600)−G(50)≥.03；H84b T600: G(N_B100)−G(N_B5)≥.08；H84c T300: 同样差≥.08；均 p<.05 | 20 新 seeds（300–319）、N_B∈{5,100}×T_B∈{50,300,600}、260 次训练 | **H84 SUPPORTED**：N_B100 G .0920/.1522/.1569（T=50/300/600）；N_B5 G −.0044/.0152/.0235。H84a +.0649、H84b +.1334、H84c +.1370（全 20/20、p<.00005）；ctrl100 50−600 +.0648（20/20）。EWC 在 N_B100 恒 .665，时长效应主要移 baseline | `H84-PREREG.md`、`H84-ANALYSIS.md`、`h84/intervene.py`、`h84/result.json`、`h84/audit.json` | H85：匹配 ctrl C/遗忘深度比较 N_B；不改插件 | |
 
 ## 经验
+- H84：B 侧有两个成分。N_B=100 时 B 训练 50→600 步，ctrl 从 .573 降到 .508、EWC 恒 .665，G 从 .092 升到 .157（+6.49pp，20/20、p<.00005）；这是 baseline 移动。T=600 时 N_B100 比 5 的 G 高 +13.34pp（20/20），小样本长训仍追不上：样本量本身也重要。
+- H84：EWC 输出在 N_B=100 几乎不随 B 步数变（.6650/.6652/.6652），G 的变化主要由 ctrl 遗忘驱动；EWC 仍让 acc_B 低于 ctrl（如 .486 vs .850），不能宣称双项都优于 ctrl。 
 - H83：A 侧 gain 随 A 学到的状态走。固定 Fisher 与 B 预算，A_before .749/.758/.919 时 G=+.076/.081/.158；早停到 A5 水平的 N_A=100 与 A5 几乎同 gain，满训才跳到 .158（early−full −7.7pp，20/20、p<.00005）。 
 - H82 方法教训：固定早停步数在不同 seeds 上不能保证匹配 A_before（.691 vs .748，差 .056> .03）；应用验证集自适应停止重配后才通过。否定的不是假设，而是“配对已成功”的声称。
 - H81：A 侧效应不是 Fisher 估计质量：N_A=5 时把 Fisher 每类样本 5→200，G 仅 +0.25pp（p=.152），所有来源 G=.067–.070；但固定同样好的 ind200 Fisher，N_A=100 比 5 的 G 仍高 +7.70pp（20/20、p<.00005）。A 表示/预训练关键。

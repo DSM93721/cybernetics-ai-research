@@ -29,7 +29,7 @@
 - 发布口径锁定：**375 tasks / 3,057 policy instances**（论文 v7、数据、主 README 三方一致；去重模板仅 11 种）。
 - 补装 pytest 后测试：`3 failed / 345 passed / 1 skipped`；根因 3 个可操作点（194 generic、task 281 重复、rate-limit 日期过期），另 leaderboard README 误写 3,005。
 - 「可审计」≠「可复现」；上游待修清单见 `UPSTREAM-FIXLIST.md`。证据：`h38/audit.json`、`h44/audit.json`、`h34/pytest.log`。
-## 4. 机制干预（H54–H83）：稳态不是一个机制
+## 4. 机制干预（H54–H84）：稳态不是一个机制
 
 - 同一最小 2-task 连续学习系统里：naive 权重范数稳态（H54）无改善/略坏；激活统计稳态（H55a）无效；**damped EWC**（Fisher 权重正则 `λF/(1+λF)`，H56）显著降遗忘；rehearsal 为头寸对照。
 - **类均值旋转在本高斯族内产生非单调 EWC 收益（H65/H66）**：θ=90° 标签置换 → avgAcc 守恒（Δ −0.005）；θ=0° 天花板；30–60° 的 EWC avgAcc 净增益正（45° +0.093、60° +0.151）；85→90° 衰减。**H77 更正**：θ 只是类均值夹角，不是任务相似度；按标签一致率 r，control 错误随 1−r 单调（corr .998），没有“中等相似度最坏”。
@@ -44,9 +44,10 @@
 - **预算效应来自 A、B 两侧且超加性（H80 SUPPORTED）**：固定 θ=60°，拆 N 为 N_A（学 A+Fisher）与 N_B（学 B），各取 {5,25,100}。固定 B=100，A 侧 5→100 使 G +8.87pp；固定 A=100，B 侧 5→100 使 G +11.45pp（皆 20/20、p<.00005）；交互 +7.13pp。两侧都改学习/遗忘/Fisher；机制仍未拆出。当前不应改插件代码，继续研究。
 - **A 侧效应来自 A 表示，不是 Fisher 质量（H81 部分支持）**：N_A=5 时把 Fisher 样本每类 5→200，G 仅 +0.25pp（p=.152）；所有 Fisher 来源 G=.067–.070。但固定 ind200 Fisher，N_A=100 比 5 的 G 仍高 +7.70pp（20/20、p<.00005）。N_A=100 时 5/类 Fisher 会把 G 从 .147 降到 .126，≥25/类恢复。Fisher 非无关，但不是小样本 A 侧瓶颈。
 - **A 侧效应随 A_before 走（H83 SUPPORTED）**：固定 θ60、N_B=100、ind200 Fisher；A_before .749（A5）、.758（A100验证早停）、.919（A100满训）对应 G=+.076/+.081/+.158。early−full 为 −7.72pp（20/20、p<.00005）；early 与 A5 差 +0.49pp（不显著）。A_before 对齐后净增益也回归。H82 因固定12步只对到 .691，操纵检查失败，不确认；H83 修正了配对。
+- **B 侧既有时长效应也有样本量效应（H84 SUPPORTED）**：固定 N_A=100、ind200 Fisher。N_B=100 时 B 训练 50→600 步，ctrl .573→.508、EWC 恒 .665，G .092→.157（+6.49pp，20/20、p<.00005）——时长主要移动 baseline；T=600 时 N_B100 比 N_B5 的 G 仍高 +13.34pp（20/20）。EWC 仍让 acc_B 低于 ctrl，不是双项都优于 control。
 - H62–H64 修 in-place ndarray bug 并重跑 H54–H61，原判定全复现。
 - 详见 `MECHANISM-SYNTHESIS.md`。
 
 ---
 
-**怎么复现**：读 `REPORT.md`（完整叙事）与 `LAB.md`（83 轮账本）；各轮证据在 `h*/`。由 DSH 证伪循环代理维护。
+**怎么复现**：读 `REPORT.md`（完整叙事）与 `LAB.md`（84 轮账本）；各轮证据在 `h*/`。由 DSH 证伪循环代理维护。
