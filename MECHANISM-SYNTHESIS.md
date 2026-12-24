@@ -100,3 +100,7 @@ H65/H66 的 θ 曲线在分布层重算：同输入贝叶斯标签冲突 κ 与 
 ## 9. H74 补记（2026-12-24）：requisite variety 不是上下文状态数
 
 在 90° 两任务上，V=1 none、V=2 的 1-bit id、V=2 的任务专属头的 ctrl avgAcc 分别为 0.4725、0.4774、0.9258。同为 V=2，bit 与 head 相差 44.8pp；id 确实被用到（正确比错误上下文 +1.34pp），但只是加性隐藏层偏移，未形成两套响应。EWC 净增益 none/bit/head = −0.52/+2.89/−0.56pp；bit 的 +2.89pp 伴随 acc_B .924→.298，是平均准确率再分配，不是双项能力提升。结论：有效的 response variety 才是 Ashby 约束的对象；下一步固定 1-bit，比较加性、乘性门控与直接选择头。详 `H74-ANALYSIS.md`。
+
+## 10. H75 补记（2026-12-24）：同一个 bit，门控仍无效，只有选头有效
+
+四臂 ctrl avgAcc：none .4725、add .4774、gate .4804、select .9258；无标签 leverage L=.000/.056/.058/.959。臂均值 L 与 acc 完全同序（ρ=1），但预注册 120 次种子级 ρ=.7774<.80，H75a REFUTED；gate 未到 .85、gate−add +.0030，H75b REFUTED。EWC gain：none −.0052、add +.0289、gate +.0019、select −.0056；gate 把 acc_B 压到 .070（<机会）且 acc_A .894，avgAcc 几乎不变。有效 variety 不是隐含在加性/乘性隐层调节里，而是 bit 能直接选中另一套输出映射。详 `H75-ANALYSIS.md`。

@@ -4,7 +4,7 @@
 
 ## 目标
 
-固定 H59/H60 的 90° 循环置换两任务，按 H74 预注册比较无上下文（V=1）/ 1-bit task id（V=2, 加性输入）/ 任务专属头（V=2）三臂的 ctrl avgAcc 与 damped EWC 净增益，检验 requisite variety 的 `V≥K` 阈值是否预测两者；附证据并同步 GitHub。
+按 H75 预注册固定 90° 两任务的同一个 1-bit，比较无上下文 / 加性偏置 / 乘性隐层门控 / 直接选两套读出头；检验无标签 context leverage L 是否预测 ctrl 表现、门控能否让 bit 有效；附证据并同步 GitHub。
 
 ## 循环
 
@@ -116,8 +116,12 @@
 | 72 | 把 H54–H71 机制干预线固化为综合报告 | 产出 MECHANISM-SYNTHESIS.md（速览+谱系表+结论+方法+局限+索引）；主数字与 h62–h71 result 一致 | 对账；0 新实验 | **H72 SUPPORTED（综合）**：MECHANISM-SYNTHESIS.md 落盘；SUMMARY.md 加 §4；REPORT v2.56 | `MECHANISM-SYNTHESIS.md`、`SUMMARY.md` | 收束；下一步换真实任务/理论 | |
 | 73 | 同输入贝叶斯标签冲突 κ(θ) 能否预测 avgAcc 的 Bayes 上界 U 与 damped EWC 净增益 G | κ 的预注册二次单变量模型留一角：U R²≥0.80 且 G R²≥0.50 ⇒ SUPPORTED；否则 REFUTED | H65/H66 的 10 个角度；每角度 4×500k MC；纯 numpy，无重训 | **H73 REFUTED（a、b 均未过）**：U LOOCV R²=0.7239（但 ρ(κ,U)=−1.000）；G R²=−0.9610（ρ=−0.152）；所有实测臂均值均低于 U（最小余量 ctrl .0128、EWC .0180、reh .0109）；U 预测 gain R²=.790；头寸 R²=.994 但共享 −ctrl 项，仅诊断 | `H73-PREREG.md`、`H73-ANALYSIS.md`、`h73/intervene.py`、`h73/result.json` | 不把 κ 单独叫定律；H74 做 B（上下文 variety）或构造同 κ 异 U 的任务对 | |
 | 74 | requisite variety：上下文状态数 V 达到任务数 K=2 是否预测 ctrl 表现与 damped EWC 净增益 | 预注册：none ctrl≤0.70，bit/head ctrl 均≥0.85 且对 none 的 C>0/p<.05（a）；abs(head−bit)≤.05（b）；bit/head 的 G 均>0 显著（c） | 30 种子 × 3 上下文 × ctrl/EWC；θ=90；λ=100；无新任务 | **H74 主判定 REFUTED（a、b、c 均未过）**：none ctrl .4725；bit ctrl .4774；head ctrl .9258；bit−head 差 .4484。EWC G：none −.0052（p=.990）、bit +.0289（27/30、p<.00005）、head −.0056（5/30、p=1）。bit 用上下文（correct−wrong ctrl +.0134、p<.00005）但有效 variety 很低 | `H74-PREREG.md`、`H74-ANALYSIS.md`、`h74/intervene.py`、`h74/result.json`、`h74/audit.json` | 下一步固定同一 1-bit 比较加性/乘性/选择头，测 effective variety；或构造同 κ 异 U | |
+| 75 | 同一个 1-bit 的进入位置（加性偏置 / 乘性隐层门控 / 直接选头）是否形成有效 variety，L 是否预测 ctrl 表现 | H75a：120 个 ctrl 模型 Spearman(L, avgAcc)≥0.80；H75b：gate ctrl≥0.85 且 gate−add≥0.20、p<0.05 | 30 种子 × 4 臂 × ctrl/EWC=240 次训练；θ=90；λ=100；L 无标签 | **H75 主判定 REFUTED**：ctrl none .4725、add .4774、gate .4804、select .9258；L ctrl 0/.0561/.0582/.9595。H75a 种子级 ρ=.7774<.80（臂均值 ρ=1.0）；H75b gate−add +.0030（p=.00065）但 gate<.85、差<.20。gate EWC G +.0019（p=.142），acc_B .928→.070 低于机会 | `H75-PREREG.md`、`H75-ANALYSIS.md`、`h75/intervene.py`、`h75/result.json`、`h75/audit.json` | 有效 variety 仅在选头时大；H76 用真实任务/独立响应探针或 C 方向，别再加复杂门控 | |
 
 ## 经验
+- H75：同一个 1-bit，隐层乘性门控 gate 与加性偏置 add 几乎无差（ctrl .480 vs .477；L .058 vs .056），只有直接选 W2_A/W2_B 的 select 跳到 .926（L .959）。加门控 ≠ 产生第二套可调用响应；位置/耦合到输出映射才是关键。
+- H75 统计：L 在 4 臂均值上把 ctrl 完全排对（ρ=1），但 120 个种子级 ρ=.777<.80 未过预注册门槛，臂内相关也弱；不要把 n=4 的完美排序包装成已证定律。报告两个层级并如实记录 REFUTED。
+- H75 净增益陷阱更清楚了：gate 的 EWC 把 acc_B 压到 .070（<20% 机会）却把 acc_A 拉到 .894，avgAcc 几乎不变；高 avgAcc≠两项能力。EWC G add +.0289、gate +.0019、select −.0056，仍不是 variety 定律。
 - H74：requisite variety 不能按“输入里有几个上下文状态”计数算。bit 与 head 都有 V=2，Ctrl avgAcc 却为 .477 vs .926；1-bit 被模型实际使用（正确 id 比错误高 1.34pp），仍不能产生两套任务响应。要落地必须测 effective variety（可调用且被任务区分的响应集），不是 bits/V。
 - H74（净增益守卫）：bit 的 EWC avgAcc gain +2.89pp（p<.00005）伴随 acc_B .924→.298、acc_A .031→.714——是平均准确率的再分配，不是两项能力都提高；head 到顶后 EWC G −.56pp。V≥K 不预测 EWC 净增益；见高平均增益仍要查 per-task 底线。
 - H74 复跑：none EWC .46735 = H64 cyclic；head EWC .92020 = H64 dual λ100。H60 旧 head EWC .91762 是修正前 harness 值，不要拿它做锚；H64 是更正记录。
