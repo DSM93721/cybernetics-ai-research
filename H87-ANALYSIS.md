@@ -2,6 +2,8 @@
 
 日期：2026-12-24。预注册：`H87-PREREG.md`；脚本：`h87/intervene.py`；结果：`h87/result.json`。θ=60°、N_A=100、ind200 Fisher、20 新 seeds（440–459）；ref=NB5 lr=.1 训600步；match=NB100 B lr=.01，**burn-in 100 步**后每5步检查，首次 A+B 验证 avgAcc ≤ ref 目标即停；match ctrl/EWC 同 lr=.01、同 T_B*。 
 
+> **H88 后解释收窄（2026-12-24）**：H87 匹配的是总 ctrl avgAcc，NB100 的 ctrl acc_A 实际更低、acc_B 更高。H88 把 ctrl acc_A 对齐后（.598 vs .601），NB100 的 G 反而低 1.09pp（H88b 成立）。所以 H87 的 +3.48pp 是“超出总 C，但可由 A/B 组成解释”，不是独立于 A 保留的样本量定律。数字保留，结论按 H88 收窄。见 `H88-ANALYSIS.md`。
+
 ## 结果
 
 | 臂 | ctrl | EWC | G | T_B* |

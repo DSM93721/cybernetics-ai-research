@@ -4,7 +4,7 @@
 
 ## 目标
 
-按 H87 预注册修复 control 准确率匹配：固定 θ=60°、N_A=100、ind200 Fisher，N_B=5 长训(lr=.1,600步) 对比 N_B=100 以 lr=.01、burn-in 100步自适应早停到同验证 avgAcc；检验匹配总 C 后样本量效应是否仍在；附证据并同步 GitHub。
+按 H88 预注册匹配 ctrl 的 **acc_A**：固定 θ=60°、N_A=100、ind200 Fisher，N_B=5（lr=.1,600步）对比 N_B=100（lr=.01,burn-in100,早停到同 A 验证准确率），检验 H87 的正样本量效应是否由 A/B 组成解释；附证据并同步 GitHub。
 
 ## 循环
 
@@ -129,8 +129,11 @@
 | 85 | 匹配 control 准确率后，N_B 样本量效应是否仍在？ | θ60、N_A100、ind200 Fisher；NB5 T600 lr.1 ref；NB100 lr.1 逐步早停到 ref 的验证 avgAcc；H85a G差≥.03 显著；H85b abs≤.03 且不显著正 | 20 seeds（400–419）、5 次训练/seed | **H85 不确认（字面 H85b 成立但匹配无效）**：G differ −.00465（p=.716），C diff −.02165，均值界过；但 14/20 个 seed T_B*=1，只训一步就“达到”目标，EWC 未训练；仅均值界抓不住。 | `H85-PREREG.md`、`H85-ANALYSIS.md`、`h85/intervene.py`、`h85/result.json`、`h85/audit.json` | 不纳入确认；H86 lr.01 重做并加 per-seed 界 |
 | 86 | lr=.01 能否让 N_B100 的早停匹配更细？ | 同 H85，但 match B lr=.01；操纵：abs mean C diff≤.02 且所有 T_B*≥50、均值≥150 | 20 新 seeds（420–439） | **H86 不确认（操纵失败）**：ctrl diff −.028 超界；17/20 T_B*=5，其余575/655/705；G diff −.0146。仍停在第5步的瞬时崩塌，lr小也避开不了；需 burn-in。 | `H86-PREREG.md`、`H86-ANALYSIS.md`、`h86/intervene.py`、`h86/result.json`、`h86/audit.json` | H87 burn-in 100后匹配 |
 | 87 | burn-in 100 后匹配总 ctrl avgAcc，N_B 样本量效应是否仍在？ | 同 H86 但只在 step≥100 后检查；操纵 abs mean C diff≤.02、所有 T_B*≥100、mean≥150；H87a Gdiff≥.03 p<.05；H87b abs≤.03 且不显著正 | 20 新 seeds（440–459）、20×5=100 次训练；ref NB5 lr.1 600步；match NB100 lr.01 | **H87a SUPPORTED（H87b 不成立）**：ref C .61065/E .63965/G .0290；match C .60843/E .67225/G .0638；C diff −.00223，T_B* 190–730（均389.5）；G diff +.0348（19/20、p<.00005）> .03。匹配总 C 后仍有 +3.48pp 样本量效应；但 match 用 lr.01，非纯 N_B 因果 | `H87-PREREG.md`、`H87-ANALYSIS.md`、`h87/intervene.py`、`h87/result.json`、`h87/audit.json` | 下一步匹配 acc_A/acc_B 组成或做纯 N_B 固定 lr；不改插件 | |
+| 88 | H87 的 +3.48pp 是样本量本身，还是 A/B 组成？ | θ60、N_A100、ind200 Fisher；ref NB5 lr.1 600步；match NB100 lr.01 burn-in100，早停到同 A 验证准确率；操纵 abs ctrlA diff≤.02、T*≥100、mean≥150；H88a Gdiff≥.03 p<.05；H88b abs≤.03 且不显著正 | 20 新 seeds（460–479）、每 seed 5 次训练；记录 accA/accB 分项 | **H88b SUPPORTED、H88a 不成立**：ctrl A .6006 vs .5979（差 −.00275）；G .0154 vs .00455（match−ref −.01088，p=.9962）；ctrl B .634 vs .721、ctrl avg .617 vs .659、EWC A .867 vs .849、EWC B .398 vs .480。匹配 acc_A 后正向 N_B 优势消失，甚至略低 | `H88-PREREG.md`、`H88-ANALYSIS.md`、`h88/intervene.py`、`h88/result.json`、`h88/audit.json` | H89 综合而非盲目再加匹配；不改插件 | |
 
 ## 经验
+- H88：把 ctrl acc_A 对齐到 .601 vs .598 后，NB100 的 G 反而低 1.09pp（p=.9962）；NB100 的 ctrl_B 高 8.8pp、EWC_A 低 1.8pp。H87 的 +3.48pp 是“超出总 C 但由 A/B 组成解释”，不是独立于 A 保留的样本量效应。
+- H88/H87 方法轴：匹配总 avgAcc 会留下 A/B 组成差异；要看分项。一个“匹配后仍有差异”的结论，通常下一步必须匹配到竞争性分项（A/B、组成），否则差异可能是未匹配的组成。
 - H85/H86 方法教训：验证准确率轨迹非单调时，“首次 ≤ 目标”的早停会停在第一步暂时崩塌；lr=.1 的 14/20、lr=.01 的 17/20 个 seed 都停≤5步。必须 burn-in 并报告逐 seed 停机分布，不能只看均值界。
 - H87：burn-in 后 N_B100（lr=.01,~390步）与 N_B5（lr=.1,600步）的 ctrl 准确率匹配到 .608 vs .611，但 G 仍 +.0638 vs .0290（差 +3.48pp，19/20、p<.00005）。N_B 有不由总 ctrl C 解释的贡献；但优化路径 lr/步数也变，且总 C 未匹配 A/B 组成。
 - H84：B 侧有两个成分。N_B=100 时 B 训练 50→600 步，ctrl 从 .573 降到 .508、EWC 恒 .665，G 从 .092 升到 .157（+6.49pp，20/20、p<.00005）；这是 baseline 移动。T=600 时 N_B100 比 5 的 G 高 +13.34pp（20/20），小样本长训仍追不上：样本量本身也重要。

@@ -141,6 +141,10 @@ A5/A100验证早停/A100满训：A_before=.7490/.7575/.9186，G=.0762/.0811/.158
 
 H85/H86 试图让 N_B=100 的 ctrl 早停到 N_B=5 长训的验证 avgAcc。但 N_B=100 学一步就会暂时冲掉 A，验证准确率骤降后 B 才学起来；“首次 ≤ 目标”停在暂态：H85 的 14/20 个 seed T_B*=1（lr=.1），H86 的 17/20 个 T_B*=5（lr=.01）。均不作为匹配 C 有效的证据。必须 burn-in 并报告逐 seed 停机分布。详 `H85-ANALYSIS.md`、`H86-ANALYSIS.md`。
 
-## 20. H87 补记（2026-12-24）：burn-in 后匹配 ctrl，样本量效应仍 +3.48pp
+## 20. H87 补记（2026-12-24）：burn-in 后匹配总 ctrl，差 +3.48pp（H88 后解释收窄）
 
-lr=.01 + burn-in 100 后，20 新 seeds：ref（NB5,lr=.1,600步）ctrl .61065/EWC .63965/G .0290；match（NB100,lr=.01,~390步）ctrl .608425/EWC .67225/G .0638。ctrl 差 −.00223，T_B* 190–730；G 差 +.0348（19/20、p<.00005）。**H87a SUPPORTED：匹配总 ctrl avgAcc 后样本量效应仍 +3.48pp。**但 lr/步数路径不同，且总 C 未匹配 A/B 组成；下一步需分别匹配 acc_A/acc_B 或固定 lr/步数。详 `H87-ANALYSIS.md`。
+lr=.01 + burn-in 100 后，20 新 seeds：ref（NB5,lr=.1,600步）ctrl .61065/EWC .63965/G .0290；match（NB100,lr=.01,~390步）ctrl .608425/EWC .67225/G .0638。ctrl 差 −.00223，T_B* 190–730；G 差 +.0348（19/20、p<.00005）。**H87a SUPPORTED：匹配总 ctrl avgAcc 后仍有 +3.48pp 差。**H88 显示这来自 A/B 组成，不是独立于 A 保留的样本量效应。详 `H87-ANALYSIS.md`。
+
+## 21. H88 补记（2026-12-24）：匹配 ctrl acc_A 后正向样本量效应消失
+
+20 新 seeds；ref NB5（lr=.1,600步）与 match NB100（lr=.01,burn-in100，早停到同 A 验证准确率）。ctrl acc_A=.6006 vs .5979（差 −.00275）；ctrl_B=.634 vs .721、ctrl avg=.617 vs .659；EWC_A=.867 vs .849、EWC_B=.398 vs .480。G=.0154 vs .00455，match−ref=−.01088（4/20 正，p=.9962）；H88a 不成立、H88b 成立（绝对差 .0109≤.03）。**匹配 A 保留后 NB100 不再有正样本量优势（略低1.09pp）；H87 的 +3.48pp 可被 A/B 组成解释。**详 `H88-ANALYSIS.md`。
