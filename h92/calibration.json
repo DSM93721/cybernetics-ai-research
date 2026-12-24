@@ -1,0 +1,85 @@
+{
+  "seeds": [
+    580,
+    581,
+    582
+  ],
+  "rows": [
+    {
+      "seed": 580,
+      "runs": {
+        "0.01": {
+          "T_B": 205,
+          "val_A": 0.5972,
+          "crossed": true
+        },
+        "0.0025": {
+          "T_B": 815,
+          "val_A": 0.6,
+          "crossed": true
+        },
+        "0.000625": {
+          "T_B": 3265,
+          "val_A": 0.6,
+          "crossed": true
+        },
+        "0.00025": {
+          "T_B": 8160,
+          "val_A": 0.6,
+          "crossed": true
+        }
+      }
+    },
+    {
+      "seed": 581,
+      "runs": {
+        "0.01": {
+          "T_B": 190,
+          "val_A": 0.6,
+          "crossed": true
+        },
+        "0.0025": {
+          "T_B": 760,
+          "val_A": 0.6,
+          "crossed": true
+        },
+        "0.000625": {
+          "T_B": 3045,
+          "val_A": 0.6,
+          "crossed": true
+        },
+        "0.00025": {
+          "T_B": 7590,
+          "val_A": 0.6,
+          "crossed": true
+        }
+      }
+    },
+    {
+      "seed": 582,
+      "runs": {
+        "0.01": {
+          "T_B": 205,
+          "val_A": 0.5972,
+          "crossed": true
+        },
+        "0.0025": {
+          "T_B": 820,
+          "val_A": 0.598,
+          "crossed": true
+        },
+        "0.000625": {
+          "T_B": 3270,
+          "val_A": 0.5992,
+          "crossed": true
+        },
+        "0.00025": {
+          "T_B": 8175,
+          "val_A": 0.5992,
+          "crossed": true
+        }
+      }
+    }
+  ],
+  "note": "method calibration only; not evidence"
+}
