@@ -109,6 +109,7 @@
 | 65 | 扫旋转角 θ∈{0,30,45,60,90}：damped EWC 的 avgAcc 净增益是否中间显著>0、两端不显著（倒 U） | 存在中间角 gain 显著>0 且 θ=0,90 不显著>0 ⇒ SUPPORTED；30 种子；修正 harness；p math:permtest | 30 种子；修正 harness | **H65 SUPPORTED**：θ=30 +0.0193（28/30）、45 +0.0929（30/30，精确复现 H61）、60 +0.1514（30/30）；θ=0 −0.0031（p=0.999）、90 −0.0052（p=0.991）；峰在 60°，非对称；ctrl avgAcc 0.927→0.832→0.676→0.518→0.473 | `H65-PREREG.md`、`H65-ANALYSIS.md`、`h65/intervene.py`、`h65/result.json` | H66 若续：细扫 60–90 定位崩塌点，或换结局 | |
 | 66 | 细扫 65–85° 定位 avgAcc 净增益崩塌点 | 65–85 全显著>0 ⇒ 崩塌在 85–90；65 已不显著 ⇒ 60–65 | 30 种子；p math:permtest | **H66 SUPPORTED（分界定位）**：65 +0.1418、70 +0.1213、75 +0.0913、80 +0.0585、85 +0.0253（全 30/30、p<0.00005）→ 崩塌在 85–90（H65 90° = −0.0052）；平滑单调衰减 | `H66-PREREG.md`、`H66-ANALYSIS.md`、`h66/intervene.py`、`h66/result.json` | H67 若续：换结局（校准/鲁棒性）或其它 | |
 | 67 | 换结局（45° 任务）：damped EWC 是否降低 ECE、提高噪声鲁棒性 | 主判据 ECE(ctrl)−ECE(EWC)>0 且配对单侧 p<0.05 ⇒ SUPPORTED；次级 robAcc(σ=0.5) | 30 种子；修正 harness；p math:permtest | **H67 SUPPORTED**：ECE 0.3134→0.0189，降 +0.2945（30/30、p<0.00005）；robAcc 0.5048→0.8524，+0.3476（30/30）；accA +0.3715；rehearsal 同向（ECE 0.0365、rob 0.7911） | `H67-PREREG.md`、`H67-ANALYSIS.md`、`h67/intervene.py`、`h67/result.json` | H68 若续：分解准确率与校准（按正确/错误分层 ECE）或换 σ/OOD | |
+| 68 | 分层校准去混淆：EWC 错误预测的置信度是否更低 | 主判据 conf_wrong(ctrl)−conf_wrong(EWC)>0 且配对单侧 p<0.05 ⇒ SUPPORTED | 30 种子；p math:permtest | **H68 SUPPORTED**：conf_wrong ctrl 0.8176→ewc 0.6938（降 0.1239、30/30、p<0.00005）；conf_correct ewc 0.9295 vs ctrl 0.8516（+0.078）；rehearsal conf_wrong 0.7028 | `H68-PREREG.md`、`H68-ANALYSIS.md`、`h68/intervene.py`、`h68/result.json` | H69 若续：accuracy-matched 对照或 OOD 检测 | |
 
 ## 经验
 - 本轮为续研，不继承旧根 LAB 的工程线判定；只继承已落盘的 REPORT v0.4 与 research-cybernetics 证据。
@@ -203,3 +204,4 @@
 - （H65 方法）首跑漏 ×3 缩放（θ=0 没到天花板、45 不复现 H61）→ 以「θ=45 复现 H61」作 harness 校验，修正后数字精确一致（0.09288）。
 - （H66）**net-gain 随共享度平滑衰减到 0，非突变**：65° +0.142、70 +0.121、75 +0.091、80 +0.058、85 +0.025（全 30/30）；90° −0.005。崩塌边界 85–90°（H65 60°=+0.151 峰）。「部分共享有净增益」在接近完全标签置换时逐渐消失。
 - （H67）**跨结局同向但跟着 accuracy 走**：45° 任务上 EWC 把 ECE 0.313→0.019（降 0.2945，30/30）、噪声鲁棒 0.505→0.852（+0.348）；但 accA 也 +0.3715——不能把 ECE/鲁棒增益当独立于准确率的「额外」收益。分层（按正确/错误）ECE 才可能拆开；本轮没做。
+- （H68）**分层校准后仍成立**：45° 任务里 EWC 错误预测平均置信度 0.818→0.694（降 0.124、30/30），正确预测 0.852→0.929 —— 置信度更能区分对错，不只是准确率高。注意仍未做严格 accuracy 匹配。
