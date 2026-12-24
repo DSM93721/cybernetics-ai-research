@@ -29,7 +29,14 @@
 - 发布口径锁定：**375 tasks / 3,057 policy instances**（论文 v7、数据、主 README 三方一致；去重模板仅 11 种）。
 - 补装 pytest 后测试：`3 failed / 345 passed / 1 skipped`；根因 3 个可操作点（194 generic、task 281 重复、rate-limit 日期过期），另 leaderboard README 误写 3,005。
 - 「可审计」≠「可复现」；上游待修清单见 `UPSTREAM-FIXLIST.md`。证据：`h38/audit.json`、`h44/audit.json`、`h34/pytest.log`。
+## 4. 机制干预（H54–H71）：稳态不是一个机制
+
+- 同一最小 2-task 连续学习系统里：naive 权重范数稳态（H54）无改善/略坏；激活统计稳态（H55a）无效；**damped EWC**（Fisher 权重正则 `λF/(1+λF)`，H56）显著降遗忘；rehearsal 为头寸对照。
+- **任务共享度决定零和 vs 净增益**：θ=90° 标签置换 → avgAcc 守恒（Δ −0.005）；θ=0° 天花板；θ=30–60° 部分共享 → avgAcc 净增益（45° +0.093、60° 峰 +0.151）；85→90° 崩塌。
+- **跨结局收益多为 accuracy 副产品**：accuracy-matched 后 OOD AUROC 差 +0.0002（p=0.32）、ECE 残差 +0.0016、conf_wrong 无差。
+- H62–H64 修 in-place ndarray bug 并重跑 H54–H61，原判定全复现。
+- 详见 `MECHANISM-SYNTHESIS.md`。
 
 ---
 
-**怎么复现**：读 `REPORT.md`（完整叙事）与 `LAB.md`（51 轮账本）；各轮证据在 `h*/`。由 DSH 证伪循环代理维护。
+**怎么复现**：读 `REPORT.md`（完整叙事）与 `LAB.md`（71 轮账本）；各轮证据在 `h*/`。由 DSH 证伪循环代理维护。

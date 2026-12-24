@@ -113,6 +113,7 @@
 | 69 | OOD 检测：EWC 的 max-softmax 置信度是否更能区分 ID 与 OOD | 主判据 AUROC_EWC−AUROC_control>0 且配对单侧 p<0.05（OOD1=N(0,I)）⇒ SUPPORTED；OOD2=e_5..e_9×3 | 30 种子；p math:permtest | **H69 SUPPORTED**：AUROC OOD1 0.690→0.831（+0.1408、30/30、p<0.00005）；OOD2 0.679→0.828（+0.1494、30/30）；rehearsal OOD1 0.786 | `H69-PREREG.md`、`H69-ANALYSIS.md`、`h69/intervene.py`、`h69/result.json` | H70 若续：accuracy-matched OOD 或换 OOD 类型 | |
 | 70 | accuracy-matched OOD：EWC 的 AUROC 优势是否超出准确率 | 主判据 mean(AUROC_EWC − AUROC_matched) > 0 且配对单侧 p<0.05（matched=早停 control 到同 acc）⇒ SUPPORTED | 30 种子；p math:permtest | **H70 REFUTED**：matched acc 0.8953 vs EWC 0.8952（|Δ|=0.0017，mean step 6.6）；AUROC 0.83128 vs 0.83107，差 +0.00021（18/30、p=0.3235）→ H69 的 OOD 增益可由准确率解释 | `H70-PREREG.md`、`H70-ANALYSIS.md`、`h70/intervene.py`、`h70/result.json` | H71 若续：对 ECE 也做 accuracy-matched；或其它结局 | |
 | 71 | accuracy-matched ECE：H68 校准优势是否超出准确率 | 主判据 mean(ECE_matched − ECE_EWC) > 0 且 p<0.05 ⇒ SUPPORTED | 30 种子；p math:permtest | **H71 SUPPORTED（效应极小）**：ECE matched 0.02053 vs ewc 0.01894，差 +0.00159（22/30、p=0.038）；conf_wrong 0.6933 vs 0.6938（p=0.66，无差）→ 校准优势绝大部分由准确率解释 | `H71-PREREG.md`、`H71-ANALYSIS.md`、`h71/intervene.py`、`h71/result.json` | H72 若续：换新独立问题，或综合进主报告 | |
+| 72 | 把 H54–H71 机制干预线固化为综合报告 | 产出 MECHANISM-SYNTHESIS.md（速览+谱系表+结论+方法+局限+索引）；主数字与 h62–h71 result 一致 | 对账；0 新实验 | **H72 SUPPORTED（综合）**：MECHANISM-SYNTHESIS.md 落盘；SUMMARY.md 加 §4；REPORT v2.56 | `MECHANISM-SYNTHESIS.md`、`SUMMARY.md` | 收束；下一步换真实任务/理论 | |
 
 ## 经验
 - 本轮为续研，不继承旧根 LAB 的工程线判定；只继承已落盘的 REPORT v0.4 与 research-cybernetics 证据。
