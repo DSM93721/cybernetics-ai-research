@@ -1,0 +1,30 @@
+{
+  "permutation_P": 20000,
+  "bootstrap_resamples": 20000,
+  "bootstrap_seed": 0,
+  "seeds": "520..539",
+  "lr": 0.01,
+  "lambda": 100,
+  "masks": ["all", "hidden(W1,b1)", "head(W2,b2)"],
+  "T_B_nb5": [250, 8000, 285, 7865, 8000, 8000, 4280, 310, 8000, 620, 255, 8000, 8000, 2210, 2445, 8000, 8000, 590, 8000, 855],
+  "T_B_nb100": [185, 205, 150, 205, 210, 200, 185, 190, 245, 185, 190, 170, 180, 180, 210, 190, 200, 180, 205, 215],
+  "censored_nb5": [521, 524, 525, 528, 531, 532, 535, 536, 538],
+  "mean_T_B_nb5": 4598.25,
+  "mean_T_B_nb100": 194.0,
+  "manipulation_ctrlA_nb100_minus_nb5_mean": -0.0287,
+  "manipulation_failed": true,
+  "manipulation_reason": "abs(mean test ctrl A difference)=.0287 > prereg .02; 9/20 NB5 controls right-censored at 8000 steps",
+  "cb_diff_mean": 0.108,
+  "nb100": {
+    "hidden_minus_all": {"mean": 0.01345, "n_pos": 20, "p_greater": "<0.00005", "boot90_ci": [0.0103, 0.017125]},
+    "head_minus_all_exploratory": {"mean": 0.016325, "n_pos": 19, "p_greater": "<0.00005", "boot90_ci": [0.013, 0.019575]},
+    "all_G": 0.0071, "hidden_G": 0.02055, "head_G": 0.023425,
+    "all_deltaA": 0.2549, "hidden_deltaA": 0.11345, "all_deltaB": -0.2407, "hidden_deltaB": -0.07235
+  },
+  "nb5": {
+    "hidden_minus_all": {"mean": -0.044, "n_pos": 2, "n_neg": 18, "p_greater": 1.0},
+    "all_G": 0.013875, "hidden_G": -0.030125, "head_G": 0.007475,
+    "all_deltaA": 0.2319, "hidden_deltaA": -0.0899, "all_deltaB": -0.20415, "hidden_deltaB": 0.02965
+  },
+  "verdict_note": "H91 not confirmed: preregistered manipulation check failed (cross-arm ctrl A mismatch .0287>.02). Exploratory within-NB100 mask contrast is internally paired: hidden improves G +1.345pp (20/20) but is below the prereg .03 effect gate; H91a not met, and the numerical 90% CI lies within the +/-.03 equivalence band. NB5 hidden collapses (-4.4pp); no universal mask dominance."
+}
