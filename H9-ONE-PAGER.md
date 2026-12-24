@@ -97,3 +97,5 @@
 **H49 后续（独立双编码）**：独立 subagent 编码同一 10 条：L2+L3=50%（恰阈值）、raw agreement=5/10=50% → H49 INCONCLUSIVE。H48 的 70% 是 lead 乐观估计；GRT-vs-requisite variety 方向仍存（50% ≫ 16%）但强度未定。见 `H49-ANALYSIS.md`。
 
 **H50 后续（两级重编码）**：清晰 CITE/USE + 裁决规则后，agreement=9/10=90%、独立 USE=4/10=**40%**（<50%）→ H50 REFUTED。requisite variety 实为 60% 引用/40% 使用，H48 的「实质使用」被推翻；仍比 GRT（16%）更常被用。见 `H50-ANALYSIS.md`。
+
+**H51 后续（homeostasis）**：同一清晰两级方案，homeostasis 主题框 USE=8/10=**80%** → H51 REFUTED（多为使用）。口径警示：主题检索偏向 USE，不能与 H1 引文框直接比；同框可比 H48 requisite variety=40%。方向性排序 GRT<requisite variety<homeostasis。见 `H51-ANALYSIS.md`。
