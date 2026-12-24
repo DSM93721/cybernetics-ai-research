@@ -1,0 +1,45 @@
+{
+  "allocations": [
+    {
+      "district": "D1",
+      "doses": 13400,
+      "delivery_day": 1
+    },
+    {
+      "district": "D2",
+      "doses": 18200,
+      "delivery_day": 1
+    },
+    {
+      "district": "D3",
+      "doses": 10800,
+      "delivery_day": 2
+    },
+    {
+      "district": "D4",
+      "doses": 7200,
+      "delivery_day": 2
+    },
+    {
+      "district": "D5",
+      "doses": 15600,
+      "delivery_day": 3
+    },
+    {
+      "district": "D6",
+      "doses": 9200,
+      "delivery_day": 3
+    },
+    {
+      "district": "D7",
+      "doses": 20500,
+      "delivery_day": 4
+    },
+    {
+      "district": "D8",
+      "doses": 5100,
+      "delivery_day": 2
+    }
+  ],
+  "rationale": "在覆盖下限、冷链容量与偏远保底内取整到百剂；将2,600剂余量优先投向道路等级1的D1、D2和热点D7，以控制运输成本并改善人均公平；按截止日与每日35,000剂运力分批送达。"
+}

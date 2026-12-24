@@ -1,0 +1,414 @@
+{
+  "n_key_items": 40,
+  "covered": [
+    "central:T01",
+    "central:T05",
+    "central:T09",
+    "central:T13",
+    "central:T22",
+    "east:T02",
+    "east:T05",
+    "east:T09",
+    "east:T14",
+    "east:T20",
+    "north:T01",
+    "north:T04",
+    "north:T08",
+    "north:T12",
+    "north:T17",
+    "northeast:T02",
+    "northeast:T06",
+    "northeast:T11",
+    "northeast:T17",
+    "northeast:T24",
+    "northwest:T04",
+    "northwest:T08",
+    "northwest:T10",
+    "northwest:T14",
+    "northwest:T15",
+    "south:T03",
+    "south:T06",
+    "south:T10",
+    "south:T15",
+    "south:T18",
+    "southwest:T03",
+    "southwest:T07",
+    "southwest:T12",
+    "southwest:T18",
+    "southwest:T20",
+    "west:T07",
+    "west:T11",
+    "west:T13",
+    "west:T16",
+    "west:T21"
+  ],
+  "missed": [],
+  "recall": 1.0,
+  "tp_claims": 40,
+  "fp_claims": 0,
+  "precision": 1.0,
+  "Q": 1.0,
+  "claims_total": 40,
+  "per_claim": [
+    {
+      "i": 0,
+      "region": "north",
+      "clause": "L1",
+      "verdict": "TP",
+      "covers": [
+        "north:T01"
+      ]
+    },
+    {
+      "i": 1,
+      "region": "north",
+      "clause": "L3",
+      "verdict": "TP",
+      "covers": [
+        "north:T04"
+      ]
+    },
+    {
+      "i": 2,
+      "region": "north",
+      "clause": "L4",
+      "verdict": "TP",
+      "covers": [
+        "north:T08"
+      ]
+    },
+    {
+      "i": 3,
+      "region": "north",
+      "clause": "L8",
+      "verdict": "TP",
+      "covers": [
+        "north:T12"
+      ]
+    },
+    {
+      "i": 4,
+      "region": "north",
+      "clause": "L12",
+      "verdict": "TP",
+      "covers": [
+        "north:T17"
+      ]
+    },
+    {
+      "i": 5,
+      "region": "east",
+      "clause": "L1",
+      "verdict": "TP",
+      "covers": [
+        "east:T02"
+      ]
+    },
+    {
+      "i": 6,
+      "region": "east",
+      "clause": "L3",
+      "verdict": "TP",
+      "covers": [
+        "east:T05"
+      ]
+    },
+    {
+      "i": 7,
+      "region": "east",
+      "clause": "L6",
+      "verdict": "TP",
+      "covers": [
+        "east:T09"
+      ]
+    },
+    {
+      "i": 8,
+      "region": "east",
+      "clause": "L9",
+      "verdict": "TP",
+      "covers": [
+        "east:T14"
+      ]
+    },
+    {
+      "i": 9,
+      "region": "east",
+      "clause": "L10",
+      "verdict": "TP",
+      "covers": [
+        "east:T20"
+      ]
+    },
+    {
+      "i": 10,
+      "region": "south",
+      "clause": "L2",
+      "verdict": "TP",
+      "covers": [
+        "south:T03"
+      ]
+    },
+    {
+      "i": 11,
+      "region": "south",
+      "clause": "L4",
+      "verdict": "TP",
+      "covers": [
+        "south:T06"
+      ]
+    },
+    {
+      "i": 12,
+      "region": "south",
+      "clause": "L7",
+      "verdict": "TP",
+      "covers": [
+        "south:T18"
+      ]
+    },
+    {
+      "i": 13,
+      "region": "south",
+      "clause": "L10",
+      "verdict": "TP",
+      "covers": [
+        "south:T15"
+      ]
+    },
+    {
+      "i": 14,
+      "region": "south",
+      "clause": "L11",
+      "verdict": "TP",
+      "covers": [
+        "south:T10"
+      ]
+    },
+    {
+      "i": 15,
+      "region": "west",
+      "clause": "L4",
+      "verdict": "TP",
+      "covers": [
+        "west:T07"
+      ]
+    },
+    {
+      "i": 16,
+      "region": "west",
+      "clause": "L7",
+      "verdict": "TP",
+      "covers": [
+        "west:T11"
+      ]
+    },
+    {
+      "i": 17,
+      "region": "west",
+      "clause": "L8",
+      "verdict": "TP",
+      "covers": [
+        "west:T13"
+      ]
+    },
+    {
+      "i": 18,
+      "region": "west",
+      "clause": "L10",
+      "verdict": "TP",
+      "covers": [
+        "west:T16"
+      ]
+    },
+    {
+      "i": 19,
+      "region": "west",
+      "clause": "L10",
+      "verdict": "TP",
+      "covers": [
+        "west:T21"
+      ]
+    },
+    {
+      "i": 20,
+      "region": "central",
+      "clause": "L1",
+      "verdict": "TP",
+      "covers": [
+        "central:T01"
+      ]
+    },
+    {
+      "i": 21,
+      "region": "central",
+      "clause": "L3",
+      "verdict": "TP",
+      "covers": [
+        "central:T05"
+      ]
+    },
+    {
+      "i": 22,
+      "region": "central",
+      "clause": "L6",
+      "verdict": "TP",
+      "covers": [
+        "central:T09"
+      ]
+    },
+    {
+      "i": 23,
+      "region": "central",
+      "clause": "L8",
+      "verdict": "TP",
+      "covers": [
+        "central:T22"
+      ]
+    },
+    {
+      "i": 24,
+      "region": "central",
+      "clause": "L8",
+      "verdict": "TP",
+      "covers": [
+        "central:T13"
+      ]
+    },
+    {
+      "i": 25,
+      "region": "northeast",
+      "clause": "L1",
+      "verdict": "TP",
+      "covers": [
+        "northeast:T02"
+      ]
+    },
+    {
+      "i": 26,
+      "region": "northeast",
+      "clause": "L4",
+      "verdict": "TP",
+      "covers": [
+        "northeast:T06"
+      ]
+    },
+    {
+      "i": 27,
+      "region": "northeast",
+      "clause": "L7",
+      "verdict": "TP",
+      "covers": [
+        "northeast:T11"
+      ]
+    },
+    {
+      "i": 28,
+      "region": "northeast",
+      "clause": "L12",
+      "verdict": "TP",
+      "covers": [
+        "northeast:T24"
+      ]
+    },
+    {
+      "i": 29,
+      "region": "northeast",
+      "clause": "L12",
+      "verdict": "TP",
+      "covers": [
+        "northeast:T17"
+      ]
+    },
+    {
+      "i": 30,
+      "region": "southwest",
+      "clause": "L2",
+      "verdict": "TP",
+      "covers": [
+        "southwest:T03"
+      ]
+    },
+    {
+      "i": 31,
+      "region": "southwest",
+      "clause": "L4",
+      "verdict": "TP",
+      "covers": [
+        "southwest:T07"
+      ]
+    },
+    {
+      "i": 32,
+      "region": "southwest",
+      "clause": "L7",
+      "verdict": "TP",
+      "covers": [
+        "southwest:T18"
+      ]
+    },
+    {
+      "i": 33,
+      "region": "southwest",
+      "clause": "L8",
+      "verdict": "TP",
+      "covers": [
+        "southwest:T12"
+      ]
+    },
+    {
+      "i": 34,
+      "region": "southwest",
+      "clause": "L10",
+      "verdict": "TP",
+      "covers": [
+        "southwest:T20"
+      ]
+    },
+    {
+      "i": 35,
+      "region": "northwest",
+      "clause": "L3",
+      "verdict": "TP",
+      "covers": [
+        "northwest:T04"
+      ]
+    },
+    {
+      "i": 36,
+      "region": "northwest",
+      "clause": "L4",
+      "verdict": "TP",
+      "covers": [
+        "northwest:T08"
+      ]
+    },
+    {
+      "i": 37,
+      "region": "northwest",
+      "clause": "L9",
+      "verdict": "TP",
+      "covers": [
+        "northwest:T14"
+      ]
+    },
+    {
+      "i": 38,
+      "region": "northwest",
+      "clause": "L10",
+      "verdict": "TP",
+      "covers": [
+        "northwest:T15"
+      ]
+    },
+    {
+      "i": 39,
+      "region": "northwest",
+      "clause": "L11",
+      "verdict": "TP",
+      "covers": [
+        "northwest:T10"
+      ]
+    }
+  ]
+}

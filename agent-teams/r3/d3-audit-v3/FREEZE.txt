@@ -1,0 +1,6 @@
+frozen_at=2026-12-24T19:23:09.9904529+08:00
+note=r3 D3-audit v3: multi-constraint vaccine allocation design; deterministic 12-check validator; freeze before screening
+64a82a97688d42104b246d6f3d81c8b9a6814d577379afb51ba9bf137fedc9c5  task\BRIEF.md
+1fe193abafe517b764351c6a99b8e332743e5e4534e35fc9f360a150e2a4d946  hidden\validate.py
+de160c09831b4b554dec2a870b193207042cd46882569025b8558c3e2075528b  hidden\selftest.py
+0f716f6cf1f6ff823c8c7384f1f6b6b8408487a8b2eccd17da3aa71d94ec1d0a  hidden\example-plan.json

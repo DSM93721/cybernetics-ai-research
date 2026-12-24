@@ -1,0 +1,130 @@
+{
+  "findings": [
+    {
+      "clause": "L1",
+      "line": 46,
+      "input": {"weight_kg": 1.0, "volume_m3": 1.0, "distance_km": 1500, "service": "economy"},
+      "expected": "economy 的体积重系数应为 200 kg/m³，chargeable_kg = max(1.0, 1.0×200) = 200.0",
+      "actual": "按固定系数 250 kg/m³ 计算，chargeable_kg = 250.0，多 50.0"
+    },
+    {
+      "clause": "L1",
+      "line": 48,
+      "input": {"weight_kg": 1.1},
+      "expected": "chargeable_kg 应向上取整到 0.5 kg 的整数倍，为 1.5",
+      "actual": "chargeable_kg 被向下取整为 1.0，少 0.5"
+    },
+    {
+      "clause": "L2",
+      "line": 58,
+      "input": {"weight_kg": 1.5},
+      "expected": "base_fee = 14 + ceil((1.5−1)/0.5)×3 = 17.00",
+      "actual": "base_fee = 14.00（少计一个 0.5 kg 加价档，少 3.00）"
+    },
+    {
+      "clause": "L3",
+      "line": 63,
+      "input": {"weight_kg": 1.0, "distance_km": 1200},
+      "expected": "distance_km = 1200 属 600 < d ≤ 1200 档，distance_surcharge = 14.00×10% = 1.40",
+      "actual": "distance_surcharge = 3.50（误按 25% 计，多 2.10）"
+    },
+    {
+      "clause": "L3",
+      "line": 68,
+      "input": {"weight_kg": 1.0, "distance_km": 2001},
+      "expected": "distance_km > 2000 时应收 base_fee 的 50%，distance_surcharge = 14.00×50% = 7.00",
+      "actual": "distance_surcharge = 5.60（按 40% 计，少 1.40）"
+    },
+    {
+      "clause": "L4",
+      "line": 51,
+      "input": {"weight_kg": 1.0, "distance_km": 1600, "service": "economy"},
+      "expected": "economy 对 distance_km > 1500 的订单不可用，应抛出 ValueError(\"ECONOMY_UNAVAILABLE\")",
+      "actual": "未抛异常，返回报价（payable = 14.70）"
+    },
+    {
+      "clause": "L4",
+      "line": 51,
+      "input": {"weight_kg": 1.0, "service": "economy", "remote": true},
+      "expected": "economy 对偏远订单不可用，应抛出 ValueError(\"ECONOMY_UNAVAILABLE_REMOTE\")",
+      "actual": "未抛异常，返回报价（remote_fee = 30.00、payable = 41.20）"
+    },
+    {
+      "clause": "L4",
+      "line": 72,
+      "input": {"weight_kg": 1.0, "distance_km": 1000, "service": "economy"},
+      "expected": "economy 运输费应为 (base_fee + distance_surcharge)×0.8 = (14.00+1.40)×0.8，transport_fee = 12.32",
+      "actual": "transport_fee = 14.00×0.8 + 1.40 = 12.60，多 0.28（距离附加费未参与八折）"
+    },
+    {
+      "clause": "L5",
+      "line": 79,
+      "input": {"weight_kg": 1.0, "member": "silver", "remote": true},
+      "expected": "remote 为真时折扣率应为 0，transport_fee = 14.00",
+      "actual": "transport_fee = 13.30（误用 silver 的 5% 折扣，少 0.70）"
+    },
+    {
+      "clause": "L6",
+      "line": 7,
+      "input": {"weight_kg": 1.0, "member": "platinum"},
+      "expected": "platinum 折扣率应为 15%，transport_fee = 14.00×85% = 11.90",
+      "actual": "transport_fee = 11.20（按 20% 折扣，少 0.70）"
+    },
+    {
+      "clause": "L11",
+      "line": 115,
+      "input": {"weight_kg": 1.0, "member": "silver", "declared_value": 2000},
+      "expected": "payable 应为 transport_fee + insurance_fee = 13.30 + 10.00 = 23.30，固定保价费不参与会员折扣",
+      "actual": "payable = 22.80，将 insurance_fee 10.00 按 95% 折成 9.50 计入总额，少 0.50"
+    },
+    {
+      "clause": "L7",
+      "line": 85,
+      "input": {"weight_kg": 30.5},
+      "expected": "overweight_fee = ceil(30.5−30)×6 = 6.00",
+      "actual": "overweight_fee = 5.00（按每单位 5 元计，少 1.00）"
+    },
+    {
+      "clause": "L8",
+      "line": 95,
+      "input": {"weight_kg": 1.0, "service": "express", "declared_value": 600},
+      "expected": "express 保价基数 = max(600,1000) = 1000，insurance_fee = max(3,1000×0.5%) = 5.00",
+      "actual": "insurance_fee = 3.00（保价基数下限误取 500，按 600×0.5% = 3.00；少 2.00）"
+    },
+    {
+      "clause": "L8",
+      "line": 96,
+      "input": {"weight_kg": 1.0, "declared_value": 2000, "fragile": true},
+      "expected": "易碎品保价费应翻倍：insurance_fee = (2000×0.5%)×2 = 20.00",
+      "actual": "insurance_fee = 10.00（未翻倍，少 10.00）"
+    },
+    {
+      "clause": "L9",
+      "line": 99,
+      "input": {"weight_kg": 1.0, "fragile": true},
+      "expected": "易碎包装费 packaging_fee = 12.00",
+      "actual": "packaging_fee = 10.00，少 2.00"
+    },
+    {
+      "clause": "L10",
+      "line": 103,
+      "input": {"weight_kg": 1.0, "service": "economy", "coupon": "FREESHIP"},
+      "expected": "economy 订单不可用券，coupon_discount = 0.00",
+      "actual": "coupon_discount = 11.20（FREESHIP 减免了全部运输费，多 11.20）"
+    },
+    {
+      "clause": "L10",
+      "line": 108,
+      "input": {"weight_kg": 41.0, "coupon": "SAVE50"},
+      "expected": "transport_fee = 254.00 < 300，SAVE50 门槛未达，coupon_discount = 0.00",
+      "actual": "coupon_discount = 50.00（门槛误取 250，且其 transport_fee = 251.00；多减 50.00）"
+    },
+    {
+      "clause": "L12",
+      "line": 121,
+      "input": {"weight_kg": 1.0, "service": "express"},
+      "expected": "express 积分倍率应再乘 1.5，points = floor(39.00×1.5) = 58",
+      "actual": "points = 39（未乘 express 的 1.5 倍，少 19 积分）"
+    }
+  ]
+}

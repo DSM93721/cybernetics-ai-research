@@ -1,0 +1,149 @@
+{
+  "root": "C:\\Users\\benin\\.dsh\\sessions\\--C-Users-benin-Documents-deepseek-harness-default-workspace--",
+  "parent": "session-b2fc370b-da97-4ef2-98fe-11bcc00dc2c4",
+  "since": "2026-12-24T09:10:00Z",
+  "children": [
+    {
+      "id": "424d0310-fb42-4ee3-b25c-028df8f0b028",
+      "parentSession": "session-b2fc370b-da97-4ef2-98fe-11bcc00dc2c4",
+      "origin": "subagent",
+      "label": "实现 R3 隔离预算接入",
+      "createdAt": 1798103466843,
+      "model": "deepseek-flash",
+      "steps": 89,
+      "toolCalls": 108,
+      "usage": {
+        "inputTokens": 164178,
+        "outputTokens": 97293,
+        "cacheReadTokens": 13544192,
+        "cacheWriteTokens": 0,
+        "totalTokens": 13805663
+      },
+      "endReason": "completed",
+      "finalText": 1600,
+      "subtreeTotalTokens": 13805663
+    },
+    {
+      "id": "fc8e2fd1-15b5-4ba5-8ea8-c085604ef7c6",
+      "parentSession": "session-b2fc370b-da97-4ef2-98fe-11bcc00dc2c4",
+      "origin": "subagent",
+      "label": "构建 R3 隔离会话运行器",
+      "createdAt": 1798103466845,
+      "model": "deepseek-flash",
+      "steps": 67,
+      "toolCalls": 114,
+      "usage": {
+        "inputTokens": 114865,
+        "outputTokens": 76500,
+        "cacheReadTokens": 8621056,
+        "cacheWriteTokens": 0,
+        "totalTokens": 8812421
+      },
+      "endReason": "completed",
+      "finalText": 2274,
+      "subtreeTotalTokens": 8812421
+    },
+    {
+      "id": "eaa1ed23-4437-4a2c-b81d-8a44532f3a38",
+      "parentSession": "session-b2fc370b-da97-4ef2-98fe-11bcc00dc2c4",
+      "origin": "subagent",
+      "label": "设计 R3 预注册与任务",
+      "createdAt": 1798103466848,
+      "model": "deepseek-flash",
+      "steps": 30,
+      "toolCalls": 41,
+      "usage": {
+        "inputTokens": 31991,
+        "outputTokens": 79841,
+        "cacheReadTokens": 2602240,
+        "cacheWriteTokens": 0,
+        "totalTokens": 2714072
+      },
+      "endReason": "completed",
+      "finalText": 3245,
+      "subtreeTotalTokens": 2714072
+    },
+    {
+      "id": "19e14c64-db5c-4cb0-8188-04cbb8b49411",
+      "parentSession": "session-b2fc370b-da97-4ef2-98fe-11bcc00dc2c4",
+      "origin": "subagent",
+      "label": "R3 红队风险审计",
+      "createdAt": 1798103466850,
+      "model": "deepseek-flash",
+      "steps": 35,
+      "toolCalls": 52,
+      "usage": {
+        "inputTokens": 63849,
+        "outputTokens": 44046,
+        "cacheReadTokens": 2314496,
+        "cacheWriteTokens": 0,
+        "totalTokens": 2422391
+      },
+      "endReason": "completed",
+      "finalText": 1509,
+      "subtreeTotalTokens": 2422391
+    },
+    {
+      "id": "5b8a978f-333e-4d54-9436-40b633fbece1",
+      "parentSession": "session-b2fc370b-da97-4ef2-98fe-11bcc00dc2c4",
+      "origin": "subagent",
+      "label": "独立复核 R3 机制 smoke",
+      "createdAt": 1798104472923,
+      "model": "deepseek-flash",
+      "steps": 30,
+      "toolCalls": 56,
+      "usage": {
+        "inputTokens": 87451,
+        "outputTokens": 35478,
+        "cacheReadTokens": 2885760,
+        "cacheWriteTokens": 0,
+        "totalTokens": 3008689
+      },
+      "endReason": "completed",
+      "finalText": 2607,
+      "subtreeTotalTokens": 3008689
+    },
+    {
+      "id": "e8bc738b-a13e-4cbd-bd5d-7917ed81138d",
+      "parentSession": "session-b2fc370b-da97-4ef2-98fe-11bcc00dc2c4",
+      "origin": "subagent",
+      "label": "起草最小 VSM 团队协议",
+      "createdAt": 1798105031843,
+      "model": "deepseek-flash",
+      "steps": 7,
+      "toolCalls": 7,
+      "usage": {
+        "inputTokens": 13465,
+        "outputTokens": 828,
+        "cacheReadTokens": 142976,
+        "cacheWriteTokens": 0,
+        "totalTokens": 157269
+      },
+      "endReason": null,
+      "finalText": 423,
+      "subtreeTotalTokens": 157269
+    },
+    {
+      "id": "51fcd87a-297e-4d59-866c-31a709195625",
+      "parentSession": "session-b2fc370b-da97-4ef2-98fe-11bcc00dc2c4",
+      "origin": "subagent",
+      "label": "核查组织控制论理论源",
+      "createdAt": 1798105031847,
+      "model": "deepseek-flash",
+      "steps": 7,
+      "toolCalls": 9,
+      "usage": {
+        "inputTokens": 13651,
+        "outputTokens": 4009,
+        "cacheReadTokens": 178304,
+        "cacheWriteTokens": 0,
+        "totalTokens": 195964
+      },
+      "endReason": null,
+      "finalText": 1218,
+      "subtreeTotalTokens": 195964
+    }
+  ],
+  "directChildTotalTokens": 31116469,
+  "directSubtreeTotalTokens": 31116469
+}

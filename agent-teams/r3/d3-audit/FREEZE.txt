@@ -1,0 +1,20 @@
+frozen_at=2026-12-24T19:09:36.8637670+08:00
+note=r3 D3 hidden-contract audit, 18 planted mutations; freeze before any arm run
+e15634ec52dc04cd1f3caa58aeddde11069158e76b820fc243271d7334d84583  task\spec.md  lines=57
+a38677233261b9c049231f79522ea4beebeb045e91b1755895ec14f90388ce05  task\rules.py  lines=130
+5d2460a6284caea6a4e76c3f2bc619fdd34f719bb1c86b2ce102b53ea261b2ca  task\PROMPT.md  lines=26
+a1486c59e603eeb9a15edd1b6c11f60b3aa5af1a62e6e439c5870119c818723d  hidden\reference.py  lines=139
+cffd5a4f45068597e714075af357021289e35d563374edc14e4c5892a5ac0115  hidden\key.json  lines=801
+f20a857decb79284bd85d0a9ddc22cc1e39109338606c81ee8fdceb17313557d  hidden\build_key.py  lines=240
+8bc53e512883ff14956ba7845ac07ef8c7f7c315533ec14b7613e5722a16b99a  hidden\score.py  lines=150
+9356cfb1e7de89be7892bc963cb2748a3fd0d3080748dfb7b89089028516272f  hidden\selftest.py  lines=33
+
+AMENDMENT A2 (2026-12-24, after screening result, before verdict): accept clause aliases for M08 {L4,L5}, M09 {L5,L6}, M11 {L6,L11}
+6813cc81ecfe84d7826b056900c50ae6a5a21fedf8261de369a9cc3c35cc08e9  hidden\build_key.py
+e6c398ff91be31c9197e7643c0493972156d6dbb3d3102f78cd9a7f7779dc2a5  hidden\key.json
+c8d7a9f198b0fe9d44071302c1dfbeb24d4197d2feff40304385d280d2a3637b  hidden\score.py
+9356cfb1e7de89be7892bc963cb2748a3fd0d3080748dfb7b89089028516272f  hidden\selftest.py
+a1486c59e603eeb9a15edd1b6c11f60b3aa5af1a62e6e439c5870119c818723d  hidden\reference.py
+e15634ec52dc04cd1f3caa58aeddde11069158e76b820fc243271d7334d84583  task\spec.md
+a38677233261b9c049231f79522ea4beebeb045e91b1755895ec14f90388ce05  task\rules.py
+5d2460a6284caea6a4e76c3f2bc619fdd34f719bb1c86b2ce102b53ea261b2ca  task\PROMPT.md

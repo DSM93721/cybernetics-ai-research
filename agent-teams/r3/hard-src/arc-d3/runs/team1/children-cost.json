@@ -1,0 +1,389 @@
+{
+  "root": "C:\\Users\\benin\\.dsh\\sessions\\--C-Users-benin-Documents-deepseek-harness-default-workspace--",
+  "parent": "session-6ef4eec4-202c-47fc-9eeb-1dcddee94f85",
+  "since": null,
+  "children": [
+    {
+      "id": "f1979bb5-da71-4f70-a3c2-c87cc52b9fa0",
+      "parentSession": "session-6ef4eec4-202c-47fc-9eeb-1dcddee94f85",
+      "origin": "subagent",
+      "label": "Single-agent D3 screening run",
+      "createdAt": 1798110613663,
+      "model": "deepseek-flash",
+      "steps": 8,
+      "toolCalls": 8,
+      "usage": {
+        "inputTokens": 13945,
+        "outputTokens": 26050,
+        "cacheReadTokens": 328704,
+        "cacheWriteTokens": 0,
+        "totalTokens": 368699
+      },
+      "endReason": "completed",
+      "finalText": 248,
+      "subtreeTotalTokens": 368699
+    },
+    {
+      "id": "c6d74b55-ae5e-49ec-ac61-7b92081b9401",
+      "parentSession": "session-6ef4eec4-202c-47fc-9eeb-1dcddee94f85",
+      "origin": "subagent",
+      "label": "Single-agent v2 D3 screening",
+      "createdAt": 1798110970574,
+      "model": "deepseek-flash",
+      "steps": 14,
+      "toolCalls": 19,
+      "usage": {
+        "inputTokens": 71035,
+        "outputTokens": 47479,
+        "cacheReadTokens": 986240,
+        "cacheWriteTokens": 0,
+        "totalTokens": 1104754
+      },
+      "endReason": "completed",
+      "finalText": 5598,
+      "subtreeTotalTokens": 1104754
+    },
+    {
+      "id": "b05872d6-a800-4757-9d31-01735fdba5dd",
+      "parentSession": "session-6ef4eec4-202c-47fc-9eeb-1dcddee94f85",
+      "origin": "subagent",
+      "label": "Single-agent v3 design screening",
+      "createdAt": 1798111394364,
+      "model": "deepseek-flash",
+      "steps": 3,
+      "toolCalls": 2,
+      "usage": {
+        "inputTokens": 3568,
+        "outputTokens": 6693,
+        "cacheReadTokens": 68480,
+        "cacheWriteTokens": 0,
+        "totalTokens": 78741
+      },
+      "endReason": "completed",
+      "finalText": 1002,
+      "subtreeTotalTokens": 78741
+    },
+    {
+      "id": "d3aa7869-2d8d-4b43-9ae3-e3e1fc2dd3a8",
+      "parentSession": "session-6ef4eec4-202c-47fc-9eeb-1dcddee94f85",
+      "origin": "subagent",
+      "label": "Single-agent GPQA 12-item screening",
+      "createdAt": 1798111850176,
+      "model": "deepseek-flash",
+      "steps": 18,
+      "toolCalls": 17,
+      "usage": {
+        "inputTokens": 13570,
+        "outputTokens": 116959,
+        "cacheReadTokens": 1315584,
+        "cacheWriteTokens": 0,
+        "totalTokens": 1446113
+      },
+      "endReason": "completed",
+      "finalText": 314,
+      "subtreeTotalTokens": 1446113
+    },
+    {
+      "id": "72862881-d336-4387-8a8f-cd0997b0fadd",
+      "parentSession": "session-6ef4eec4-202c-47fc-9eeb-1dcddee94f85",
+      "origin": "subagent",
+      "label": "Single-agent ARC-AGI-2 screening",
+      "createdAt": 1798112491877,
+      "model": "deepseek-flash",
+      "steps": 75,
+      "toolCalls": 74,
+      "usage": {
+        "inputTokens": 119890,
+        "outputTokens": 198698,
+        "cacheReadTokens": 16080256,
+        "cacheWriteTokens": 0,
+        "totalTokens": 16398844
+      },
+      "endReason": "completed",
+      "finalText": 1079,
+      "subtreeTotalTokens": 16398844
+    },
+    {
+      "id": "d61ca161-cb1f-4850-b089-bd1220ed555c",
+      "parentSession": "session-6ef4eec4-202c-47fc-9eeb-1dcddee94f85",
+      "origin": "subagent",
+      "label": "Orchestrate team arm on ARC exam",
+      "createdAt": 1798113912288,
+      "model": "deepseek-flash",
+      "steps": 5,
+      "toolCalls": 12,
+      "usage": {
+        "inputTokens": 4422,
+        "outputTokens": 4544,
+        "cacheReadTokens": 115968,
+        "cacheWriteTokens": 0,
+        "totalTokens": 124934
+      },
+      "endReason": "completed",
+      "finalText": 1005,
+      "subtreeTotalTokens": 124934
+    },
+    {
+      "id": "2df404db-2917-44ff-9b18-c7451cf0221e",
+      "parentSession": "session-6ef4eec4-202c-47fc-9eeb-1dcddee94f85",
+      "origin": "subagent",
+      "label": "Team arm R1 role A",
+      "createdAt": 1798113946721,
+      "model": "deepseek-flash",
+      "steps": 26,
+      "toolCalls": 25,
+      "usage": {
+        "inputTokens": 29717,
+        "outputTokens": 30395,
+        "cacheReadTokens": 1346176,
+        "cacheWriteTokens": 0,
+        "totalTokens": 1406288
+      },
+      "endReason": "completed",
+      "finalText": 238,
+      "subtreeTotalTokens": 1406288
+    },
+    {
+      "id": "e012eab7-5d0f-402d-bdb5-274b79f76bf0",
+      "parentSession": "session-6ef4eec4-202c-47fc-9eeb-1dcddee94f85",
+      "origin": "subagent",
+      "label": "Team arm R1 role B",
+      "createdAt": 1798113946723,
+      "model": "deepseek-flash",
+      "steps": 36,
+      "toolCalls": 35,
+      "usage": {
+        "inputTokens": 72941,
+        "outputTokens": 52785,
+        "cacheReadTokens": 3704576,
+        "cacheWriteTokens": 0,
+        "totalTokens": 3830302
+      },
+      "endReason": "completed",
+      "finalText": 454,
+      "subtreeTotalTokens": 3830302
+    },
+    {
+      "id": "6d46c7b7-b951-4118-bcb8-4d408790cf07",
+      "parentSession": "session-6ef4eec4-202c-47fc-9eeb-1dcddee94f85",
+      "origin": "subagent",
+      "label": "Team arm R1 role C",
+      "createdAt": 1798113946725,
+      "model": "deepseek-flash",
+      "steps": 17,
+      "toolCalls": 17,
+      "usage": {
+        "inputTokens": 30205,
+        "outputTokens": 39436,
+        "cacheReadTokens": 864384,
+        "cacheWriteTokens": 0,
+        "totalTokens": 934025
+      },
+      "endReason": "completed",
+      "finalText": 4101,
+      "subtreeTotalTokens": 934025
+    },
+    {
+      "id": "fefa901e-aa97-4136-9430-081b71388409",
+      "parentSession": "session-6ef4eec4-202c-47fc-9eeb-1dcddee94f85",
+      "origin": "subagent",
+      "label": "Team arm R1 role D",
+      "createdAt": 1798113946730,
+      "model": "deepseek-flash",
+      "steps": 24,
+      "toolCalls": 23,
+      "usage": {
+        "inputTokens": 27544,
+        "outputTokens": 62727,
+        "cacheReadTokens": 1704576,
+        "cacheWriteTokens": 0,
+        "totalTokens": 1794847
+      },
+      "endReason": "completed",
+      "finalText": 242,
+      "subtreeTotalTokens": 1794847
+    },
+    {
+      "id": "a6fa02bc-f408-414b-92d0-3b74dca4a581",
+      "parentSession": "session-6ef4eec4-202c-47fc-9eeb-1dcddee94f85",
+      "origin": "subagent",
+      "label": "Team arm R1 role E",
+      "createdAt": 1798113946734,
+      "model": "deepseek-flash",
+      "steps": 15,
+      "toolCalls": 14,
+      "usage": {
+        "inputTokens": 23293,
+        "outputTokens": 63700,
+        "cacheReadTokens": 694144,
+        "cacheWriteTokens": 0,
+        "totalTokens": 781137
+      },
+      "endReason": "completed",
+      "finalText": 585,
+      "subtreeTotalTokens": 781137
+    },
+    {
+      "id": "363f3940-97c3-4588-a8bf-107cfa9b74e0",
+      "parentSession": "session-6ef4eec4-202c-47fc-9eeb-1dcddee94f85",
+      "origin": "subagent",
+      "label": "Team arm R1 role F",
+      "createdAt": 1798113946738,
+      "model": "deepseek-flash",
+      "steps": 19,
+      "toolCalls": 18,
+      "usage": {
+        "inputTokens": 26773,
+        "outputTokens": 33261,
+        "cacheReadTokens": 948352,
+        "cacheWriteTokens": 0,
+        "totalTokens": 1008386
+      },
+      "endReason": "completed",
+      "finalText": 227,
+      "subtreeTotalTokens": 1008386
+    },
+    {
+      "id": "5a3168c5-1444-41f3-ad74-8812a4f42139",
+      "parentSession": "session-6ef4eec4-202c-47fc-9eeb-1dcddee94f85",
+      "origin": "subagent",
+      "label": "Team arm R2 role A",
+      "createdAt": 1798114554039,
+      "model": "deepseek-flash",
+      "steps": 36,
+      "toolCalls": 36,
+      "usage": {
+        "inputTokens": 79686,
+        "outputTokens": 59296,
+        "cacheReadTokens": 4091520,
+        "cacheWriteTokens": 0,
+        "totalTokens": 4230502
+      },
+      "endReason": "completed",
+      "finalText": 986,
+      "subtreeTotalTokens": 4230502
+    },
+    {
+      "id": "fa6967d5-b765-473c-bcb9-9bf74c4efb3f",
+      "parentSession": "session-6ef4eec4-202c-47fc-9eeb-1dcddee94f85",
+      "origin": "subagent",
+      "label": "Team arm R2 role B",
+      "createdAt": 1798114554041,
+      "model": "deepseek-flash",
+      "steps": 30,
+      "toolCalls": 29,
+      "usage": {
+        "inputTokens": 78873,
+        "outputTokens": 68489,
+        "cacheReadTokens": 2963968,
+        "cacheWriteTokens": 0,
+        "totalTokens": 3111330
+      },
+      "endReason": "completed",
+      "finalText": 669,
+      "subtreeTotalTokens": 3111330
+    },
+    {
+      "id": "9aacf026-3191-49bb-8ffe-d3be15fa6f49",
+      "parentSession": "session-6ef4eec4-202c-47fc-9eeb-1dcddee94f85",
+      "origin": "subagent",
+      "label": "Team arm R2 role C",
+      "createdAt": 1798114554043,
+      "model": "deepseek-flash",
+      "steps": 18,
+      "toolCalls": 18,
+      "usage": {
+        "inputTokens": 63819,
+        "outputTokens": 43841,
+        "cacheReadTokens": 1573888,
+        "cacheWriteTokens": 0,
+        "totalTokens": 1681548
+      },
+      "endReason": "completed",
+      "finalText": 733,
+      "subtreeTotalTokens": 1681548
+    },
+    {
+      "id": "9503f367-bc3f-42ff-a2bf-942dd83efe38",
+      "parentSession": "session-6ef4eec4-202c-47fc-9eeb-1dcddee94f85",
+      "origin": "subagent",
+      "label": "Team arm R2 role D",
+      "createdAt": 1798114554046,
+      "model": "deepseek-flash",
+      "steps": 29,
+      "toolCalls": 28,
+      "usage": {
+        "inputTokens": 68878,
+        "outputTokens": 63978,
+        "cacheReadTokens": 2974464,
+        "cacheWriteTokens": 0,
+        "totalTokens": 3107320
+      },
+      "endReason": "completed",
+      "finalText": 847,
+      "subtreeTotalTokens": 3107320
+    },
+    {
+      "id": "df62225b-cbdc-49d3-9f84-6b4adb3b108c",
+      "parentSession": "session-6ef4eec4-202c-47fc-9eeb-1dcddee94f85",
+      "origin": "subagent",
+      "label": "Team arm R2 role E",
+      "createdAt": 1798114554049,
+      "model": "deepseek-flash",
+      "steps": 17,
+      "toolCalls": 16,
+      "usage": {
+        "inputTokens": 70992,
+        "outputTokens": 59370,
+        "cacheReadTokens": 1514112,
+        "cacheWriteTokens": 0,
+        "totalTokens": 1644474
+      },
+      "endReason": "completed",
+      "finalText": 273,
+      "subtreeTotalTokens": 1644474
+    },
+    {
+      "id": "2aab443e-ed29-490e-a283-08dd43c55766",
+      "parentSession": "session-6ef4eec4-202c-47fc-9eeb-1dcddee94f85",
+      "origin": "subagent",
+      "label": "Team arm R2 role F",
+      "createdAt": 1798114554051,
+      "model": "deepseek-flash",
+      "steps": 13,
+      "toolCalls": 15,
+      "usage": {
+        "inputTokens": 76072,
+        "outputTokens": 42918,
+        "cacheReadTokens": 1037568,
+        "cacheWriteTokens": 0,
+        "totalTokens": 1156558
+      },
+      "endReason": "completed",
+      "finalText": 626,
+      "subtreeTotalTokens": 1156558
+    },
+    {
+      "id": "125c5eef-dc86-4ce5-af32-6173d00c2f82",
+      "parentSession": "session-6ef4eec4-202c-47fc-9eeb-1dcddee94f85",
+      "origin": "subagent",
+      "label": "Team arm neutral compiler",
+      "createdAt": 1798115184921,
+      "model": "deepseek-flash",
+      "steps": 48,
+      "toolCalls": 47,
+      "usage": {
+        "inputTokens": 91161,
+        "outputTokens": 114545,
+        "cacheReadTokens": 6716288,
+        "cacheWriteTokens": 0,
+        "totalTokens": 6921994
+      },
+      "endReason": "completed",
+      "finalText": 2727,
+      "subtreeTotalTokens": 6921994
+    }
+  ],
+  "directChildTotalTokens": 51130796,
+  "directSubtreeTotalTokens": 51130796
+}

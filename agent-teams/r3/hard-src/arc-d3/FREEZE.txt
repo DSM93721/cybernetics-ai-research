@@ -1,0 +1,7 @@
+frozen_at=2026-12-24T19:41:27.0636481+08:00
+note=ARC-AGI-2 public eval: first 12 single-test tasks by task id; exact grid match; freeze before single-arm screening
+30caba2fec883d699164de459ca09e70c1080e26fccab6904c7fd8adbe939093  task\EXAM.md
+5030021d5c9218c9916d457b5b36bb9c6219ab4cc92c79f5872155ada823dbb5  hidden\key.json
+01852c5f5fccde8f3167d1cd2446c872a11f50aec05c20c3b86ab66987d8ed86  score.py
+418276766f7364d8bd36573acb9c91508789c75bd6f5022ff6d1523b973c9158  selftest.py
+4f19e1fda6e1ffb727b72a1ecf2ce63356bd064ee8a5848963d8bce9bed8426b  make_exam.py

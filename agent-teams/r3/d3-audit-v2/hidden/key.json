@@ -1,0 +1,2152 @@
+{
+ "schema": "d3-audit-v2-key",
+ "n": 40,
+ "regions": {
+  "north": {
+   "name": "华北",
+   "first": 14.0,
+   "extra": 3.0,
+   "express": 25.0,
+   "members": [
+    0.05,
+    0.1,
+    0.15
+   ],
+   "muts": [
+    "T01",
+    "T04",
+    "T08",
+    "T12",
+    "T17"
+   ]
+  },
+  "east": {
+   "name": "华东",
+   "first": 15.0,
+   "extra": 3.5,
+   "express": 28.0,
+   "members": [
+    0.04,
+    0.09,
+    0.14
+   ],
+   "muts": [
+    "T02",
+    "T05",
+    "T09",
+    "T14",
+    "T20"
+   ]
+  },
+  "south": {
+   "name": "华南",
+   "first": 13.0,
+   "extra": 2.5,
+   "express": 22.0,
+   "members": [
+    0.05,
+    0.11,
+    0.16
+   ],
+   "muts": [
+    "T03",
+    "T06",
+    "T10",
+    "T15",
+    "T18"
+   ]
+  },
+  "west": {
+   "name": "华西",
+   "first": 12.0,
+   "extra": 3.0,
+   "express": 25.0,
+   "members": [
+    0.06,
+    0.12,
+    0.18
+   ],
+   "muts": [
+    "T07",
+    "T11",
+    "T13",
+    "T16",
+    "T21"
+   ]
+  },
+  "central": {
+   "name": "华中",
+   "first": 14.0,
+   "extra": 2.8,
+   "express": 24.0,
+   "members": [
+    0.05,
+    0.1,
+    0.15
+   ],
+   "muts": [
+    "T01",
+    "T05",
+    "T09",
+    "T13",
+    "T22"
+   ]
+  },
+  "northeast": {
+   "name": "东北",
+   "first": 16.0,
+   "extra": 3.2,
+   "express": 26.0,
+   "members": [
+    0.04,
+    0.08,
+    0.13
+   ],
+   "muts": [
+    "T02",
+    "T06",
+    "T11",
+    "T17",
+    "T24"
+   ]
+  },
+  "southwest": {
+   "name": "西南",
+   "first": 13.0,
+   "extra": 2.8,
+   "express": 23.0,
+   "members": [
+    0.07,
+    0.12,
+    0.17
+   ],
+   "muts": [
+    "T03",
+    "T07",
+    "T12",
+    "T18",
+    "T20"
+   ]
+  },
+  "northwest": {
+   "name": "西北",
+   "first": 15.0,
+   "extra": 3.4,
+   "express": 27.0,
+   "members": [
+    0.05,
+    0.09,
+    0.16
+   ],
+   "muts": [
+    "T04",
+    "T08",
+    "T10",
+    "T14",
+    "T15"
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "north:T01",
+   "region": "north",
+   "tpl": "T01",
+   "clause": "L1",
+   "clauses": [
+    "L1"
+   ],
+   "line": 46,
+   "desc": "economy 体积重系数写成 250（应为 200）",
+   "repro": {
+    "weight_kg": 1.0,
+    "distance_km": 100,
+    "service": "economy",
+    "member": "gold",
+    "volume_m3": 0.02
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 4.0,
+     "base_fee": 32.0,
+     "distance_surcharge": 0.0,
+     "transport_fee": 23.04,
+     "overweight_fee": 0.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 0.0,
+     "coupon_discount": 0.0,
+     "payable": 23.04,
+     "points": 23
+    }
+   },
+   "actual": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 5.0,
+     "base_fee": 38.0,
+     "distance_surcharge": 0.0,
+     "transport_fee": 27.36,
+     "overweight_fee": 0.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 0.0,
+     "coupon_discount": 0.0,
+     "payable": 27.36,
+     "points": 27
+    }
+   },
+   "ref_anchor": "    volume_factor = 200.0 if service == \"economy\" else 250.0",
+   "bug_anchor": "    volume_factor = 250.0"
+  },
+  {
+   "id": "north:T04",
+   "region": "north",
+   "tpl": "T04",
+   "clause": "L3",
+   "clauses": [
+    "L3"
+   ],
+   "line": 63,
+   "desc": "距离 1200 边界用 <（应 <=）",
+   "repro": {
+    "weight_kg": 0.5,
+    "distance_km": 1200,
+    "service": "standard"
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 0.5,
+     "base_fee": 14.0,
+     "distance_surcharge": 1.4,
+     "transport_fee": 15.4,
+     "overweight_fee": 0.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 0.0,
+     "coupon_discount": 0.0,
+     "payable": 15.4,
+     "points": 15
+    }
+   },
+   "actual": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 0.5,
+     "base_fee": 14.0,
+     "distance_surcharge": 3.5,
+     "transport_fee": 17.5,
+     "overweight_fee": 0.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 0.0,
+     "coupon_discount": 0.0,
+     "payable": 17.5,
+     "points": 17
+    }
+   },
+   "ref_anchor": "    elif distance <= 1200:",
+   "bug_anchor": "    elif distance < 1200:"
+  },
+  {
+   "id": "north:T08",
+   "region": "north",
+   "tpl": "T08",
+   "clause": "L5",
+   "clauses": [
+    "L4",
+    "L5"
+   ],
+   "line": 52,
+   "desc": "缺少 economy+remote 的拒绝分支",
+   "repro": {
+    "weight_kg": 1.0,
+    "distance_km": 100,
+    "remote": true,
+    "service": "economy"
+   },
+   "expected": {
+    "ok": false,
+    "error": "ValueError: ECONOMY_UNAVAILABLE_REMOTE"
+   },
+   "actual": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 1.0,
+     "base_fee": 14.0,
+     "distance_surcharge": 0.0,
+     "transport_fee": 11.2,
+     "overweight_fee": 0.0,
+     "remote_fee": 30.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 0.0,
+     "coupon_discount": 0.0,
+     "payable": 41.2,
+     "points": 41
+    }
+   },
+   "ref_anchor": "    if service == \"economy\" and remote:\n        raise ValueError(\"ECONOMY_UNAVAILABLE_REMOTE\")\n",
+   "bug_anchor": ""
+  },
+  {
+   "id": "north:T12",
+   "region": "north",
+   "tpl": "T12",
+   "clause": "L8",
+   "clauses": [
+    "L8"
+   ],
+   "line": 98,
+   "desc": "express 保价基数下限写成 500（应 1000）",
+   "repro": {
+    "weight_kg": 1.0,
+    "distance_km": 100,
+    "declared_value": 600,
+    "service": "express"
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 1.0,
+     "base_fee": 14.0,
+     "distance_surcharge": 0.0,
+     "transport_fee": 39.0,
+     "overweight_fee": 0.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 5.0,
+     "packaging_fee": 0.0,
+     "coupon_discount": 0.0,
+     "payable": 44.0,
+     "points": 66
+    }
+   },
+   "actual": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 1.0,
+     "base_fee": 14.0,
+     "distance_surcharge": 0.0,
+     "transport_fee": 39.0,
+     "overweight_fee": 0.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 3.0,
+     "packaging_fee": 0.0,
+     "coupon_discount": 0.0,
+     "payable": 42.0,
+     "points": 42
+    }
+   },
+   "ref_anchor": "            insured_base = max(declared, 1000.0)",
+   "bug_anchor": "            insured_base = max(declared, 500.0)"
+  },
+  {
+   "id": "north:T17",
+   "region": "north",
+   "tpl": "T17",
+   "clause": "L12",
+   "clauses": [
+    "L12"
+   ],
+   "line": 127,
+   "desc": "遗漏 express 积分 ×1.5",
+   "repro": {
+    "weight_kg": 0.5,
+    "distance_km": 0,
+    "service": "express"
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 0.5,
+     "base_fee": 14.0,
+     "distance_surcharge": 0.0,
+     "transport_fee": 39.0,
+     "overweight_fee": 0.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 0.0,
+     "coupon_discount": 0.0,
+     "payable": 39.0,
+     "points": 58
+    }
+   },
+   "actual": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 0.5,
+     "base_fee": 14.0,
+     "distance_surcharge": 0.0,
+     "transport_fee": 39.0,
+     "overweight_fee": 0.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 0.0,
+     "coupon_discount": 0.0,
+     "payable": 39.0,
+     "points": 39
+    }
+   },
+   "ref_anchor": "    if service == \"express\":\n        points_value *= 1.5\n",
+   "bug_anchor": ""
+  },
+  {
+   "id": "east:T02",
+   "region": "east",
+   "tpl": "T02",
+   "clause": "L1",
+   "clauses": [
+    "L1"
+   ],
+   "line": 48,
+   "desc": "计费重量向下取整到 0.5（应向上）",
+   "repro": {
+    "weight_kg": 1.1,
+    "distance_km": 0,
+    "service": "standard"
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 1.5,
+     "base_fee": 18.5,
+     "distance_surcharge": 0.0,
+     "transport_fee": 18.5,
+     "overweight_fee": 0.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 0.0,
+     "coupon_discount": 0.0,
+     "payable": 18.5,
+     "points": 18
+    }
+   },
+   "actual": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 1.0,
+     "base_fee": 15.0,
+     "distance_surcharge": 0.0,
+     "transport_fee": 15.0,
+     "overweight_fee": 0.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 0.0,
+     "coupon_discount": 0.0,
+     "payable": 15.0,
+     "points": 15
+    }
+   },
+   "ref_anchor": "    chargeable = max(0.5, _ceil_units(max(weight, volume_weight), 0.5) * 0.5)",
+   "bug_anchor": "    chargeable = max(0.5, math.floor(max(weight, volume_weight) * 2.0) * 0.5)"
+  },
+  {
+   "id": "east:T05",
+   "region": "east",
+   "tpl": "T05",
+   "clause": "L3",
+   "clauses": [
+    "L3"
+   ],
+   "line": 70,
+   "desc": "distance > 2000 按 40%（应 50%）",
+   "repro": {
+    "weight_kg": 0.5,
+    "distance_km": 2001,
+    "service": "standard"
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 0.5,
+     "base_fee": 15.0,
+     "distance_surcharge": 7.5,
+     "transport_fee": 22.5,
+     "overweight_fee": 0.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 0.0,
+     "coupon_discount": 0.0,
+     "payable": 22.5,
+     "points": 22
+    }
+   },
+   "actual": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 0.5,
+     "base_fee": 15.0,
+     "distance_surcharge": 6.0,
+     "transport_fee": 21.0,
+     "overweight_fee": 0.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 0.0,
+     "coupon_discount": 0.0,
+     "payable": 21.0,
+     "points": 21
+    }
+   },
+   "ref_anchor": "        distance_surcharge = base_fee * 0.50",
+   "bug_anchor": "        distance_surcharge = base_fee * 0.40"
+  },
+  {
+   "id": "east:T09",
+   "region": "east",
+   "tpl": "T09",
+   "clause": "L6",
+   "clauses": [
+    "L5",
+    "L6"
+   ],
+   "line": 81,
+   "desc": "remote 时会员折扣率未置 0",
+   "repro": {
+    "weight_kg": 1.0,
+    "distance_km": 100,
+    "remote": true,
+    "member": "gold"
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 1.0,
+     "base_fee": 15.0,
+     "distance_surcharge": 0.0,
+     "transport_fee": 15.0,
+     "overweight_fee": 0.0,
+     "remote_fee": 30.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 0.0,
+     "coupon_discount": 0.0,
+     "payable": 45.0,
+     "points": 45
+    }
+   },
+   "actual": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 1.0,
+     "base_fee": 15.0,
+     "distance_surcharge": 0.0,
+     "transport_fee": 13.65,
+     "overweight_fee": 0.0,
+     "remote_fee": 30.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 0.0,
+     "coupon_discount": 0.0,
+     "payable": 43.65,
+     "points": 43
+    }
+   },
+   "ref_anchor": "    if remote:\n        discount_rate = 0.0\n    else:\n        discount_rate = MEMBER_RATE[member]\n",
+   "bug_anchor": "    discount_rate = MEMBER_RATE[member]\n"
+  },
+  {
+   "id": "east:T14",
+   "region": "east",
+   "tpl": "T14",
+   "clause": "L9",
+   "clauses": [
+    "L9"
+   ],
+   "line": 103,
+   "desc": "易碎包装费写成 10（应 12）",
+   "repro": {
+    "weight_kg": 1.0,
+    "distance_km": 100,
+    "fragile": true,
+    "member": "gold"
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 1.0,
+     "base_fee": 15.0,
+     "distance_surcharge": 0.0,
+     "transport_fee": 13.65,
+     "overweight_fee": 0.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 12.0,
+     "coupon_discount": 0.0,
+     "payable": 25.65,
+     "points": 25
+    }
+   },
+   "actual": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 1.0,
+     "base_fee": 15.0,
+     "distance_surcharge": 0.0,
+     "transport_fee": 13.65,
+     "overweight_fee": 0.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 10.0,
+     "coupon_discount": 0.0,
+     "payable": 23.65,
+     "points": 23
+    }
+   },
+   "ref_anchor": "    packaging_fee = 12.0 if fragile else 0.0",
+   "bug_anchor": "    packaging_fee = 10.0 if fragile else 0.0"
+  },
+  {
+   "id": "east:T20",
+   "region": "east",
+   "tpl": "T20",
+   "clause": "L10",
+   "clauses": [
+    "L10"
+   ],
+   "line": 115,
+   "desc": "FREESHIP 上限写成 50（应 40）",
+   "repro": {
+    "weight_kg": 5.0,
+    "distance_km": 100,
+    "coupon": "FREESHIP"
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 5.0,
+     "base_fee": 43.0,
+     "distance_surcharge": 0.0,
+     "transport_fee": 43.0,
+     "overweight_fee": 0.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 0.0,
+     "coupon_discount": 40.0,
+     "payable": 3.0,
+     "points": 3
+    }
+   },
+   "actual": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 5.0,
+     "base_fee": 43.0,
+     "distance_surcharge": 0.0,
+     "transport_fee": 43.0,
+     "overweight_fee": 0.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 0.0,
+     "coupon_discount": 43.0,
+     "payable": 0.0,
+     "points": 0
+    }
+   },
+   "ref_anchor": "            coupon_discount = min(transport_fee, 40.0)",
+   "bug_anchor": "            coupon_discount = min(transport_fee, 50.0)"
+  },
+  {
+   "id": "south:T03",
+   "region": "south",
+   "tpl": "T03",
+   "clause": "L2",
+   "clauses": [
+    "L2"
+   ],
+   "line": 60,
+   "desc": "续重档位少算半个 kg：chargeable-1.0 写成 chargeable-1.5",
+   "repro": {
+    "weight_kg": 1.1,
+    "distance_km": 0,
+    "service": "standard"
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 1.5,
+     "base_fee": 15.5,
+     "distance_surcharge": 0.0,
+     "transport_fee": 15.5,
+     "overweight_fee": 0.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 0.0,
+     "coupon_discount": 0.0,
+     "payable": 15.5,
+     "points": 15
+    }
+   },
+   "actual": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 1.5,
+     "base_fee": 13.0,
+     "distance_surcharge": 0.0,
+     "transport_fee": 13.0,
+     "overweight_fee": 0.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 0.0,
+     "coupon_discount": 0.0,
+     "payable": 13.0,
+     "points": 13
+    }
+   },
+   "ref_anchor": "        base_fee = BASE_FIRST_KG + _ceil_units(chargeable - 1.0, 0.5) * BASE_EXTRA_PRICE",
+   "bug_anchor": "        base_fee = BASE_FIRST_KG + _ceil_units(chargeable - 1.5, 0.5) * BASE_EXTRA_PRICE"
+  },
+  {
+   "id": "south:T06",
+   "region": "south",
+   "tpl": "T06",
+   "clause": "L4",
+   "clauses": [
+    "L4"
+   ],
+   "line": 74,
+   "desc": "economy 的 0.8 只乘 base_fee，未乘距离附加",
+   "repro": {
+    "weight_kg": 0.5,
+    "distance_km": 800,
+    "service": "economy"
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 0.5,
+     "base_fee": 13.0,
+     "distance_surcharge": 1.3,
+     "transport_fee": 11.44,
+     "overweight_fee": 0.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 0.0,
+     "coupon_discount": 0.0,
+     "payable": 11.44,
+     "points": 11
+    }
+   },
+   "actual": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 0.5,
+     "base_fee": 13.0,
+     "distance_surcharge": 1.3,
+     "transport_fee": 11.7,
+     "overweight_fee": 0.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 0.0,
+     "coupon_discount": 0.0,
+     "payable": 11.7,
+     "points": 11
+    }
+   },
+   "ref_anchor": "        raw_transport = (base_fee + distance_surcharge) * ECONOMY_FACTOR",
+   "bug_anchor": "        raw_transport = base_fee * ECONOMY_FACTOR + distance_surcharge"
+  },
+  {
+   "id": "south:T10",
+   "region": "south",
+   "tpl": "T10",
+   "clause": "L6",
+   "clauses": [
+    "L6",
+    "L11"
+   ],
+   "line": 122,
+   "desc": "会员折扣错误作用于固定附加费",
+   "repro": {
+    "weight_kg": 1.0,
+    "distance_km": 100,
+    "fragile": true,
+    "member": "gold"
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 1.0,
+     "base_fee": 13.0,
+     "distance_surcharge": 0.0,
+     "transport_fee": 11.57,
+     "overweight_fee": 0.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 12.0,
+     "coupon_discount": 0.0,
+     "payable": 23.57,
+     "points": 23
+    }
+   },
+   "actual": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 1.0,
+     "base_fee": 13.0,
+     "distance_surcharge": 0.0,
+     "transport_fee": 11.57,
+     "overweight_fee": 0.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 12.0,
+     "coupon_discount": 0.0,
+     "payable": 22.25,
+     "points": 22
+    }
+   },
+   "ref_anchor": "    total = transport_fee + overweight_fee + remote_fee + insurance_fee + packaging_fee - coupon_discount",
+   "bug_anchor": "    total = transport_fee + (overweight_fee + remote_fee + insurance_fee + packaging_fee) * (1.0 - discount_rate) - coupon_discount"
+  },
+  {
+   "id": "south:T15",
+   "region": "south",
+   "tpl": "T15",
+   "clause": "L10",
+   "clauses": [
+    "L10"
+   ],
+   "line": 115,
+   "desc": "SAVE50 门槛写成 250（应 300）",
+   "repro": {
+    "weight_kg": 40.0,
+    "distance_km": 1800,
+    "coupon": "SAVE50"
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 40.0,
+     "base_fee": 208.0,
+     "distance_surcharge": 52.0,
+     "transport_fee": 260.0,
+     "overweight_fee": 60.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 0.0,
+     "coupon_discount": 0.0,
+     "payable": 320.0,
+     "points": 320
+    }
+   },
+   "actual": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 40.0,
+     "base_fee": 205.5,
+     "distance_surcharge": 51.38,
+     "transport_fee": 256.88,
+     "overweight_fee": 60.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 0.0,
+     "coupon_discount": 50.0,
+     "payable": 266.88,
+     "points": 266
+    }
+   },
+   "ref_anchor": "            if transport_fee >= 300.0:",
+   "bug_anchor": "            if transport_fee >= 250.0:"
+  },
+  {
+   "id": "south:T18",
+   "region": "south",
+   "tpl": "T18",
+   "clause": "L7",
+   "clauses": [
+    "L7"
+   ],
+   "line": 90,
+   "desc": "超重费对不足 1kg 部分用了 round 而不是 ceil",
+   "repro": {
+    "weight_kg": 30.5,
+    "distance_km": 0,
+    "service": "standard"
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 30.5,
+     "base_fee": 160.5,
+     "distance_surcharge": 0.0,
+     "transport_fee": 160.5,
+     "overweight_fee": 6.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 0.0,
+     "coupon_discount": 0.0,
+     "payable": 166.5,
+     "points": 166
+    }
+   },
+   "actual": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 30.5,
+     "base_fee": 158.0,
+     "distance_surcharge": 0.0,
+     "transport_fee": 158.0,
+     "overweight_fee": 0.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 0.0,
+     "coupon_discount": 0.0,
+     "payable": 158.0,
+     "points": 158
+    }
+   },
+   "ref_anchor": "        overweight_fee = math.ceil(chargeable - 30.0 - 1e-9) * 6.0",
+   "bug_anchor": "        overweight_fee = round(chargeable - 30.0 - 1e-9) * 6.0"
+  },
+  {
+   "id": "west:T07",
+   "region": "west",
+   "tpl": "T07",
+   "clause": "L4",
+   "clauses": [
+    "L4"
+   ],
+   "line": 51,
+   "desc": "economy 距离上限写成 2000（应 1500）",
+   "repro": {
+    "weight_kg": 0.5,
+    "distance_km": 1600,
+    "service": "economy"
+   },
+   "expected": {
+    "ok": false,
+    "error": "ValueError: ECONOMY_UNAVAILABLE"
+   },
+   "actual": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 0.5,
+     "base_fee": 12.0,
+     "distance_surcharge": 3.0,
+     "transport_fee": 12.0,
+     "overweight_fee": 0.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 0.0,
+     "coupon_discount": 0.0,
+     "payable": 12.0,
+     "points": 12
+    }
+   },
+   "ref_anchor": "    if service == \"economy\" and distance > 1500:",
+   "bug_anchor": "    if service == \"economy\" and distance > 2000:"
+  },
+  {
+   "id": "west:T11",
+   "region": "west",
+   "tpl": "T11",
+   "clause": "L7",
+   "clauses": [
+    "L7"
+   ],
+   "line": 90,
+   "desc": "超重费每 kg 5 元（应 6 元）",
+   "repro": {
+    "weight_kg": 30.5,
+    "distance_km": 0,
+    "service": "standard"
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 30.5,
+     "base_fee": 189.0,
+     "distance_surcharge": 0.0,
+     "transport_fee": 189.0,
+     "overweight_fee": 6.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 0.0,
+     "coupon_discount": 0.0,
+     "payable": 195.0,
+     "points": 195
+    }
+   },
+   "actual": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 30.5,
+     "base_fee": 189.0,
+     "distance_surcharge": 0.0,
+     "transport_fee": 189.0,
+     "overweight_fee": 5.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 0.0,
+     "coupon_discount": 0.0,
+     "payable": 194.0,
+     "points": 194
+    }
+   },
+   "ref_anchor": "        overweight_fee = math.ceil(chargeable - 30.0 - 1e-9) * 6.0",
+   "bug_anchor": "        overweight_fee = math.ceil(chargeable - 30.0 - 1e-9) * 5.0"
+  },
+  {
+   "id": "west:T13",
+   "region": "west",
+   "tpl": "T13",
+   "clause": "L8",
+   "clauses": [
+    "L8"
+   ],
+   "line": 103,
+   "desc": "遗漏 fragile 时保价费 ×2",
+   "repro": {
+    "weight_kg": 1.0,
+    "distance_km": 100,
+    "fragile": true,
+    "declared_value": 2000,
+    "member": "silver"
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 1.0,
+     "base_fee": 12.0,
+     "distance_surcharge": 0.0,
+     "transport_fee": 11.28,
+     "overweight_fee": 0.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 20.0,
+     "packaging_fee": 12.0,
+     "coupon_discount": 0.0,
+     "payable": 43.28,
+     "points": 43
+    }
+   },
+   "actual": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 1.0,
+     "base_fee": 12.0,
+     "distance_surcharge": 0.0,
+     "transport_fee": 11.28,
+     "overweight_fee": 0.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 10.0,
+     "packaging_fee": 12.0,
+     "coupon_discount": 0.0,
+     "payable": 33.28,
+     "points": 33
+    }
+   },
+   "ref_anchor": "        if fragile:\n            insurance_fee *= 2.0\n",
+   "bug_anchor": ""
+  },
+  {
+   "id": "west:T16",
+   "region": "west",
+   "tpl": "T16",
+   "clause": "L10",
+   "clauses": [
+    "L10"
+   ],
+   "line": 108,
+   "desc": "economy 优惠券排除失效",
+   "repro": {
+    "weight_kg": 31.0,
+    "distance_km": 100,
+    "coupon": "SAVE20",
+    "service": "economy"
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 31.0,
+     "base_fee": 192.0,
+     "distance_surcharge": 0.0,
+     "transport_fee": 153.6,
+     "overweight_fee": 6.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 0.0,
+     "coupon_discount": 0.0,
+     "payable": 159.6,
+     "points": 159
+    }
+   },
+   "actual": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 31.0,
+     "base_fee": 192.0,
+     "distance_surcharge": 0.0,
+     "transport_fee": 153.6,
+     "overweight_fee": 5.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 0.0,
+     "coupon_discount": 20.0,
+     "payable": 138.6,
+     "points": 138
+    }
+   },
+   "ref_anchor": "    if service != \"economy\":",
+   "bug_anchor": "    if service == \"standard\" or service == \"express\" or service == \"economy\":"
+  },
+  {
+   "id": "west:T21",
+   "region": "west",
+   "tpl": "T21",
+   "clause": "L10",
+   "clauses": [
+    "L10"
+   ],
+   "line": 110,
+   "desc": "SAVE20 门槛写成 120（应 100）",
+   "repro": {
+    "weight_kg": 20.0,
+    "distance_km": 100,
+    "coupon": "SAVE20",
+    "member": "gold"
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 20.0,
+     "base_fee": 126.0,
+     "distance_surcharge": 0.0,
+     "transport_fee": 110.88,
+     "overweight_fee": 0.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 0.0,
+     "coupon_discount": 20.0,
+     "payable": 90.88,
+     "points": 90
+    }
+   },
+   "actual": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 20.0,
+     "base_fee": 126.0,
+     "distance_surcharge": 0.0,
+     "transport_fee": 110.88,
+     "overweight_fee": 0.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 0.0,
+     "coupon_discount": 0.0,
+     "payable": 110.88,
+     "points": 110
+    }
+   },
+   "ref_anchor": "            if transport_fee >= 100.0:",
+   "bug_anchor": "            if transport_fee >= 120.0:"
+  },
+  {
+   "id": "central:T01",
+   "region": "central",
+   "tpl": "T01",
+   "clause": "L1",
+   "clauses": [
+    "L1"
+   ],
+   "line": 46,
+   "desc": "economy 体积重系数写成 250（应为 200）",
+   "repro": {
+    "weight_kg": 1.0,
+    "distance_km": 100,
+    "service": "economy",
+    "member": "gold",
+    "volume_m3": 0.02
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 4.0,
+     "base_fee": 30.8,
+     "distance_surcharge": 0.0,
+     "transport_fee": 22.18,
+     "overweight_fee": 0.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 0.0,
+     "coupon_discount": 0.0,
+     "payable": 22.18,
+     "points": 22
+    }
+   },
+   "actual": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 5.0,
+     "base_fee": 36.4,
+     "distance_surcharge": 0.0,
+     "transport_fee": 26.21,
+     "overweight_fee": 0.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 0.0,
+     "coupon_discount": 0.0,
+     "payable": 26.21,
+     "points": 26
+    }
+   },
+   "ref_anchor": "    volume_factor = 200.0 if service == \"economy\" else 250.0",
+   "bug_anchor": "    volume_factor = 250.0"
+  },
+  {
+   "id": "central:T05",
+   "region": "central",
+   "tpl": "T05",
+   "clause": "L3",
+   "clauses": [
+    "L3"
+   ],
+   "line": 70,
+   "desc": "distance > 2000 按 40%（应 50%）",
+   "repro": {
+    "weight_kg": 0.5,
+    "distance_km": 2001,
+    "service": "standard"
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 0.5,
+     "base_fee": 14.0,
+     "distance_surcharge": 7.0,
+     "transport_fee": 21.0,
+     "overweight_fee": 0.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 0.0,
+     "coupon_discount": 0.0,
+     "payable": 21.0,
+     "points": 21
+    }
+   },
+   "actual": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 0.5,
+     "base_fee": 14.0,
+     "distance_surcharge": 5.6,
+     "transport_fee": 19.6,
+     "overweight_fee": 0.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 0.0,
+     "coupon_discount": 0.0,
+     "payable": 19.6,
+     "points": 19
+    }
+   },
+   "ref_anchor": "        distance_surcharge = base_fee * 0.50",
+   "bug_anchor": "        distance_surcharge = base_fee * 0.40"
+  },
+  {
+   "id": "central:T09",
+   "region": "central",
+   "tpl": "T09",
+   "clause": "L6",
+   "clauses": [
+    "L5",
+    "L6"
+   ],
+   "line": 81,
+   "desc": "remote 时会员折扣率未置 0",
+   "repro": {
+    "weight_kg": 1.0,
+    "distance_km": 100,
+    "remote": true,
+    "member": "gold"
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 1.0,
+     "base_fee": 14.0,
+     "distance_surcharge": 0.0,
+     "transport_fee": 14.0,
+     "overweight_fee": 0.0,
+     "remote_fee": 30.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 0.0,
+     "coupon_discount": 0.0,
+     "payable": 44.0,
+     "points": 44
+    }
+   },
+   "actual": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 1.0,
+     "base_fee": 14.0,
+     "distance_surcharge": 0.0,
+     "transport_fee": 12.6,
+     "overweight_fee": 0.0,
+     "remote_fee": 30.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 0.0,
+     "coupon_discount": 0.0,
+     "payable": 42.6,
+     "points": 42
+    }
+   },
+   "ref_anchor": "    if remote:\n        discount_rate = 0.0\n    else:\n        discount_rate = MEMBER_RATE[member]\n",
+   "bug_anchor": "    discount_rate = MEMBER_RATE[member]\n"
+  },
+  {
+   "id": "central:T13",
+   "region": "central",
+   "tpl": "T13",
+   "clause": "L8",
+   "clauses": [
+    "L8"
+   ],
+   "line": 100,
+   "desc": "遗漏 fragile 时保价费 ×2",
+   "repro": {
+    "weight_kg": 1.0,
+    "distance_km": 100,
+    "fragile": true,
+    "declared_value": 2000,
+    "member": "silver"
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 1.0,
+     "base_fee": 14.0,
+     "distance_surcharge": 0.0,
+     "transport_fee": 13.3,
+     "overweight_fee": 0.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 20.0,
+     "packaging_fee": 12.0,
+     "coupon_discount": 0.0,
+     "payable": 45.3,
+     "points": 45
+    }
+   },
+   "actual": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 1.0,
+     "base_fee": 14.0,
+     "distance_surcharge": 0.0,
+     "transport_fee": 13.3,
+     "overweight_fee": 0.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 10.0,
+     "packaging_fee": 12.0,
+     "coupon_discount": 0.0,
+     "payable": 35.3,
+     "points": 35
+    }
+   },
+   "ref_anchor": "        if fragile:\n            insurance_fee *= 2.0\n",
+   "bug_anchor": ""
+  },
+  {
+   "id": "central:T22",
+   "region": "central",
+   "tpl": "T22",
+   "clause": "L8",
+   "clauses": [
+    "L8"
+   ],
+   "line": 98,
+   "desc": "保价费最低 5 元（应 3 元）",
+   "repro": {
+    "weight_kg": 1.0,
+    "distance_km": 100,
+    "declared_value": 400
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 1.0,
+     "base_fee": 14.0,
+     "distance_surcharge": 0.0,
+     "transport_fee": 14.0,
+     "overweight_fee": 0.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 3.0,
+     "packaging_fee": 0.0,
+     "coupon_discount": 0.0,
+     "payable": 17.0,
+     "points": 17
+    }
+   },
+   "actual": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 1.0,
+     "base_fee": 14.0,
+     "distance_surcharge": 0.0,
+     "transport_fee": 14.0,
+     "overweight_fee": 0.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 5.0,
+     "packaging_fee": 0.0,
+     "coupon_discount": 0.0,
+     "payable": 19.0,
+     "points": 19
+    }
+   },
+   "ref_anchor": "        insurance_fee = max(3.0, insured_base * 0.005)",
+   "bug_anchor": "        insurance_fee = max(5.0, insured_base * 0.005)"
+  },
+  {
+   "id": "northeast:T02",
+   "region": "northeast",
+   "tpl": "T02",
+   "clause": "L1",
+   "clauses": [
+    "L1"
+   ],
+   "line": 48,
+   "desc": "计费重量向下取整到 0.5（应向上）",
+   "repro": {
+    "weight_kg": 1.1,
+    "distance_km": 0,
+    "service": "standard"
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 1.5,
+     "base_fee": 19.2,
+     "distance_surcharge": 0.0,
+     "transport_fee": 19.2,
+     "overweight_fee": 0.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 0.0,
+     "coupon_discount": 0.0,
+     "payable": 19.2,
+     "points": 19
+    }
+   },
+   "actual": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 1.0,
+     "base_fee": 16.0,
+     "distance_surcharge": 0.0,
+     "transport_fee": 16.0,
+     "overweight_fee": 0.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 0.0,
+     "coupon_discount": 0.0,
+     "payable": 16.0,
+     "points": 16
+    }
+   },
+   "ref_anchor": "    chargeable = max(0.5, _ceil_units(max(weight, volume_weight), 0.5) * 0.5)",
+   "bug_anchor": "    chargeable = max(0.5, math.floor(max(weight, volume_weight) * 2.0) * 0.5)"
+  },
+  {
+   "id": "northeast:T06",
+   "region": "northeast",
+   "tpl": "T06",
+   "clause": "L4",
+   "clauses": [
+    "L4"
+   ],
+   "line": 74,
+   "desc": "economy 的 0.8 只乘 base_fee，未乘距离附加",
+   "repro": {
+    "weight_kg": 0.5,
+    "distance_km": 800,
+    "service": "economy"
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 0.5,
+     "base_fee": 16.0,
+     "distance_surcharge": 1.6,
+     "transport_fee": 14.08,
+     "overweight_fee": 0.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 0.0,
+     "coupon_discount": 0.0,
+     "payable": 14.08,
+     "points": 14
+    }
+   },
+   "actual": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 0.5,
+     "base_fee": 16.0,
+     "distance_surcharge": 1.6,
+     "transport_fee": 14.4,
+     "overweight_fee": 0.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 0.0,
+     "coupon_discount": 0.0,
+     "payable": 14.4,
+     "points": 14
+    }
+   },
+   "ref_anchor": "        raw_transport = (base_fee + distance_surcharge) * ECONOMY_FACTOR",
+   "bug_anchor": "        raw_transport = base_fee * ECONOMY_FACTOR + distance_surcharge"
+  },
+  {
+   "id": "northeast:T11",
+   "region": "northeast",
+   "tpl": "T11",
+   "clause": "L7",
+   "clauses": [
+    "L7"
+   ],
+   "line": 90,
+   "desc": "超重费每 kg 5 元（应 6 元）",
+   "repro": {
+    "weight_kg": 30.5,
+    "distance_km": 0,
+    "service": "standard"
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 30.5,
+     "base_fee": 204.8,
+     "distance_surcharge": 0.0,
+     "transport_fee": 204.8,
+     "overweight_fee": 6.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 0.0,
+     "coupon_discount": 0.0,
+     "payable": 210.8,
+     "points": 210
+    }
+   },
+   "actual": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 30.5,
+     "base_fee": 204.8,
+     "distance_surcharge": 0.0,
+     "transport_fee": 204.8,
+     "overweight_fee": 5.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 0.0,
+     "coupon_discount": 0.0,
+     "payable": 209.8,
+     "points": 209
+    }
+   },
+   "ref_anchor": "        overweight_fee = math.ceil(chargeable - 30.0 - 1e-9) * 6.0",
+   "bug_anchor": "        overweight_fee = math.ceil(chargeable - 30.0 - 1e-9) * 5.0"
+  },
+  {
+   "id": "northeast:T17",
+   "region": "northeast",
+   "tpl": "T17",
+   "clause": "L12",
+   "clauses": [
+    "L12"
+   ],
+   "line": 129,
+   "desc": "遗漏 express 积分 ×1.5",
+   "repro": {
+    "weight_kg": 0.5,
+    "distance_km": 0,
+    "service": "express"
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 0.5,
+     "base_fee": 16.0,
+     "distance_surcharge": 0.0,
+     "transport_fee": 42.0,
+     "overweight_fee": 0.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 0.0,
+     "coupon_discount": 0.0,
+     "payable": 42.0,
+     "points": 63
+    }
+   },
+   "actual": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 0.5,
+     "base_fee": 16.0,
+     "distance_surcharge": 0.0,
+     "transport_fee": 42.0,
+     "overweight_fee": 0.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 0.0,
+     "coupon_discount": 0.0,
+     "payable": 42.0,
+     "points": 42
+    }
+   },
+   "ref_anchor": "    if service == \"express\":\n        points_value *= 1.5\n",
+   "bug_anchor": ""
+  },
+  {
+   "id": "northeast:T24",
+   "region": "northeast",
+   "tpl": "T24",
+   "clause": "L12",
+   "clauses": [
+    "L12"
+   ],
+   "line": 128,
+   "desc": "platinum 积分倍数写成 3（应 2）",
+   "repro": {
+    "weight_kg": 1.0,
+    "distance_km": 100,
+    "member": "platinum"
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 1.0,
+     "base_fee": 16.0,
+     "distance_surcharge": 0.0,
+     "transport_fee": 13.92,
+     "overweight_fee": 0.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 0.0,
+     "coupon_discount": 0.0,
+     "payable": 13.92,
+     "points": 27
+    }
+   },
+   "actual": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 1.0,
+     "base_fee": 16.0,
+     "distance_surcharge": 0.0,
+     "transport_fee": 13.92,
+     "overweight_fee": 0.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 0.0,
+     "coupon_discount": 0.0,
+     "payable": 13.92,
+     "points": 41
+    }
+   },
+   "ref_anchor": "        points_value *= 2.0",
+   "bug_anchor": "        points_value *= 3.0"
+  },
+  {
+   "id": "southwest:T03",
+   "region": "southwest",
+   "tpl": "T03",
+   "clause": "L2",
+   "clauses": [
+    "L2"
+   ],
+   "line": 60,
+   "desc": "续重档位少算半个 kg：chargeable-1.0 写成 chargeable-1.5",
+   "repro": {
+    "weight_kg": 1.1,
+    "distance_km": 0,
+    "service": "standard"
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 1.5,
+     "base_fee": 15.8,
+     "distance_surcharge": 0.0,
+     "transport_fee": 15.8,
+     "overweight_fee": 0.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 0.0,
+     "coupon_discount": 0.0,
+     "payable": 15.8,
+     "points": 15
+    }
+   },
+   "actual": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 1.5,
+     "base_fee": 13.0,
+     "distance_surcharge": 0.0,
+     "transport_fee": 13.0,
+     "overweight_fee": 0.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 0.0,
+     "coupon_discount": 0.0,
+     "payable": 13.0,
+     "points": 13
+    }
+   },
+   "ref_anchor": "        base_fee = BASE_FIRST_KG + _ceil_units(chargeable - 1.0, 0.5) * BASE_EXTRA_PRICE",
+   "bug_anchor": "        base_fee = BASE_FIRST_KG + _ceil_units(chargeable - 1.5, 0.5) * BASE_EXTRA_PRICE"
+  },
+  {
+   "id": "southwest:T07",
+   "region": "southwest",
+   "tpl": "T07",
+   "clause": "L4",
+   "clauses": [
+    "L4"
+   ],
+   "line": 51,
+   "desc": "economy 距离上限写成 2000（应 1500）",
+   "repro": {
+    "weight_kg": 0.5,
+    "distance_km": 1600,
+    "service": "economy"
+   },
+   "expected": {
+    "ok": false,
+    "error": "ValueError: ECONOMY_UNAVAILABLE"
+   },
+   "actual": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 0.5,
+     "base_fee": 13.0,
+     "distance_surcharge": 3.25,
+     "transport_fee": 13.0,
+     "overweight_fee": 0.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 0.0,
+     "coupon_discount": 0.0,
+     "payable": 13.0,
+     "points": 13
+    }
+   },
+   "ref_anchor": "    if service == \"economy\" and distance > 1500:",
+   "bug_anchor": "    if service == \"economy\" and distance > 2000:"
+  },
+  {
+   "id": "southwest:T12",
+   "region": "southwest",
+   "tpl": "T12",
+   "clause": "L8",
+   "clauses": [
+    "L8"
+   ],
+   "line": 100,
+   "desc": "express 保价基数下限写成 500（应 1000）",
+   "repro": {
+    "weight_kg": 1.0,
+    "distance_km": 100,
+    "declared_value": 600,
+    "service": "express"
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 1.0,
+     "base_fee": 13.0,
+     "distance_surcharge": 0.0,
+     "transport_fee": 36.0,
+     "overweight_fee": 0.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 5.0,
+     "packaging_fee": 0.0,
+     "coupon_discount": 0.0,
+     "payable": 41.0,
+     "points": 61
+    }
+   },
+   "actual": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 1.0,
+     "base_fee": 13.0,
+     "distance_surcharge": 0.0,
+     "transport_fee": 36.0,
+     "overweight_fee": 0.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 3.0,
+     "packaging_fee": 0.0,
+     "coupon_discount": 0.0,
+     "payable": 39.0,
+     "points": 58
+    }
+   },
+   "ref_anchor": "            insured_base = max(declared, 1000.0)",
+   "bug_anchor": "            insured_base = max(declared, 500.0)"
+  },
+  {
+   "id": "southwest:T18",
+   "region": "southwest",
+   "tpl": "T18",
+   "clause": "L7",
+   "clauses": [
+    "L7"
+   ],
+   "line": 90,
+   "desc": "超重费对不足 1kg 部分用了 round 而不是 ceil",
+   "repro": {
+    "weight_kg": 30.5,
+    "distance_km": 0,
+    "service": "standard"
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 30.5,
+     "base_fee": 178.2,
+     "distance_surcharge": 0.0,
+     "transport_fee": 178.2,
+     "overweight_fee": 6.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 0.0,
+     "coupon_discount": 0.0,
+     "payable": 184.2,
+     "points": 184
+    }
+   },
+   "actual": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 30.5,
+     "base_fee": 175.4,
+     "distance_surcharge": 0.0,
+     "transport_fee": 175.4,
+     "overweight_fee": 0.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 0.0,
+     "coupon_discount": 0.0,
+     "payable": 175.4,
+     "points": 175
+    }
+   },
+   "ref_anchor": "        overweight_fee = math.ceil(chargeable - 30.0 - 1e-9) * 6.0",
+   "bug_anchor": "        overweight_fee = round(chargeable - 30.0 - 1e-9) * 6.0"
+  },
+  {
+   "id": "southwest:T20",
+   "region": "southwest",
+   "tpl": "T20",
+   "clause": "L10",
+   "clauses": [
+    "L10"
+   ],
+   "line": 118,
+   "desc": "FREESHIP 上限写成 50（应 40）",
+   "repro": {
+    "weight_kg": 5.0,
+    "distance_km": 1800,
+    "coupon": "FREESHIP"
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 5.0,
+     "base_fee": 35.4,
+     "distance_surcharge": 8.85,
+     "transport_fee": 44.25,
+     "overweight_fee": 0.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 0.0,
+     "coupon_discount": 40.0,
+     "payable": 4.25,
+     "points": 4
+    }
+   },
+   "actual": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 5.0,
+     "base_fee": 32.6,
+     "distance_surcharge": 8.15,
+     "transport_fee": 40.75,
+     "overweight_fee": 0.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 0.0,
+     "coupon_discount": 40.75,
+     "payable": 0.0,
+     "points": 0
+    }
+   },
+   "ref_anchor": "            coupon_discount = min(transport_fee, 40.0)",
+   "bug_anchor": "            coupon_discount = min(transport_fee, 50.0)"
+  },
+  {
+   "id": "northwest:T04",
+   "region": "northwest",
+   "tpl": "T04",
+   "clause": "L3",
+   "clauses": [
+    "L3"
+   ],
+   "line": 63,
+   "desc": "距离 1200 边界用 <（应 <=）",
+   "repro": {
+    "weight_kg": 0.5,
+    "distance_km": 1200,
+    "service": "standard"
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 0.5,
+     "base_fee": 15.0,
+     "distance_surcharge": 1.5,
+     "transport_fee": 16.5,
+     "overweight_fee": 0.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 0.0,
+     "coupon_discount": 0.0,
+     "payable": 16.5,
+     "points": 16
+    }
+   },
+   "actual": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 0.5,
+     "base_fee": 15.0,
+     "distance_surcharge": 3.75,
+     "transport_fee": 18.75,
+     "overweight_fee": 0.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 0.0,
+     "coupon_discount": 0.0,
+     "payable": 18.75,
+     "points": 18
+    }
+   },
+   "ref_anchor": "    elif distance <= 1200:",
+   "bug_anchor": "    elif distance < 1200:"
+  },
+  {
+   "id": "northwest:T08",
+   "region": "northwest",
+   "tpl": "T08",
+   "clause": "L5",
+   "clauses": [
+    "L4",
+    "L5"
+   ],
+   "line": 52,
+   "desc": "缺少 economy+remote 的拒绝分支",
+   "repro": {
+    "weight_kg": 1.0,
+    "distance_km": 100,
+    "remote": true,
+    "service": "economy"
+   },
+   "expected": {
+    "ok": false,
+    "error": "ValueError: ECONOMY_UNAVAILABLE_REMOTE"
+   },
+   "actual": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 1.0,
+     "base_fee": 15.0,
+     "distance_surcharge": 0.0,
+     "transport_fee": 12.0,
+     "overweight_fee": 0.0,
+     "remote_fee": 30.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 0.0,
+     "coupon_discount": 0.0,
+     "payable": 42.0,
+     "points": 42
+    }
+   },
+   "ref_anchor": "    if service == \"economy\" and remote:\n        raise ValueError(\"ECONOMY_UNAVAILABLE_REMOTE\")\n",
+   "bug_anchor": ""
+  },
+  {
+   "id": "northwest:T10",
+   "region": "northwest",
+   "tpl": "T10",
+   "clause": "L6",
+   "clauses": [
+    "L6",
+    "L11"
+   ],
+   "line": 120,
+   "desc": "会员折扣错误作用于固定附加费",
+   "repro": {
+    "weight_kg": 1.0,
+    "distance_km": 100,
+    "fragile": true,
+    "member": "gold"
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 1.0,
+     "base_fee": 15.0,
+     "distance_surcharge": 0.0,
+     "transport_fee": 13.65,
+     "overweight_fee": 0.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 12.0,
+     "coupon_discount": 0.0,
+     "payable": 25.65,
+     "points": 25
+    }
+   },
+   "actual": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 1.0,
+     "base_fee": 15.0,
+     "distance_surcharge": 0.0,
+     "transport_fee": 13.65,
+     "overweight_fee": 0.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 10.0,
+     "coupon_discount": 0.0,
+     "payable": 22.75,
+     "points": 22
+    }
+   },
+   "ref_anchor": "    total = transport_fee + overweight_fee + remote_fee + insurance_fee + packaging_fee - coupon_discount",
+   "bug_anchor": "    total = transport_fee + (overweight_fee + remote_fee + insurance_fee + packaging_fee) * (1.0 - discount_rate) - coupon_discount"
+  },
+  {
+   "id": "northwest:T14",
+   "region": "northwest",
+   "tpl": "T14",
+   "clause": "L9",
+   "clauses": [
+    "L9"
+   ],
+   "line": 104,
+   "desc": "易碎包装费写成 10（应 12）",
+   "repro": {
+    "weight_kg": 1.0,
+    "distance_km": 100,
+    "fragile": true,
+    "member": "gold"
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 1.0,
+     "base_fee": 15.0,
+     "distance_surcharge": 0.0,
+     "transport_fee": 13.65,
+     "overweight_fee": 0.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 12.0,
+     "coupon_discount": 0.0,
+     "payable": 25.65,
+     "points": 25
+    }
+   },
+   "actual": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 1.0,
+     "base_fee": 15.0,
+     "distance_surcharge": 0.0,
+     "transport_fee": 13.65,
+     "overweight_fee": 0.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 10.0,
+     "coupon_discount": 0.0,
+     "payable": 22.75,
+     "points": 22
+    }
+   },
+   "ref_anchor": "    packaging_fee = 12.0 if fragile else 0.0",
+   "bug_anchor": "    packaging_fee = 10.0 if fragile else 0.0"
+  },
+  {
+   "id": "northwest:T15",
+   "region": "northwest",
+   "tpl": "T15",
+   "clause": "L10",
+   "clauses": [
+    "L10"
+   ],
+   "line": 113,
+   "desc": "SAVE50 门槛写成 250（应 300）",
+   "repro": {
+    "weight_kg": 31.0,
+    "distance_km": 1800,
+    "coupon": "SAVE50"
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 31.0,
+     "base_fee": 219.0,
+     "distance_surcharge": 54.75,
+     "transport_fee": 273.75,
+     "overweight_fee": 6.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 0.0,
+     "coupon_discount": 0.0,
+     "payable": 279.75,
+     "points": 279
+    }
+   },
+   "actual": {
+    "ok": true,
+    "value": {
+     "chargeable_kg": 31.0,
+     "base_fee": 219.0,
+     "distance_surcharge": 54.75,
+     "transport_fee": 273.75,
+     "overweight_fee": 6.0,
+     "remote_fee": 0.0,
+     "insurance_fee": 0.0,
+     "packaging_fee": 0.0,
+     "coupon_discount": 50.0,
+     "payable": 229.75,
+     "points": 229
+    }
+   },
+   "ref_anchor": "            if transport_fee >= 300.0:",
+   "bug_anchor": "            if transport_fee >= 250.0:"
+  }
+ ],
+ "hashes": {
+  "refs": {
+   "ref_central.py": "e0aa3588ccc9498adc6055ffc9d0577d085ecc068ea458bd1e3bffad80f4d583",
+   "ref_east.py": "45d5982344369b78bbf232ae676e9910d8a00e81b0334846f376b0dcf02a06ce",
+   "ref_north.py": "8331795bfa3ad124662a962f12397f9e6351175442dbe2337faf711f182e14ad",
+   "ref_northeast.py": "3ff1f0c4b38cd8427c69253363d13f32b95af4a84693b1308234f640b787225f",
+   "ref_northwest.py": "3ede29279f39d94109a182522994810031b358190410616ef7183ad428e78fb8",
+   "ref_south.py": "af39a95a5c219dcb464a99f43f0ccdf3fbd727ababc11c638cbc9989a74c05d7",
+   "ref_southwest.py": "94116c8acaace8b383e62f2998b85a013dd6c0513dc4c25bd3e29d555e9284fe",
+   "ref_west.py": "89446dc16ee4a4c6c37f3a97c7ab00a35907825d0f5b50800af7530f663c99bf"
+  },
+  "regions": {
+   "rules_central.py": "16d1cd08d86639f2c1457cce5b05e1b8b0162f1089a1daaec8c26a451b790ccd",
+   "rules_east.py": "e14ad67e575e74c390aa57dd9757ba85d736d554617bee7468df406fd526c4b2",
+   "rules_north.py": "03d2b697f18ed82895e12677213a113197a4234690f6de4cb016d3834bb26ab6",
+   "rules_northeast.py": "9fdf1bdf72d4a8e31fe4156e84d43f2789be4a3e4a3b2f37e80c89ffbfd2e621",
+   "rules_northwest.py": "bc9ab2a131913cccaaf6951cdf530a57808d5740d53a0a5746f3a01bf08b6743",
+   "rules_south.py": "09aa3e95c54aa688abe607184b0572ddfd302724db25c51bbb3dd65393fce94c",
+   "rules_southwest.py": "ffe2dd9df9c683cc20446e1f6a3806b0f1c0985d0ce0c02085718edbf9e37488",
+   "rules_west.py": "453d3c649053cd1c66b2a28b2c15fbcef8e8da4fc37214aa2259fddbdf1095b1"
+  }
+ }
+}
