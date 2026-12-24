@@ -4,7 +4,7 @@
 
 ## 目标
 
-在《无记忆趋同》v0.4 之后，完成一轮关于「早期控制论概念在当代 AI 中怎样被真正使用」的可证伪研究：至少取得一个新判定（支持/否证），附原始证据与可操作判据。
+用 H65/H66 的 θ 曲线计算同输入贝叶斯标签冲突 κ 与 avgAcc 的 Bayes 上界 U，检验 κ 能否在留一角预测 U 和 damped EWC 净增益（预注册门槛分别为二次模型 R²≥0.80、R²≥0.50）；给出判定与可复现证据并同步 GitHub。
 
 ## 循环
 
@@ -114,8 +114,11 @@
 | 70 | accuracy-matched OOD：EWC 的 AUROC 优势是否超出准确率 | 主判据 mean(AUROC_EWC − AUROC_matched) > 0 且配对单侧 p<0.05（matched=早停 control 到同 acc）⇒ SUPPORTED | 30 种子；p math:permtest | **H70 REFUTED**：matched acc 0.8953 vs EWC 0.8952（|Δ|=0.0017，mean step 6.6）；AUROC 0.83128 vs 0.83107，差 +0.00021（18/30、p=0.3235）→ H69 的 OOD 增益可由准确率解释 | `H70-PREREG.md`、`H70-ANALYSIS.md`、`h70/intervene.py`、`h70/result.json` | H71 若续：对 ECE 也做 accuracy-matched；或其它结局 | |
 | 71 | accuracy-matched ECE：H68 校准优势是否超出准确率 | 主判据 mean(ECE_matched − ECE_EWC) > 0 且 p<0.05 ⇒ SUPPORTED | 30 种子；p math:permtest | **H71 SUPPORTED（效应极小）**：ECE matched 0.02053 vs ewc 0.01894，差 +0.00159（22/30、p=0.038）；conf_wrong 0.6933 vs 0.6938（p=0.66，无差）→ 校准优势绝大部分由准确率解释 | `H71-PREREG.md`、`H71-ANALYSIS.md`、`h71/intervene.py`、`h71/result.json` | H72 若续：换新独立问题，或综合进主报告 | |
 | 72 | 把 H54–H71 机制干预线固化为综合报告 | 产出 MECHANISM-SYNTHESIS.md（速览+谱系表+结论+方法+局限+索引）；主数字与 h62–h71 result 一致 | 对账；0 新实验 | **H72 SUPPORTED（综合）**：MECHANISM-SYNTHESIS.md 落盘；SUMMARY.md 加 §4；REPORT v2.56 | `MECHANISM-SYNTHESIS.md`、`SUMMARY.md` | 收束；下一步换真实任务/理论 | |
+| 73 | 同输入贝叶斯标签冲突 κ(θ) 能否预测 avgAcc 的 Bayes 上界 U 与 damped EWC 净增益 G | κ 的预注册二次单变量模型留一角：U R²≥0.80 且 G R²≥0.50 ⇒ SUPPORTED；否则 REFUTED | H65/H66 的 10 个角度；每角度 4×500k MC；纯 numpy，无重训 | **H73 REFUTED（a、b 均未过）**：U LOOCV R²=0.7239（但 ρ(κ,U)=−1.000）；G R²=−0.9610（ρ=−0.152）；所有实测臂均值均低于 U（最小余量 ctrl .0128、EWC .0180、reh .0109）；U 预测 gain R²=.790；头寸 R²=.994 但共享 −ctrl 项，仅诊断 | `H73-PREREG.md`、`H73-ANALYSIS.md`、`h73/intervene.py`、`h73/result.json` | 不把 κ 单独叫定律；H74 做 B（上下文 variety）或构造同 κ 异 U 的任务对 | |
 
 ## 经验
+- H73：标签冲突 κ 与 Bayes 上界 U 可以秩完全同序（ρ=−1），却没有简单的二次量级定律（留一角 R²=.724）；κ 对净增益更差（R²=−.961）。「共享度」不是「同输入标签兼容度」的同义词；不要拿 θ 当 κ，也不要拿 κ 当净增益的充分统计量。
+- H73 方法：`gain=(U−ctrl)−(U−EWC)` 与头寸 `H=U−ctrl` 共用 `−ctrl`；两者高相关（R²=.994）可能大半是代数共享项。任何「头寸解释增益」都要同时报 ceiling shortfall（本轮与 H 的 ρ=.988）；高 R² ≠ 机制。
 - 本轮为续研，不继承旧根 LAB 的工程线判定；只继承已落盘的 REPORT v0.4 与 research-cybernetics 证据。
 - 引用计数不是使用率：OpenAlex `cites:` 至少 2/27 的抽中全文与 GRT 不符（一为版本不符，一为只引 Ashby 1956）；做「思想回潮」必须做全文引用语境编码。
 - 2026 年 GRT 的被引量虽为 441（2025 年 84），但 51.0% 来自 Zenodo、25.6% 的论文有作者同年 ≥5 篇引用工作；不能把 441 当 441 个独立团队的采纳。
