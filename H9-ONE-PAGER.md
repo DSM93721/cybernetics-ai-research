@@ -101,3 +101,7 @@
 **H51 后续（homeostasis）**：同一清晰两级方案，homeostasis 主题框 USE=8/10=**80%** → H51 REFUTED（多为使用）。口径警示：主题检索偏向 USE，不能与 H1 引文框直接比；同框可比 H48 requisite variety=40%。方向性排序 GRT<requisite variety<homeostasis。见 `H51-ANALYSIS.md`。
 
 **H52 后续（结论摘要）**：产出 `SUMMARY.md`，三条主线主数字 6/6 cite:check 通过 → H52 SUPPORTED。研究线（H1–H51）完整闭环，全部同步 GitHub。见 `H52-ANALYSIS.md`。
+
+**H53 后续（self-organization）**：主题框 USE=7/10=**70%** → H53 REFUTED（多为使用）。四概念排序 requisite variety 40% < self-organization 70% < homeostasis 80%；越可机制化越被用。见 `H53-ANALYSIS.md`。
+
+**H54 后续（机制干预）**：突触稳态（冻结权重范数）不降、反而略加重灾难性遗忘（−0.338 vs −0.351，配对 p<0.00005）→ H54 REFUTED。机制迁移不是免费的；从「审计引用」切到「测机制」的第一个可复现否定。见 `H54-ANALYSIS.md`。

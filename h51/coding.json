@@ -1,0 +1,20 @@
+{
+  "concept": "homeostasis",
+  "scheme": "crisp CITE/USE + H50 decision rules (lead single coder)",
+  "n": 10,
+  "entries": [
+    {"id": 1, "title": "Emotion-Inspired Learning Signals (EILS): A Homeostatic Framework for Adaptive Autonomous Agents", "year": 2025, "url": "https://arxiv.org/html/2512.22200v1", "level": "USE", "basis": "proposes a unified homeostatic control framework for DRL/LLM autonomy"},
+    {"id": 2, "title": "Linking Homeostasis to Reinforcement Learning (HRRL)", "year": 2025, "url": "https://arxiv.org/abs/2507.04998", "level": "USE", "basis": "homeostatically regulated RL framework producing risk aversion/anticipatory behaviors, extended to deep RL"},
+    {"id": 3, "title": "Implementing Homeostatic Arousal Cycles in Language Models via phi-Coupled Oscillators and Aperture Gating", "year": 2026, "url": "https://zenodo.org/records/18142261", "level": "USE", "basis": "implemented homeostatic drive mechanism (7-scale oscillator + semantic aperture gating) in LLMs"},
+    {"id": 4, "title": "Homeostatic State Regulation in Large Language Model Agents (Dual-Cycle Cognitive Architecture)", "year": 2025, "url": "https://zenodo.org/records/17951814", "level": "USE", "basis": "implements a Homeostatic Regulation Layer in a .NET architecture + forensic case study"},
+    {"id": 5, "title": "From Homeostasis to Resource Sharing: Biologically and Economically Aligned Multi-Agent AI Safety Benchmarks", "year": 2025, "url": "https://arxiv.org/abs/2410.00081", "level": "USE", "basis": "implements multi-agent benchmarks that operationalize homeostasis for bounded objectives"},
+    {"id": 6, "title": "Embodiment in Multimodal Large Language Models", "year": 2025, "url": "https://arxiv.org/html/2510.13845", "level": "CITE", "basis": "review/position: 'alignment could emerge from shared sensitivity to homeostatic variables'; no implementation"},
+    {"id": 7, "title": "Homeostatic Inference: Adaptive Compute Allocation in LLMs via Stateful Latent Control", "year": 2026, "url": "https://zenodo.org/records/20215213", "level": "USE", "basis": "closed-loop control framework with quantified Surprisal/state signals for dynamic compute allocation"},
+    {"id": 8, "title": "SPICED: A Synaptic Homeostasis-Inspired Framework for Unsupervised Continual EEG Decoding", "year": 2025, "url": "https://arxiv.org/html/2509.17439", "level": "USE", "basis": "neuromorphic framework integrating synaptic homeostasis for continual decoding"},
+    {"id": 9, "title": "Homeostatic Synaptic Normalization Optimizes Learning in Network Models of Neural Population Codes", "year": 2024, "url": "https://pubmed.ncbi.nlm.nih.gov/39680435/", "level": "USE", "basis": "homeostatic normalization used to optimize learned projections in network models"},
+    {"id": 10, "title": "From Worms to Mice: Homeostasis Maybe All You Need", "year": 2024, "url": "https://digital.csic.es/handle/10261/383358", "level": "CITE", "basis": "speculative commentary proposing an XOR motif as a homeostatic loss-function basis; no implementation"}
+  ],
+  "tally": { "USE": 8, "CITE": 2, "USE_ratio": 0.80 },
+  "verdict": "REFUTED (USE=80% >= 50%: homeostasis is majority-USED)",
+  "sampling_note": "topical search ('homeostasis + AI/LLM/RL') biases toward USE papers; the apples-to-apples cross-concept comparison is H48 requisite variety (same topical method, USE=40%) vs H51 homeostasis (USE=80%)."
+}

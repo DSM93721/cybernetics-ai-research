@@ -1,0 +1,20 @@
+{
+  "concept": "self-organization / self-organized criticality",
+  "scheme": "crisp CITE/USE + H50 decision rules (lead single coder)",
+  "n": 10,
+  "entries": [
+    {"id": 1, "title": "From Probabilistic Engines to Complex Systems: Emergence and Cognition in Modern AI", "year": 2025, "url": "https://zenodo.org/records/17769503", "level": "CITE", "basis": "comparative/conceptual framing via complexity science; no concrete method"},
+    {"id": 2, "title": "LLM-enhanced embodied multi-agent manufacturing: self-organizing production paradigm", "year": 2025, "url": "https://www.sciencedirect.com/science/article/abs/pii/S0278612525003139", "level": "USE", "basis": "concrete embodied multi-agent system architecture"},
+    {"id": 3, "title": "Heavy-tailed update distributions from information-driven self-organization in nonequilibrium learning", "year": 2025, "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2523012122", "level": "USE", "basis": "empirical + statistical formalism (power-law signatures, critical state)"},
+    {"id": 4, "title": "AGORA: Incentivizing Group Emergence in LLMs via Group Distillation", "year": 2025, "url": "https://arxiv.org/html/2507.21166", "level": "USE", "basis": "concrete group-distillation method"},
+    {"id": 5, "title": "Collective Autonomous Adaptive Intelligence (CAAI): AI as a Self-Organizing Network", "year": 2025, "url": "https://zenodo.org/records/16518769", "level": "USE", "basis": "self-organizing network framework/architecture"},
+    {"id": 6, "title": "Dynamical polynomial-based self-organizing neural networks (DPSON)", "year": 2025, "url": "https://www.sciencedirect.com/science/article/abs/pii/S0020025525009909", "level": "USE", "basis": "concrete neural model (autoencoder-driven feature selection + adaptive pruning)"},
+    {"id": 7, "title": "Neuron-based Multifractal Analysis (NeuroMFA) of Neuron Interaction Dynamics in Large Models", "year": 2025, "url": "https://arxiv.org/html/2402.09099", "level": "USE", "basis": "quantitative multifractal framework quantifying self-organization"},
+    {"id": 8, "title": "Groups of AI agents spontaneously form their own social norms (news release)", "year": 2025, "url": "https://www.eurekalert.org/news-releases/1083323", "level": "CITE", "basis": "press release, no method"},
+    {"id": 9, "title": "Adaptive self-organized criticality in deep neural networks", "year": 2026, "url": "https://browse-export.arxiv.org/pdf/2608.28431", "level": "USE", "basis": "shows autonomous regulation via local homeostatic plasticity (mechanism + result)"},
+    {"id": 10, "title": "Large language models and emergence: a complex systems perspective", "year": 2026, "url": "https://royalsocietypublishing.org/rsta/article/384/2320/20250014", "level": "CITE", "basis": "review/position; no new implementation"}
+  ],
+  "tally": { "USE": 7, "CITE": 3, "USE_ratio": 0.70 },
+  "verdict": "REFUTED (USE=70% >= 50%: self-organization is majority-USED)",
+  "sampling_note": "topical search frame, same as H48/H51; cross-concept topical-frame ordering: requisite variety 40% < self-organization 70% < homeostasis 80%."
+}
