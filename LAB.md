@@ -112,6 +112,7 @@
 | 68 | 分层校准去混淆：EWC 错误预测的置信度是否更低 | 主判据 conf_wrong(ctrl)−conf_wrong(EWC)>0 且配对单侧 p<0.05 ⇒ SUPPORTED | 30 种子；p math:permtest | **H68 SUPPORTED**：conf_wrong ctrl 0.8176→ewc 0.6938（降 0.1239、30/30、p<0.00005）；conf_correct ewc 0.9295 vs ctrl 0.8516（+0.078）；rehearsal conf_wrong 0.7028 | `H68-PREREG.md`、`H68-ANALYSIS.md`、`h68/intervene.py`、`h68/result.json` | H69 若续：accuracy-matched 对照或 OOD 检测 | |
 | 69 | OOD 检测：EWC 的 max-softmax 置信度是否更能区分 ID 与 OOD | 主判据 AUROC_EWC−AUROC_control>0 且配对单侧 p<0.05（OOD1=N(0,I)）⇒ SUPPORTED；OOD2=e_5..e_9×3 | 30 种子；p math:permtest | **H69 SUPPORTED**：AUROC OOD1 0.690→0.831（+0.1408、30/30、p<0.00005）；OOD2 0.679→0.828（+0.1494、30/30）；rehearsal OOD1 0.786 | `H69-PREREG.md`、`H69-ANALYSIS.md`、`h69/intervene.py`、`h69/result.json` | H70 若续：accuracy-matched OOD 或换 OOD 类型 | |
 | 70 | accuracy-matched OOD：EWC 的 AUROC 优势是否超出准确率 | 主判据 mean(AUROC_EWC − AUROC_matched) > 0 且配对单侧 p<0.05（matched=早停 control 到同 acc）⇒ SUPPORTED | 30 种子；p math:permtest | **H70 REFUTED**：matched acc 0.8953 vs EWC 0.8952（|Δ|=0.0017，mean step 6.6）；AUROC 0.83128 vs 0.83107，差 +0.00021（18/30、p=0.3235）→ H69 的 OOD 增益可由准确率解释 | `H70-PREREG.md`、`H70-ANALYSIS.md`、`h70/intervene.py`、`h70/result.json` | H71 若续：对 ECE 也做 accuracy-matched；或其它结局 | |
+| 71 | accuracy-matched ECE：H68 校准优势是否超出准确率 | 主判据 mean(ECE_matched − ECE_EWC) > 0 且 p<0.05 ⇒ SUPPORTED | 30 种子；p math:permtest | **H71 SUPPORTED（效应极小）**：ECE matched 0.02053 vs ewc 0.01894，差 +0.00159（22/30、p=0.038）；conf_wrong 0.6933 vs 0.6938（p=0.66，无差）→ 校准优势绝大部分由准确率解释 | `H71-PREREG.md`、`H71-ANALYSIS.md`、`h71/intervene.py`、`h71/result.json` | H72 若续：换新独立问题，或综合进主报告 | |
 
 ## 经验
 - 本轮为续研，不继承旧根 LAB 的工程线判定；只继承已落盘的 REPORT v0.4 与 research-cybernetics 证据。
@@ -209,3 +210,4 @@
 - （H68）**分层校准后仍成立**：45° 任务里 EWC 错误预测平均置信度 0.818→0.694（降 0.124、30/30），正确预测 0.852→0.929 —— 置信度更能区分对错，不只是准确率高。注意仍未做严格 accuracy 匹配。
 - （H69）**EWC 的置信度也更能做 OOD 检测**：45° 任务上 AUROC 从 0.690→0.831（OOD1 N(0,I)，+0.141、30/30）及 0.679→0.828（OOD2 e_5..e_9×3，+0.149、30/30）。与 H68 一致：EWC 的置信度更「有意义」。
 - （H70 更正）**H69 的 OOD 增益可被准确率解释**：把纯 CE control 早停到 acc=0.8953（|Δacc| 0.0017、mean step 6.6）后，其 AUROC 0.83107 ≈ EWC 0.83128（差 +0.0002、p=0.32，**REFUTED**）。→ OOD 检测不是 EWC 的独立特性；accuracy-matched 设计能拆掉「附带收益」。
+- （H71）**accuracy-matched 后校准优势几乎全消失**：匹配 acc 0.8953 vs 0.8952 后 ECE 0.02053 vs 0.01894（差 +0.0016、22/30、p=0.038，勉强显著但效应量极小）；conf_wrong 0.6933 vs 0.6938（p=0.66，无差）。→ H67/H68 的校准/置信度优势绝大部分是准确率的副产品。
