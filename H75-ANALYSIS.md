@@ -1,6 +1,8 @@
-# H75 结果 — 同一个 bit，放在隐层门控仍不够；有效 leverage 只在“直接换读出头”时变大
+# H75 结果 — 同一个 bit，隐层门控仍不够；训练后 leverage 的种子级预测未过门槛（REFUTED）
 
 日期：2026-12-24。预注册：`H75-PREREG.md`；脚本：`h75/intervene.py`；结果：`h75/result.json`。固定 H59/H60 的 90° 循环标签任务、30 种子、damped EWC λ=100。四臂各 30 次 ctrl 与 30 次 EWC（240 次训练）；none/add/select 精确复现 H74 的 ctrl（.47253/.47742/.92583）。
+
+> **H78 后范围收窄**：H75a 的预注册种子级判据未过（ρ=.7774<.80）；L 是训练后的输出变化，不是独立的“有效响应数”测量。可保留：同一 1-bit 在 add/gate/select 三种实现下结果不同，且 gate 的 EWC 会把 acc_B 压到机会以下；不能把它写成“effective variety 定律已确立”。见 `H78-REASSESSMENT.md`。
 
 ## 1. 四臂结果
 

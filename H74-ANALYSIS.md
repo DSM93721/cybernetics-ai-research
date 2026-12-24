@@ -1,6 +1,8 @@
-# H74 结果 — requisite variety 不是“上下文位数”：1-bit id 无效、任务专属头有效；H74 REFUTED
+# H74 结果 — 加性 1-bit task id 不足、任务专属头有效（原 requisite-variety 操作化 REFUTED）
 
 日期：2026-12-24。预注册：`H74-PREREG.md`；脚本：`h74/intervene.py`；结果：`h74/result.json`。固定 H59/H60 的 90° 循环置换 5-class 任务，30 种子；先 A 后 B，control 与 damped EWC（λ=100）。V=1 的 none、V=2 的 bit（标量 s=±1）和 head（任务专属读出头）各训 30 次；V=2 两臂的 ctrl 与 EWC 共 180 次训练。
+
+> **H78 后范围收窄**：本轮的“上下文状态数”只指一个特定的加性 1-bit 输入，不能代表 Ashby requisite variety 的全部操作化，也不能从“bit 失败”推出所有 1-bit 机制失败。可保留结论：在这一个实现里，bit 位置/读出头结构比“有没有 1 bit”更能预测任务表现；effective variety 仍是待独立测量的解释，不是已证定律。见 `H78-REASSESSMENT.md`。
 
 ## 1. 上下文臂与结果
 
