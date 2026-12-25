@@ -11,6 +11,8 @@
 - **后续行为线**：克隆在风险选择上部分趋同、角色/证据异质降重合增覆盖，但质量无提升；GPQA 克隆 meanQ=.875、Q08 四人全错却答案分裂 A/D（答案分歧 ≠ 错误独立）；ARC 方法提示更低重合但更低正确率。C08 观察者效应三次最小 pilot 均 null；C09 A–G checker 21/21、C 真实 trace 结构通过、A 依赖 observer 分区、D 原始 trace 缺字段 UNKNOWN；C07a 回顾 3/3 verifier 找到实质问题。
 - **C09e（判定）**：B 规则 `P(fail) ≥ H(E) − log2 V(G)` 是概率 vs 比特，量纲不成立 → `check.mjs` 的 B 改为 UNKNOWN（detail 保留数值），test 21/21 通过（期望已更新）；不再用 B 判 PASS/VIOLATION。
 - **C02a（设计，未实测）**：V_D/V_R 可测类别格 v0.1 已冻结（Λ0–Λ3 四层、决策等价、同层比较、成本/误杀表、variety card schema）；本轮不跑 agent，C02b 需任务/checker 库 + prereg。
+- **C09f（INFO）**：E/F/G 三条规则在 5 条真实 DSH trace 全缺字段（所需 9 个字段都不存在）→ 5/5 UNKNOWN；adapter 只认显式字段。
+- **C09g（机制）**：E/F/G 外部元数据卡（schema + `card-eval.mjs` + 4 fixtures）；test 13/13；缺项 UNKNOWN；真实外部卡未提供。
 - **C04a（设计，未实测）**：algedonic 异常通道契约 v0.1 已冻结（3 类硬触发、lead 为唯一接收者、1 轮=lead 1 step 且 τ→a≤1、回执、漏 1 条即无效）；运行中子代理→lead 的载体尚未验证。
 - **C03a（设计，信度未验）**：GRT 登记卡+盲评 rubric v0.1 已冻结（S/D/G/R/M/O/T 逐槽 1/0/UNKNOWN，无效项记 UNKNOWN 不折算 0）；1 份非盲试评 7/7；κ 未测。
 - **C09d（DONE-PARTIAL）**：D 外部 eval-plan schema + 确定性 checker 完成（fixtures 15/15；零支出→VIOLATION、缺失→UNKNOWN）；C04B 计划 `evalSpend` 空 → UNKNOWN（未跑真实支出）。
