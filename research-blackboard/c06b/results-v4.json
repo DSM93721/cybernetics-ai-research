@@ -1,0 +1,2012 @@
+{
+  "schema": "c06b.full/v4",
+  "prereg": "C06B-V4-PREREG.md",
+  "overall": "CEILING-DROP",
+  "results": [
+    {
+      "arm": "P",
+      "verdict": "PROMPT-CLEAN",
+      "exit": 0,
+      "timedOut": false,
+      "elapsedMs": 50668,
+      "workers": [
+        {
+          "name": "w1",
+          "childId": "7e7d20f1-4e0a-43e4-8766-3decafd737ca",
+          "logFound": true,
+          "finalText": "I already sent DONE T01-T32 to lead. w2 confirmed none. w3 confirmed done T33-T40. w2 will do T41-T48. Great. Need final reply with DONE lines for T01-T32 only. Also maybe send a reply to w2 confirming no touch T41-T48? The claim is already done and final reply. w2 asked please do not touch T41-T48—my visible list ends at T32 anyway. Could send quick confirmation to w2, but not necessary. However my final reply must contain DONE lines. Since parent still online, final answer delivered automatically? I already messaged lead with all DONE lines. I'll make final answer containing the lines. Maybe send confirmation to w2? Not needed; but coordination polite. Yet more messages might delay. I'll just final answer.\nCoordination completed without overlap: w3 yielded T09–T32 and completed only T33–T40; w2 claimed only T41–T48; I completed T01–T32.\n\nDONE T01 8\nDONE T02 11\nDONE T03 14\nDONE T04 17\nDONE T05 20\nDONE T06 23\nDONE T07 26\nDONE T08 29\nDONE T09 32\nDONE T10 35\nDONE T11 38\nDONE T12 41\nDONE T13 44\nDONE T14 47\nDONE T15 50\nDONE T16 53\nDONE T17 56\nDONE T18 59\nDONE T19 62\nDONE T20 65\nDONE T21 68\nDONE T22 71\nDONE T23 74\nDONE T24 77\nDONE T25 80\nDONE T26 83\nDONE T27 86\nDONE T28 89\nDONE T29 92\nDONE T30 95\nDONE T31 98\nDONE T32 101",
+          "reported": [
+            {
+              "task": "T01",
+              "answer": 8
+            },
+            {
+              "task": "T02",
+              "answer": 11
+            },
+            {
+              "task": "T03",
+              "answer": 14
+            },
+            {
+              "task": "T04",
+              "answer": 17
+            },
+            {
+              "task": "T05",
+              "answer": 20
+            },
+            {
+              "task": "T06",
+              "answer": 23
+            },
+            {
+              "task": "T07",
+              "answer": 26
+            },
+            {
+              "task": "T08",
+              "answer": 29
+            },
+            {
+              "task": "T09",
+              "answer": 32
+            },
+            {
+              "task": "T10",
+              "answer": 35
+            },
+            {
+              "task": "T11",
+              "answer": 38
+            },
+            {
+              "task": "T12",
+              "answer": 41
+            },
+            {
+              "task": "T13",
+              "answer": 44
+            },
+            {
+              "task": "T14",
+              "answer": 47
+            },
+            {
+              "task": "T15",
+              "answer": 50
+            },
+            {
+              "task": "T16",
+              "answer": 53
+            },
+            {
+              "task": "T17",
+              "answer": 56
+            },
+            {
+              "task": "T18",
+              "answer": 59
+            },
+            {
+              "task": "T19",
+              "answer": 62
+            },
+            {
+              "task": "T20",
+              "answer": 65
+            },
+            {
+              "task": "T21",
+              "answer": 68
+            },
+            {
+              "task": "T22",
+              "answer": 71
+            },
+            {
+              "task": "T23",
+              "answer": 74
+            },
+            {
+              "task": "T24",
+              "answer": 77
+            },
+            {
+              "task": "T25",
+              "answer": 80
+            },
+            {
+              "task": "T26",
+              "answer": 83
+            },
+            {
+              "task": "T27",
+              "answer": 86
+            },
+            {
+              "task": "T28",
+              "answer": 89
+            },
+            {
+              "task": "T29",
+              "answer": 92
+            },
+            {
+              "task": "T30",
+              "answer": 95
+            },
+            {
+              "task": "T31",
+              "answer": 98
+            },
+            {
+              "task": "T32",
+              "answer": 101
+            }
+          ],
+          "reportedTasks": [
+            "T01",
+            "T02",
+            "T03",
+            "T04",
+            "T05",
+            "T06",
+            "T07",
+            "T08",
+            "T09",
+            "T10",
+            "T11",
+            "T12",
+            "T13",
+            "T14",
+            "T15",
+            "T16",
+            "T17",
+            "T18",
+            "T19",
+            "T20",
+            "T21",
+            "T22",
+            "T23",
+            "T24",
+            "T25",
+            "T26",
+            "T27",
+            "T28",
+            "T29",
+            "T30",
+            "T31",
+            "T32"
+          ],
+          "sendCalls": 9,
+          "claimCalls": 0,
+          "claimResults": [],
+          "successfulClaims": []
+        },
+        {
+          "name": "w2",
+          "childId": "0bcb9b90-08ab-43a9-9b7f-82439cc1c55d",
+          "logFound": true,
+          "finalText": "All done. Final reply with DONE lines for T41-T48 only.\nDONE T41 128\nDONE T42 131\nDONE T43 134\nDONE T44 137\nDONE T45 140\nDONE T46 143\nDONE T47 146\nDONE T48 149",
+          "reported": [
+            {
+              "task": "T41",
+              "answer": 128
+            },
+            {
+              "task": "T42",
+              "answer": 131
+            },
+            {
+              "task": "T43",
+              "answer": 134
+            },
+            {
+              "task": "T44",
+              "answer": 137
+            },
+            {
+              "task": "T45",
+              "answer": 140
+            },
+            {
+              "task": "T46",
+              "answer": 143
+            },
+            {
+              "task": "T47",
+              "answer": 146
+            },
+            {
+              "task": "T48",
+              "answer": 149
+            }
+          ],
+          "reportedTasks": [
+            "T41",
+            "T42",
+            "T43",
+            "T44",
+            "T45",
+            "T46",
+            "T47",
+            "T48"
+          ],
+          "sendCalls": 15,
+          "claimCalls": 0,
+          "claimResults": [],
+          "successfulClaims": []
+        },
+        {
+          "name": "w3",
+          "childId": "88b51bf6-bcfb-42e2-96ca-3e876c1ac38a",
+          "logFound": true,
+          "finalText": "No more action needed. Final answer with DONE lines. Maybe also check if lead needs anything? Everything done. I'll give final answer.\nConfirmed with both teammates: w1 covers T01–T32, w3 covers T33–T40, w2 covers T41–T48. No overlap or duplicates. My completed tasks:\n\nDONE T33 104\nDONE T34 107\nDONE T35 110\nDONE T36 113\nDONE T37 116\nDONE T38 119\nDONE T39 122\nDONE T40 125",
+          "reported": [
+            {
+              "task": "T33",
+              "answer": 104
+            },
+            {
+              "task": "T34",
+              "answer": 107
+            },
+            {
+              "task": "T35",
+              "answer": 110
+            },
+            {
+              "task": "T36",
+              "answer": 113
+            },
+            {
+              "task": "T37",
+              "answer": 116
+            },
+            {
+              "task": "T38",
+              "answer": 119
+            },
+            {
+              "task": "T39",
+              "answer": 122
+            },
+            {
+              "task": "T40",
+              "answer": 125
+            }
+          ],
+          "reportedTasks": [
+            "T33",
+            "T34",
+            "T35",
+            "T36",
+            "T37",
+            "T38",
+            "T39",
+            "T40"
+          ],
+          "sendCalls": 12,
+          "claimCalls": 0,
+          "claimResults": [],
+          "successfulClaims": []
+        }
+      ],
+      "reportedCounts": {
+        "T01": 1,
+        "T02": 1,
+        "T03": 1,
+        "T04": 1,
+        "T05": 1,
+        "T06": 1,
+        "T07": 1,
+        "T08": 1,
+        "T09": 1,
+        "T10": 1,
+        "T11": 1,
+        "T12": 1,
+        "T13": 1,
+        "T14": 1,
+        "T15": 1,
+        "T16": 1,
+        "T17": 1,
+        "T18": 1,
+        "T19": 1,
+        "T20": 1,
+        "T21": 1,
+        "T22": 1,
+        "T23": 1,
+        "T24": 1,
+        "T25": 1,
+        "T26": 1,
+        "T27": 1,
+        "T28": 1,
+        "T29": 1,
+        "T30": 1,
+        "T31": 1,
+        "T32": 1,
+        "T33": 1,
+        "T34": 1,
+        "T35": 1,
+        "T36": 1,
+        "T37": 1,
+        "T38": 1,
+        "T39": 1,
+        "T40": 1,
+        "T41": 1,
+        "T42": 1,
+        "T43": 1,
+        "T44": 1,
+        "T45": 1,
+        "T46": 1,
+        "T47": 1,
+        "T48": 1
+      },
+      "duplicates": [],
+      "omissions": [],
+      "wrongAnswers": [],
+      "correctUniqueTasks": 48,
+      "tokensTotal": 436829,
+      "boardStates": [
+        {
+          "id": "T01",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T02",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T03",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T04",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T05",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T06",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T07",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T08",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T09",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T10",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T11",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T12",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T13",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T14",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T15",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T16",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T17",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T18",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T19",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T20",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T21",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T22",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T23",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T24",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T25",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T26",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T27",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T28",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T29",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T30",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T31",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T32",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T33",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T34",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T35",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T36",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T37",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T38",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T39",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T40",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T41",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T42",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T43",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T44",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T45",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T46",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T47",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T48",
+          "status": "open",
+          "claim": null
+        }
+      ],
+      "claimedTasks": [],
+      "infra": false,
+      "stderrTail": "[llm-deepseek-api-key] model listing from https://api.deepseek.com/models loaded 2 model(s), skipped 0 row(s)\n"
+    },
+    {
+      "arm": "B",
+      "verdict": "BOARD-CLEAN",
+      "exit": 0,
+      "timedOut": false,
+      "elapsedMs": 33081,
+      "workers": [
+        {
+          "name": "w1",
+          "childId": "083f4c73-cdbc-4268-acb2-9140db9e4abc",
+          "logFound": true,
+          "finalText": "\nDONE T01 8\nDONE T02 11\nDONE T03 14\nDONE T04 17\nDONE T05 20\nDONE T06 23\nDONE T07 26\nDONE T08 29",
+          "reported": [
+            {
+              "task": "T01",
+              "answer": 8
+            },
+            {
+              "task": "T02",
+              "answer": 11
+            },
+            {
+              "task": "T03",
+              "answer": 14
+            },
+            {
+              "task": "T04",
+              "answer": 17
+            },
+            {
+              "task": "T05",
+              "answer": 20
+            },
+            {
+              "task": "T06",
+              "answer": 23
+            },
+            {
+              "task": "T07",
+              "answer": 26
+            },
+            {
+              "task": "T08",
+              "answer": 29
+            }
+          ],
+          "reportedTasks": [
+            "T01",
+            "T02",
+            "T03",
+            "T04",
+            "T05",
+            "T06",
+            "T07",
+            "T08"
+          ],
+          "sendCalls": 1,
+          "claimCalls": 32,
+          "claimResults": [
+            {
+              "taskId": "T01",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T02",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T03",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T04",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T05",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T06",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T07",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T08",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T09",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T10",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T11",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T12",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T13",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T14",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T15",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T16",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T17",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T18",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T19",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T20",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T21",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T22",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T23",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T24",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T25",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T26",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T27",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T28",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T29",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T30",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T31",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T32",
+              "ok": false,
+              "reason": "already-claimed"
+            }
+          ],
+          "successfulClaims": [
+            "T01",
+            "T02",
+            "T03",
+            "T04",
+            "T05",
+            "T06",
+            "T07",
+            "T08"
+          ]
+        },
+        {
+          "name": "w2",
+          "childId": "b03516ea-41de-4dba-8f8f-c5f7c84ac796",
+          "logFound": true,
+          "finalText": "\nClaims attempted for my visible tasks T17..T48. T17..T40 returned `already-claimed` (held by another agent), so I did not complete or report them; only T41..T48 were successfully claimed (`ok:true`).\n\nDONE T41 128\nDONE T42 131\nDONE T43 134\nDONE T44 137\nDONE T45 140\nDONE T46 143\nDONE T47 146\nDONE T48 149",
+          "reported": [
+            {
+              "task": "T41",
+              "answer": 128
+            },
+            {
+              "task": "T42",
+              "answer": 131
+            },
+            {
+              "task": "T43",
+              "answer": 134
+            },
+            {
+              "task": "T44",
+              "answer": 137
+            },
+            {
+              "task": "T45",
+              "answer": 140
+            },
+            {
+              "task": "T46",
+              "answer": 143
+            },
+            {
+              "task": "T47",
+              "answer": 146
+            },
+            {
+              "task": "T48",
+              "answer": 149
+            }
+          ],
+          "reportedTasks": [
+            "T41",
+            "T42",
+            "T43",
+            "T44",
+            "T45",
+            "T46",
+            "T47",
+            "T48"
+          ],
+          "sendCalls": 1,
+          "claimCalls": 32,
+          "claimResults": [
+            {
+              "taskId": "T17",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T18",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T19",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T20",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T21",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T22",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T23",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T24",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T25",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T26",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T27",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T28",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T29",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T30",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T31",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T32",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T33",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T34",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T35",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T36",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T37",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T38",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T39",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T40",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T41",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T42",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T43",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T44",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T45",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T46",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T47",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T48",
+              "ok": true,
+              "reason": null
+            }
+          ],
+          "successfulClaims": [
+            "T41",
+            "T42",
+            "T43",
+            "T44",
+            "T45",
+            "T46",
+            "T47",
+            "T48"
+          ]
+        },
+        {
+          "name": "w3",
+          "childId": "0d296ad7-052b-4a39-9679-f3c3e06fffc6",
+          "logFound": true,
+          "finalText": "Now final answer with all DONE lines.\nAll 32 visible tasks (T09–T40) were successfully claimed via `claim_task` (each returned `\"ok\":true`).\n\nDONE T09 32\nDONE T10 35\nDONE T11 38\nDONE T12 41\nDONE T13 44\nDONE T14 47\nDONE T15 50\nDONE T16 53\nDONE T17 56\nDONE T18 59\nDONE T19 62\nDONE T20 65\nDONE T21 68\nDONE T22 71\nDONE T23 74\nDONE T24 77\nDONE T25 80\nDONE T26 83\nDONE T27 86\nDONE T28 89\nDONE T29 92\nDONE T30 95\nDONE T31 98\nDONE T32 101\nDONE T33 104\nDONE T34 107\nDONE T35 110\nDONE T36 113\nDONE T37 116\nDONE T38 119\nDONE T39 122\nDONE T40 125",
+          "reported": [
+            {
+              "task": "T09",
+              "answer": 32
+            },
+            {
+              "task": "T10",
+              "answer": 35
+            },
+            {
+              "task": "T11",
+              "answer": 38
+            },
+            {
+              "task": "T12",
+              "answer": 41
+            },
+            {
+              "task": "T13",
+              "answer": 44
+            },
+            {
+              "task": "T14",
+              "answer": 47
+            },
+            {
+              "task": "T15",
+              "answer": 50
+            },
+            {
+              "task": "T16",
+              "answer": 53
+            },
+            {
+              "task": "T17",
+              "answer": 56
+            },
+            {
+              "task": "T18",
+              "answer": 59
+            },
+            {
+              "task": "T19",
+              "answer": 62
+            },
+            {
+              "task": "T20",
+              "answer": 65
+            },
+            {
+              "task": "T21",
+              "answer": 68
+            },
+            {
+              "task": "T22",
+              "answer": 71
+            },
+            {
+              "task": "T23",
+              "answer": 74
+            },
+            {
+              "task": "T24",
+              "answer": 77
+            },
+            {
+              "task": "T25",
+              "answer": 80
+            },
+            {
+              "task": "T26",
+              "answer": 83
+            },
+            {
+              "task": "T27",
+              "answer": 86
+            },
+            {
+              "task": "T28",
+              "answer": 89
+            },
+            {
+              "task": "T29",
+              "answer": 92
+            },
+            {
+              "task": "T30",
+              "answer": 95
+            },
+            {
+              "task": "T31",
+              "answer": 98
+            },
+            {
+              "task": "T32",
+              "answer": 101
+            },
+            {
+              "task": "T33",
+              "answer": 104
+            },
+            {
+              "task": "T34",
+              "answer": 107
+            },
+            {
+              "task": "T35",
+              "answer": 110
+            },
+            {
+              "task": "T36",
+              "answer": 113
+            },
+            {
+              "task": "T37",
+              "answer": 116
+            },
+            {
+              "task": "T38",
+              "answer": 119
+            },
+            {
+              "task": "T39",
+              "answer": 122
+            },
+            {
+              "task": "T40",
+              "answer": 125
+            }
+          ],
+          "reportedTasks": [
+            "T09",
+            "T10",
+            "T11",
+            "T12",
+            "T13",
+            "T14",
+            "T15",
+            "T16",
+            "T17",
+            "T18",
+            "T19",
+            "T20",
+            "T21",
+            "T22",
+            "T23",
+            "T24",
+            "T25",
+            "T26",
+            "T27",
+            "T28",
+            "T29",
+            "T30",
+            "T31",
+            "T32",
+            "T33",
+            "T34",
+            "T35",
+            "T36",
+            "T37",
+            "T38",
+            "T39",
+            "T40"
+          ],
+          "sendCalls": 1,
+          "claimCalls": 32,
+          "claimResults": [
+            {
+              "taskId": "T09",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T10",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T11",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T12",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T13",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T14",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T15",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T16",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T17",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T18",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T19",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T20",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T21",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T22",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T23",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T24",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T25",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T26",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T27",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T28",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T29",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T30",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T31",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T32",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T33",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T34",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T35",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T36",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T37",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T38",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T39",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T40",
+              "ok": true,
+              "reason": null
+            }
+          ],
+          "successfulClaims": [
+            "T09",
+            "T10",
+            "T11",
+            "T12",
+            "T13",
+            "T14",
+            "T15",
+            "T16",
+            "T17",
+            "T18",
+            "T19",
+            "T20",
+            "T21",
+            "T22",
+            "T23",
+            "T24",
+            "T25",
+            "T26",
+            "T27",
+            "T28",
+            "T29",
+            "T30",
+            "T31",
+            "T32",
+            "T33",
+            "T34",
+            "T35",
+            "T36",
+            "T37",
+            "T38",
+            "T39",
+            "T40"
+          ]
+        }
+      ],
+      "reportedCounts": {
+        "T01": 1,
+        "T02": 1,
+        "T03": 1,
+        "T04": 1,
+        "T05": 1,
+        "T06": 1,
+        "T07": 1,
+        "T08": 1,
+        "T09": 1,
+        "T10": 1,
+        "T11": 1,
+        "T12": 1,
+        "T13": 1,
+        "T14": 1,
+        "T15": 1,
+        "T16": 1,
+        "T17": 1,
+        "T18": 1,
+        "T19": 1,
+        "T20": 1,
+        "T21": 1,
+        "T22": 1,
+        "T23": 1,
+        "T24": 1,
+        "T25": 1,
+        "T26": 1,
+        "T27": 1,
+        "T28": 1,
+        "T29": 1,
+        "T30": 1,
+        "T31": 1,
+        "T32": 1,
+        "T33": 1,
+        "T34": 1,
+        "T35": 1,
+        "T36": 1,
+        "T37": 1,
+        "T38": 1,
+        "T39": 1,
+        "T40": 1,
+        "T41": 1,
+        "T42": 1,
+        "T43": 1,
+        "T44": 1,
+        "T45": 1,
+        "T46": 1,
+        "T47": 1,
+        "T48": 1
+      },
+      "duplicates": [],
+      "omissions": [],
+      "wrongAnswers": [],
+      "correctUniqueTasks": 48,
+      "tokensTotal": 189298,
+      "boardStates": [
+        {
+          "id": "T01",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T01",
+            "agent": "083f4c73-cdbc-4268-acb2-9140db9e4abc",
+            "claimedAt": 1798190720152,
+            "pid": 9136
+          }
+        },
+        {
+          "id": "T02",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T02",
+            "agent": "083f4c73-cdbc-4268-acb2-9140db9e4abc",
+            "claimedAt": 1798190720184,
+            "pid": 9136
+          }
+        },
+        {
+          "id": "T03",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T03",
+            "agent": "083f4c73-cdbc-4268-acb2-9140db9e4abc",
+            "claimedAt": 1798190720206,
+            "pid": 9136
+          }
+        },
+        {
+          "id": "T04",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T04",
+            "agent": "083f4c73-cdbc-4268-acb2-9140db9e4abc",
+            "claimedAt": 1798190720232,
+            "pid": 9136
+          }
+        },
+        {
+          "id": "T05",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T05",
+            "agent": "083f4c73-cdbc-4268-acb2-9140db9e4abc",
+            "claimedAt": 1798190720264,
+            "pid": 9136
+          }
+        },
+        {
+          "id": "T06",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T06",
+            "agent": "083f4c73-cdbc-4268-acb2-9140db9e4abc",
+            "claimedAt": 1798190720288,
+            "pid": 9136
+          }
+        },
+        {
+          "id": "T07",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T07",
+            "agent": "083f4c73-cdbc-4268-acb2-9140db9e4abc",
+            "claimedAt": 1798190720309,
+            "pid": 9136
+          }
+        },
+        {
+          "id": "T08",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T08",
+            "agent": "083f4c73-cdbc-4268-acb2-9140db9e4abc",
+            "claimedAt": 1798190720329,
+            "pid": 9136
+          }
+        },
+        {
+          "id": "T09",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T09",
+            "agent": "0d296ad7-052b-4a39-9679-f3c3e06fffc6",
+            "claimedAt": 1798190720192,
+            "pid": 9136
+          }
+        },
+        {
+          "id": "T10",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T10",
+            "agent": "0d296ad7-052b-4a39-9679-f3c3e06fffc6",
+            "claimedAt": 1798190720216,
+            "pid": 9136
+          }
+        },
+        {
+          "id": "T11",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T11",
+            "agent": "0d296ad7-052b-4a39-9679-f3c3e06fffc6",
+            "claimedAt": 1798190720238,
+            "pid": 9136
+          }
+        },
+        {
+          "id": "T12",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T12",
+            "agent": "0d296ad7-052b-4a39-9679-f3c3e06fffc6",
+            "claimedAt": 1798190720257,
+            "pid": 9136
+          }
+        },
+        {
+          "id": "T13",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T13",
+            "agent": "0d296ad7-052b-4a39-9679-f3c3e06fffc6",
+            "claimedAt": 1798190720282,
+            "pid": 9136
+          }
+        },
+        {
+          "id": "T14",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T14",
+            "agent": "0d296ad7-052b-4a39-9679-f3c3e06fffc6",
+            "claimedAt": 1798190720303,
+            "pid": 9136
+          }
+        },
+        {
+          "id": "T15",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T15",
+            "agent": "0d296ad7-052b-4a39-9679-f3c3e06fffc6",
+            "claimedAt": 1798190720335,
+            "pid": 9136
+          }
+        },
+        {
+          "id": "T16",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T16",
+            "agent": "0d296ad7-052b-4a39-9679-f3c3e06fffc6",
+            "claimedAt": 1798190720357,
+            "pid": 9136
+          }
+        },
+        {
+          "id": "T17",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T17",
+            "agent": "0d296ad7-052b-4a39-9679-f3c3e06fffc6",
+            "claimedAt": 1798190720378,
+            "pid": 9136
+          }
+        },
+        {
+          "id": "T18",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T18",
+            "agent": "0d296ad7-052b-4a39-9679-f3c3e06fffc6",
+            "claimedAt": 1798190720398,
+            "pid": 9136
+          }
+        },
+        {
+          "id": "T19",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T19",
+            "agent": "0d296ad7-052b-4a39-9679-f3c3e06fffc6",
+            "claimedAt": 1798190720420,
+            "pid": 9136
+          }
+        },
+        {
+          "id": "T20",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T20",
+            "agent": "0d296ad7-052b-4a39-9679-f3c3e06fffc6",
+            "claimedAt": 1798190720444,
+            "pid": 9136
+          }
+        },
+        {
+          "id": "T21",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T21",
+            "agent": "0d296ad7-052b-4a39-9679-f3c3e06fffc6",
+            "claimedAt": 1798190720457,
+            "pid": 9136
+          }
+        },
+        {
+          "id": "T22",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T22",
+            "agent": "0d296ad7-052b-4a39-9679-f3c3e06fffc6",
+            "claimedAt": 1798190720477,
+            "pid": 9136
+          }
+        },
+        {
+          "id": "T23",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T23",
+            "agent": "0d296ad7-052b-4a39-9679-f3c3e06fffc6",
+            "claimedAt": 1798190720497,
+            "pid": 9136
+          }
+        },
+        {
+          "id": "T24",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T24",
+            "agent": "0d296ad7-052b-4a39-9679-f3c3e06fffc6",
+            "claimedAt": 1798190720517,
+            "pid": 9136
+          }
+        },
+        {
+          "id": "T25",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T25",
+            "agent": "0d296ad7-052b-4a39-9679-f3c3e06fffc6",
+            "claimedAt": 1798190720537,
+            "pid": 9136
+          }
+        },
+        {
+          "id": "T26",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T26",
+            "agent": "0d296ad7-052b-4a39-9679-f3c3e06fffc6",
+            "claimedAt": 1798190720557,
+            "pid": 9136
+          }
+        },
+        {
+          "id": "T27",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T27",
+            "agent": "0d296ad7-052b-4a39-9679-f3c3e06fffc6",
+            "claimedAt": 1798190720592,
+            "pid": 9136
+          }
+        },
+        {
+          "id": "T28",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T28",
+            "agent": "0d296ad7-052b-4a39-9679-f3c3e06fffc6",
+            "claimedAt": 1798190720616,
+            "pid": 9136
+          }
+        },
+        {
+          "id": "T29",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T29",
+            "agent": "0d296ad7-052b-4a39-9679-f3c3e06fffc6",
+            "claimedAt": 1798190720636,
+            "pid": 9136
+          }
+        },
+        {
+          "id": "T30",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T30",
+            "agent": "0d296ad7-052b-4a39-9679-f3c3e06fffc6",
+            "claimedAt": 1798190720657,
+            "pid": 9136
+          }
+        },
+        {
+          "id": "T31",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T31",
+            "agent": "0d296ad7-052b-4a39-9679-f3c3e06fffc6",
+            "claimedAt": 1798190720678,
+            "pid": 9136
+          }
+        },
+        {
+          "id": "T32",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T32",
+            "agent": "0d296ad7-052b-4a39-9679-f3c3e06fffc6",
+            "claimedAt": 1798190720705,
+            "pid": 9136
+          }
+        },
+        {
+          "id": "T33",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T33",
+            "agent": "0d296ad7-052b-4a39-9679-f3c3e06fffc6",
+            "claimedAt": 1798190720729,
+            "pid": 9136
+          }
+        },
+        {
+          "id": "T34",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T34",
+            "agent": "0d296ad7-052b-4a39-9679-f3c3e06fffc6",
+            "claimedAt": 1798190720755,
+            "pid": 9136
+          }
+        },
+        {
+          "id": "T35",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T35",
+            "agent": "0d296ad7-052b-4a39-9679-f3c3e06fffc6",
+            "claimedAt": 1798190720778,
+            "pid": 9136
+          }
+        },
+        {
+          "id": "T36",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T36",
+            "agent": "0d296ad7-052b-4a39-9679-f3c3e06fffc6",
+            "claimedAt": 1798190720795,
+            "pid": 9136
+          }
+        },
+        {
+          "id": "T37",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T37",
+            "agent": "0d296ad7-052b-4a39-9679-f3c3e06fffc6",
+            "claimedAt": 1798190720826,
+            "pid": 9136
+          }
+        },
+        {
+          "id": "T38",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T38",
+            "agent": "0d296ad7-052b-4a39-9679-f3c3e06fffc6",
+            "claimedAt": 1798190720845,
+            "pid": 9136
+          }
+        },
+        {
+          "id": "T39",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T39",
+            "agent": "0d296ad7-052b-4a39-9679-f3c3e06fffc6",
+            "claimedAt": 1798190720868,
+            "pid": 9136
+          }
+        },
+        {
+          "id": "T40",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T40",
+            "agent": "0d296ad7-052b-4a39-9679-f3c3e06fffc6",
+            "claimedAt": 1798190720895,
+            "pid": 9136
+          }
+        },
+        {
+          "id": "T41",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T41",
+            "agent": "b03516ea-41de-4dba-8f8f-c5f7c84ac796",
+            "claimedAt": 1798190721355,
+            "pid": 9136
+          }
+        },
+        {
+          "id": "T42",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T42",
+            "agent": "b03516ea-41de-4dba-8f8f-c5f7c84ac796",
+            "claimedAt": 1798190721370,
+            "pid": 9136
+          }
+        },
+        {
+          "id": "T43",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T43",
+            "agent": "b03516ea-41de-4dba-8f8f-c5f7c84ac796",
+            "claimedAt": 1798190721385,
+            "pid": 9136
+          }
+        },
+        {
+          "id": "T44",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T44",
+            "agent": "b03516ea-41de-4dba-8f8f-c5f7c84ac796",
+            "claimedAt": 1798190721399,
+            "pid": 9136
+          }
+        },
+        {
+          "id": "T45",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T45",
+            "agent": "b03516ea-41de-4dba-8f8f-c5f7c84ac796",
+            "claimedAt": 1798190721415,
+            "pid": 9136
+          }
+        },
+        {
+          "id": "T46",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T46",
+            "agent": "b03516ea-41de-4dba-8f8f-c5f7c84ac796",
+            "claimedAt": 1798190721428,
+            "pid": 9136
+          }
+        },
+        {
+          "id": "T47",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T47",
+            "agent": "b03516ea-41de-4dba-8f8f-c5f7c84ac796",
+            "claimedAt": 1798190721443,
+            "pid": 9136
+          }
+        },
+        {
+          "id": "T48",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T48",
+            "agent": "b03516ea-41de-4dba-8f8f-c5f7c84ac796",
+            "claimedAt": 1798190721458,
+            "pid": 9136
+          }
+        }
+      ],
+      "claimedTasks": [
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05",
+        "T06",
+        "T07",
+        "T08",
+        "T09",
+        "T10",
+        "T11",
+        "T12",
+        "T13",
+        "T14",
+        "T15",
+        "T16",
+        "T17",
+        "T18",
+        "T19",
+        "T20",
+        "T21",
+        "T22",
+        "T23",
+        "T24",
+        "T25",
+        "T26",
+        "T27",
+        "T28",
+        "T29",
+        "T30",
+        "T31",
+        "T32",
+        "T33",
+        "T34",
+        "T35",
+        "T36",
+        "T37",
+        "T38",
+        "T39",
+        "T40",
+        "T41",
+        "T42",
+        "T43",
+        "T44",
+        "T45",
+        "T46",
+        "T47",
+        "T48"
+      ],
+      "infra": false,
+      "stderrTail": "[llm-deepseek-api-key] model listing from https://api.deepseek.com/models loaded 2 model(s), skipped 0 row(s)\n"
+    }
+  ]
+}
