@@ -12,7 +12,7 @@
 - **C04a（设计，未实测）**：algedonic 异常通道契约 v0.1 已冻结（3 类硬触发、lead 为唯一接收者、1 轮=lead 1 step 且 τ→a≤1、回执、漏 1 条即无效）；运行中子代理→lead 的载体尚未验证。
 - **C03a（设计，信度未验）**：GRT 登记卡+盲评 rubric v0.1 已冻结（S/D/G/R/M/O/T 逐槽 1/0/UNKNOWN，无效项记 UNKNOWN 不折算 0）；1 份非盲试评 7/7；κ 未测。
 - **C09d（DONE-PARTIAL）**：D 外部 eval-plan schema + 确定性 checker 完成（fixtures 15/15；零支出→VIOLATION、缺失→UNKNOWN）；C04B 计划 `evalSpend` 空 → UNKNOWN（未跑真实支出）。
-- **C12（新线，进行中）**：OGAS 微缩复现线（Mini-OGAS）：C12a 预注册、C12b 存世快查（无工作复现）、C12c 确定性模拟器+oracle（worldHash 2c221f…，oracle 114）已 DONE；下一步 C12d 单代理筛查（Q≤0.60 才跑架构对照）。
+- **C12（v0 已弃题）**：OGAS 微缩复现线（Mini-OGAS）：C12a 预注册、C12b 存世快查（无工作复现）、C12c 模拟器+oracle（worldHash 2c221f…，oracle 114）、C12d 单代理筛查（3/3=114，mean Q=1.00 → 按预注册弃题）已 DONE；C12e/f 不跑，若续须新任务族重新筛查。
 
 - GitHub：[DSM93721/rel-self-governance](https://github.com/DSM93721/rel-self-governance)
 - 公开镜像页：[Self-Mirror](https://dsm93721.github.io/rel-self-governance/)
