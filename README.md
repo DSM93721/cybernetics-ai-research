@@ -2,7 +2,7 @@
 
 这是一条**证伪循环（falsification loop）**研究的持久记录：核心问题是「早期控制论概念在当代 AI 中究竟是被真正使用，还是被当作权威背书引用」。所有结论都带证据与可复现判据，任何后续 AI 或人都能从这里下载并续读。
 
-> **2026-12-25 当前综合状态：目标 blocked（未标 complete）。** REL 机制成立但任务效能未证；C04b full 15/15、单/两子树 usage monitor 与 C03a v0.3 校准集信度通过；C06b 自然语言臂天花板、C11b 明确祖先信号零命中。当前综合判定与证据边界见 [REL-SYNTHESIS.md](./research-self-governance/REL-SYNTHESIS.md)，阻塞条件见 [BLOCKER-2026-12-25.md](./research-self-governance/BLOCKER-2026-12-25.md)。
+> **2026-12-25 当前综合状态：主目标仍 blocked（本会话 C04b 树预算监控加固目标已收口，不把主目标标 complete）。** REL 机制成立但任务效能未证；C04b full 15/15、单/两子树 usage monitor、C04b 树监控加固（M1–M3 单测 18/18、M4 单次预注册两子 E2E SUPPORTED-HARDENING）与 C03a v0.3 校准集信度通过；C06b 自然语言臂天花板、C11b 明确祖先信号零命中。当前综合判定与证据边界见 [REL-SYNTHESIS.md](./research-self-governance/REL-SYNTHESIS.md)，阻塞条件见 [BLOCKER-2026-12-25.md](./research-self-governance/BLOCKER-2026-12-25.md)，本轮加固见 [C04B-TREE-HARDENING-RESULTS.md](./research-self-governance/c04b-tree/C04B-TREE-HARDENING-RESULTS.md)。
 
 ## 新研究线：自反执行闭环（REL）与之后的 C01/C08/C09
 
@@ -35,6 +35,7 @@
 - **C04b 工具幂等（S，无 LLM）**：`alarm.test.mjs` 9/9；fresh plugin 实例在同 JSONL 上重建 seen，`alarm_emit` 同 id 第二次返回 duplicate/delivered:false，无第二行/无发送；ack 可跨实例找 id。监控器累计状态/跨进程并发 append 未测。
 - **C04b 两子尝试（NOT-ESTABLISHED）**：v1 用 sleep 等子，子未落日志；v2 true 虽两子有 usage，但 rootBefore 25877 + childA 8212 =34089 已过 cap30000（childB 8310 后来），不是“两子都必需”；decoy 无子用量。H55 单子结果仍成立，多子不写成通过。
 - **C04b 两子 v3（SUPPORTED-MULTI，工程 pilot）**：合法名 workera/workerb + cap38000；rootBefore25355+8371+8289=42015>38000，root+任一单子 33726/33644<38000；trigger3→inject4 L1，lead step4 ACK，final TREE_MULTI_ACKED；decoy 两子 usage 8294/8291、0 alarm。仅两级两子单阈，未测嵌套/并发竞争/重启/实时流。
+- **C04b 树监控加固（SUPPORTED-HARDENING，工程）**：M1 孙级归因：root→child→grandchild mock，rootOf 对孙抛错时旧实现误记 child；改 parentSession 链优先 + rootOf 回落后 100+50+30=180 且 contributors 各一次。M2：child 先/后 root、[60,110,150]；两子 [120,210,290] 唯一 firstCross=210 / alarm=290，emit 后再 +100 不重发；==cap150 不触发、151 触发。M3：sidecar 保存 tree usage/firstCross/emitted/pending/parent links；新实例越限未发只发 1 次、已发后重启不重发且 +50 得 170、pending 只注入 1 次、孙重启仍归 root；单测总 18/18。M4 单次预注册两子 E2E：新 cap40000，rootBefore25201+8196+8287=41684>40000，root+任一单子<40000；1 alarm/emit/inject/ack 同 id，trigger3→inject4→ack4，final TREE_HARDENED_ACKED（30.9s，root 43415 tok）。边界：单写者 sidecar 非多进程事务；无新 decoy、无真实嵌套孙 E2E、未测多写/崩溃瞬间/实时流/提交动作缺失。详见 [结果](./research-self-governance/c04b-tree/C04B-TREE-HARDENING-RESULTS.md) 与 [预注册](./research-self-governance/c04b-tree/C04B-TREE-HARDENING-PREREG.md)。
 - **C09f（INFO）**：E/F/G 三条规则在 5 条真实 DSH trace 全缺字段（所需 9 个字段都不存在）→ 5/5 UNKNOWN；adapter 只认显式字段。
 - **C09g（机制）**：E/F/G 外部元数据卡（schema + `card-eval.mjs` + 4 fixtures）；test 13/13；缺项 UNKNOWN；真实外部卡未提供。
 - **C04a（设计，未实测）**：algedonic 异常通道契约 v0.1 已冻结（3 类硬触发、lead 为唯一接收者、1 轮=lead 1 step 且 τ→a≤1、回执、漏 1 条即无效）；运行中子代理→lead 的载体尚未验证。
@@ -64,7 +65,7 @@
 ## 怎么读（推荐顺序）
 
 1. **[REPORT.md](./REPORT.md)** — 主报告（v2.77）。从「三条反转与自检器」一路记到 §九十五，是最完整的单文件叙事。
-2. **[LAB.md](./LAB.md)** — 账本。95 轮循环，每轮一行：`| n | H | 判据 | 预算 | 结果 | 证据 | 下一步 |`。
+2. **[LAB.md](./LAB.md)** — 账本。当前 70 行轮次（0–69），每轮一行：`| n | H | 判据 | 预算 | 结果 | 证据 | 下一步 |`。
 3. **[SYNTHESIS.md](./SYNTHESIS.md)** — 合成结论：benchmark 可复现性审计（H18–H45）。
 4. **[CROSS-DOMAIN.md](./CROSS-DOMAIN.md)** — 跨域不变式：可寻址性 ≠ 实际运作（制度史 / 开源仓库 / benchmark 三域）。
 5. **[UPSTREAM-FIXLIST.md](./UPSTREAM-FIXLIST.md)** — ST-WebAgentBench 上游待修清单（6 条）。
