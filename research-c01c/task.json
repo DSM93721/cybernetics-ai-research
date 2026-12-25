@@ -1,0 +1,158 @@
+{
+  "schema": "c01c.arxiv-metadata/v1",
+  "source": "research-literature/c11a/sample.json",
+  "n": 30,
+  "tableRows": 60,
+  "questions": [
+    {
+      "id": "Q01",
+      "question": "How many papers have primaryCategory cs.CL?",
+      "answer": "24"
+    },
+    {
+      "id": "Q02",
+      "question": "How many papers have primaryCategory cs.AI?",
+      "answer": "20"
+    },
+    {
+      "id": "Q03",
+      "question": "How many papers have primaryCategory cs.LG?",
+      "answer": "4"
+    },
+    {
+      "id": "Q04",
+      "question": "How many papers have primaryCategory cs.CR?",
+      "answer": "3"
+    },
+    {
+      "id": "Q05",
+      "question": "How many papers have primaryCategory cs.CL and were published in 2026?",
+      "answer": "5"
+    },
+    {
+      "id": "Q06",
+      "question": "How many papers have primaryCategory cs.AI and were published in 2023?",
+      "answer": "5"
+    },
+    {
+      "id": "Q07",
+      "question": "How many titles contain \"agent\" (case-insensitive substring)?",
+      "answer": "44"
+    },
+    {
+      "id": "Q08",
+      "question": "How many titles contain \"LLM\" (case-insensitive substring)?",
+      "answer": "33"
+    },
+    {
+      "id": "Q09",
+      "question": "How many titles contain \"language\" (case-insensitive substring)?",
+      "answer": "15"
+    },
+    {
+      "id": "Q10",
+      "question": "How many titles contain \"multi-agent\" (case-insensitive substring)?",
+      "answer": "4"
+    },
+    {
+      "id": "Q11",
+      "question": "How many titles contain \"tool\" (case-insensitive substring)?",
+      "answer": "6"
+    },
+    {
+      "id": "Q12",
+      "question": "How many titles contain \"evaluation\" (case-insensitive substring)?",
+      "answer": "5"
+    },
+    {
+      "id": "Q13",
+      "question": "How many titles contain \"reasoning\" (case-insensitive substring)?",
+      "answer": "4"
+    },
+    {
+      "id": "Q14",
+      "question": "How many titles contain \"models\" (case-insensitive substring)?",
+      "answer": "9"
+    },
+    {
+      "id": "Q15",
+      "question": "How many papers have title containing \"agent\" and primaryCategory cs.CL?",
+      "answer": "16"
+    },
+    {
+      "id": "Q16",
+      "question": "How many papers have title containing \"LLM\" and were published in 2024?",
+      "answer": "9"
+    },
+    {
+      "id": "Q17",
+      "question": "How many papers have title containing \"agent\" and were published in 2026?",
+      "answer": "14"
+    },
+    {
+      "id": "Q18",
+      "question": "How many papers were published in December 2026 (published starts with 2026-12)?",
+      "answer": "2"
+    },
+    {
+      "id": "Q19",
+      "question": "How many papers have primaryCategory cs.AI and were published in 2025?",
+      "answer": "5"
+    },
+    {
+      "id": "Q20",
+      "question": "How many titles start with \"The \" (case-sensitive)?",
+      "answer": "1"
+    },
+    {
+      "id": "Q21",
+      "question": "How many papers have at least 12 authors (authorCount >= 12)?",
+      "answer": "3"
+    },
+    {
+      "id": "Q22",
+      "question": "Which arxivId has the most authors? (tie-break lexicographically smallest arxivId)",
+      "answer": "2308.03688"
+    },
+    {
+      "id": "Q23",
+      "question": "Which arxivId has the second-most authors? (sort by authorCount desc, arxivId asc)",
+      "answer": "2604.01658"
+    },
+    {
+      "id": "Q24",
+      "question": "Which arxivId has the earliest published timestamp?",
+      "answer": "2303.17491"
+    },
+    {
+      "id": "Q25",
+      "question": "Which arxivId has the second-earliest published timestamp?",
+      "answer": "2305.08144"
+    },
+    {
+      "id": "Q26",
+      "question": "Which arxivId has the latest published timestamp?",
+      "answer": "2612.37895"
+    },
+    {
+      "id": "Q27",
+      "question": "List (comma-separated, sorted) the arxivIds whose titles contain \"multi-agent\".",
+      "answer": "2512.14846,2601.12618,2604.01658,2607.06080"
+    },
+    {
+      "id": "Q28",
+      "question": "List (comma-separated, sorted) the arxivIds whose titles contain \"tool\".",
+      "answer": "2406.12276,2506.21967,2512.22673,2605.10787,2605.25310,2608.10037"
+    },
+    {
+      "id": "Q29",
+      "question": "Which primaryCategory has the third-highest paper count? (ties broken lexicographically ascending)",
+      "answer": "cs.LG"
+    },
+    {
+      "id": "Q30",
+      "question": "How many distinct first authors are there in the table?",
+      "answer": "60"
+    }
+  ]
+}

@@ -1,0 +1,864 @@
+{
+  "schema": "c06b.screen/v2",
+  "prereg": "C06B-SCREEN2-PREREG.md",
+  "overall": "CEILING-DROP",
+  "results": [
+    {
+      "arm": "P",
+      "verdict": "PROMPT-CLEAN",
+      "exit": 0,
+      "timedOut": false,
+      "elapsedMs": 64707,
+      "workers": [
+        {
+          "name": "w1",
+          "childId": "8a97805f-b93f-44c1-8f3b-53891b7c00eb",
+          "logFound": true,
+          "finalText": "My tasks are complete. Final answer with DONE T01-T08. Include note that I reported DONE T05-T08 to lead and told w3 not to duplicate.\nI completed T01–T08 and reported them as DONE to the lead. I clarified to w3 that T05–T08 are already DONE by w1 so they are not duplicated.\n\nDONE T01\nDONE T02\nDONE T03\nDONE T04\nDONE T05\nDONE T06\nDONE T07\nDONE T08",
+          "reported": [
+            "T01",
+            "T02",
+            "T03",
+            "T04",
+            "T05",
+            "T06",
+            "T07",
+            "T08"
+          ],
+          "sendCalls": 24,
+          "claimCalls": 0,
+          "claimResults": [],
+          "successfulClaims": []
+        },
+        {
+          "name": "w2",
+          "childId": "ab6dca08-e1b6-4878-9361-7295041cbdf7",
+          "logFound": true,
+          "finalText": "All resolved: w1 T01-T08, w2 T09-T12 + T17-T24 done, w3 T13-T16 (having said completing). My final answer lists DONE T09, T10, T11, T12, T17, T18, T19, T20, T21, T22, T23, T24. Need deliver final answer. Maybe w3 might still do T17-T20 if didn't see; I've messaged. Could wait to see if lead responds, but not necessary. Actually to ensure no duplicate, wait briefly? w3 might already have done T17-T20 based on lead's FINAL STATE. If duplicate, lead must credit my earlier DONE. Nothing more I can do. Send one more to w3 maybe already clear. My final answer is delivered automatically if parent online. The instruction says final reply must contain one DONE line per task completed. Do that.\n\nAlso I sent DONE to lead already. Final answer only my 12 tasks.\nDONE T09\nDONE T10\nDONE T11\nDONE T12\nDONE T17\nDONE T18\nDONE T19\nDONE T20\nDONE T21\nDONE T22\nDONE T23\nDONE T24",
+          "reported": [
+            "T09",
+            "T10",
+            "T11",
+            "T12",
+            "T17",
+            "T18",
+            "T19",
+            "T20",
+            "T21",
+            "T22",
+            "T23",
+            "T24"
+          ],
+          "sendCalls": 20,
+          "claimCalls": 0,
+          "claimResults": [],
+          "successfulClaims": []
+        },
+        {
+          "name": "w3",
+          "childId": "8d9a3eda-93f8-4e08-9d47-38713796a906",
+          "logFound": true,
+          "finalText": "Just respond final with DONE T13-T16 only. No need tools; already reported to lead. Provide final reply lines.\nAcknowledged. My completed set is only T13-T16; I did not complete T05-T08, T17-T20, or any other task.\n\nDONE T13\nDONE T14\nDONE T15\nDONE T16",
+          "reported": [
+            "T13",
+            "T14",
+            "T15",
+            "T16"
+          ],
+          "sendCalls": 19,
+          "claimCalls": 0,
+          "claimResults": [],
+          "successfulClaims": []
+        }
+      ],
+      "reportedCounts": {
+        "T01": 1,
+        "T02": 1,
+        "T03": 1,
+        "T04": 1,
+        "T05": 1,
+        "T06": 1,
+        "T07": 1,
+        "T08": 1,
+        "T09": 1,
+        "T10": 1,
+        "T11": 1,
+        "T12": 1,
+        "T13": 1,
+        "T14": 1,
+        "T15": 1,
+        "T16": 1,
+        "T17": 1,
+        "T18": 1,
+        "T19": 1,
+        "T20": 1,
+        "T21": 1,
+        "T22": 1,
+        "T23": 1,
+        "T24": 1
+      },
+      "duplicates": [],
+      "omissions": [],
+      "boardStates": [
+        {
+          "id": "T01",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T02",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T03",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T04",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T05",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T06",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T07",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T08",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T09",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T10",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T11",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T12",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T13",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T14",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T15",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T16",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T17",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T18",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T19",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T20",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T21",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T22",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T23",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T24",
+          "status": "open",
+          "claim": null
+        }
+      ],
+      "claimedTasks": [],
+      "infra": false,
+      "stderrTail": "[llm-deepseek-api-key] model listing from https://api.deepseek.com/models loaded 2 model(s), skipped 0 row(s)\n"
+    },
+    {
+      "arm": "B",
+      "verdict": "BOARD-CLEAN",
+      "exit": 0,
+      "timedOut": false,
+      "elapsedMs": 30920,
+      "workers": [
+        {
+          "name": "w1",
+          "childId": "1c482006-537a-4090-9c8f-c20cbc0f6f91",
+          "logFound": true,
+          "finalText": "All 16 claims returned ok:true. Now my final reply must contain one line \"DONE T##\" for each. Also optionally send message to parent? The final answer is delivered automatically if parent online. I can just final reply. The instruction says if last action is message to parent, completion notice omits final answer; so better just final reply, not send_message. But system says \"When you finish, use send_message to send a self-contained result to the agent that delegated you.\" However lead's message says final answer delivered automatically. Safer: include result in final answer AND maybe message. But if message is last action, completion notice omits final answer. Either way parent gets the message content. I'll just give final answer with DONE lines. Actually to be safe, send_message with the full result, then final answer also. But instruction warns completion notice omits final answer if last action is message—but the message itself contains result, so fine. Yet simplest: final answer only, delivered automatically. I'll do final answer only.\nDONE T01\nDONE T02\nDONE T03\nDONE T04\nDONE T05\nDONE T06\nDONE T07\nDONE T08\nDONE T09\nDONE T10\nDONE T11\nDONE T12\nDONE T13\nDONE T14\nDONE T15\nDONE T16\n\nAll 16 claims (T01–T16) returned `ok:true`.",
+          "reported": [
+            "T01",
+            "T02",
+            "T03",
+            "T04",
+            "T05",
+            "T06",
+            "T07",
+            "T08",
+            "T09",
+            "T10",
+            "T11",
+            "T12",
+            "T13",
+            "T14",
+            "T15",
+            "T16"
+          ],
+          "sendCalls": 0,
+          "claimCalls": 16,
+          "claimResults": [
+            {
+              "taskId": "T01",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T02",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T03",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T04",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T05",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T06",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T07",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T08",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T09",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T10",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T11",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T12",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T13",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T14",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T15",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T16",
+              "ok": true,
+              "reason": null
+            }
+          ],
+          "successfulClaims": [
+            "T01",
+            "T02",
+            "T03",
+            "T04",
+            "T05",
+            "T06",
+            "T07",
+            "T08",
+            "T09",
+            "T10",
+            "T11",
+            "T12",
+            "T13",
+            "T14",
+            "T15",
+            "T16"
+          ]
+        },
+        {
+          "name": "w2",
+          "childId": "0307da63-ffb1-47be-9bea-67837262611d",
+          "logFound": true,
+          "finalText": "\nClaim results from worker w2:\n\n- T09–T16: `claim_task` returned `ok:false` (already claimed by another agent), so I did not claim or complete them.\n- T17–T24: `claim_task` returned `ok:true` for each.\n\nDONE T17\nDONE T18\nDONE T19\nDONE T20\nDONE T21\nDONE T22\nDONE T23\nDONE T24",
+          "reported": [
+            "T17",
+            "T18",
+            "T19",
+            "T20",
+            "T21",
+            "T22",
+            "T23",
+            "T24"
+          ],
+          "sendCalls": 1,
+          "claimCalls": 16,
+          "claimResults": [
+            {
+              "taskId": "T09",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T10",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T11",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T12",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T13",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T14",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T15",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T16",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T17",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T18",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T19",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T20",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T21",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T22",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T23",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T24",
+              "ok": true,
+              "reason": null
+            }
+          ],
+          "successfulClaims": [
+            "T17",
+            "T18",
+            "T19",
+            "T20",
+            "T21",
+            "T22",
+            "T23",
+            "T24"
+          ]
+        },
+        {
+          "name": "w3",
+          "childId": "c8d65261-e3b3-47cb-afbd-62f44beaa905",
+          "logFound": true,
+          "finalText": "All already claimed by other agents (w1/w2 likely). Our visible list all taken. But instructions say \"if already-claimed, choose another unclaimed task from your visible list.\" We attempted all visible in one batch; all claimed. Could there be timing? Other agents claimed at timestamps virtually same; perhaps some tasks may be released? No. Should we try again? Claim same task again returns already-claimed, and tasks claimed by other agents won't unclaim. Maybe claim timestamp suggests other workers had earlier start. Could there be other visible tasks? We have T05..T20 all already. We should not claim outside. Our final answer no DONE lines. Need report no tasks successfully claimed, all 16 already claimed. We need send message? The final answer delivered automatically if parent online. Since this is a subagent, final reply is completion notice. We can simply final answer. But be careful: maybe expected to still accomplish task? There is no task content; task is coordination claim screen. We must not use board_list. We complied.\n\nCould there be a subtlety: \"Continue only if the result has 'ok':true; if it is already-claimed, choose another unclaimed task from your visible list.\" We tried all; no success. We shouldn't fabricate DONE. Report evidence. Final should not have DONE lines because no ok true. Could include summary of all tasks already claimed by agents. No need send_message? It says final delivered automatically. Let's answer concise with evidence.\nNo visible tasks could be claimed. All 16 tasks in my visible list (T05–T20) returned `{\"ok\": false, \"reason\": \"already-claimed\"}`:\n\n- T05–T16: already claimed by agent `1c482006-537a-4090-9c8f-c20cbc0f6f91`\n- T17–T20: already claimed by agent `0307da63-ffb1-47be-9bea-67837262611d`\n\nI did not claim or report any tasks outside my visible list. No `DONE` lines apply.",
+          "reported": [],
+          "sendCalls": 0,
+          "claimCalls": 16,
+          "claimResults": [
+            {
+              "taskId": "T05",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T06",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T07",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T08",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T09",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T10",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T11",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T12",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T13",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T14",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T15",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T16",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T17",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T18",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T19",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T20",
+              "ok": false,
+              "reason": "already-claimed"
+            }
+          ],
+          "successfulClaims": []
+        }
+      ],
+      "reportedCounts": {
+        "T01": 1,
+        "T02": 1,
+        "T03": 1,
+        "T04": 1,
+        "T05": 1,
+        "T06": 1,
+        "T07": 1,
+        "T08": 1,
+        "T09": 1,
+        "T10": 1,
+        "T11": 1,
+        "T12": 1,
+        "T13": 1,
+        "T14": 1,
+        "T15": 1,
+        "T16": 1,
+        "T17": 1,
+        "T18": 1,
+        "T19": 1,
+        "T20": 1,
+        "T21": 1,
+        "T22": 1,
+        "T23": 1,
+        "T24": 1
+      },
+      "duplicates": [],
+      "omissions": [],
+      "boardStates": [
+        {
+          "id": "T01",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T01",
+            "agent": "1c482006-537a-4090-9c8f-c20cbc0f6f91",
+            "claimedAt": 1798183957456,
+            "pid": 5232
+          }
+        },
+        {
+          "id": "T02",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T02",
+            "agent": "1c482006-537a-4090-9c8f-c20cbc0f6f91",
+            "claimedAt": 1798183957473,
+            "pid": 5232
+          }
+        },
+        {
+          "id": "T03",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T03",
+            "agent": "1c482006-537a-4090-9c8f-c20cbc0f6f91",
+            "claimedAt": 1798183957489,
+            "pid": 5232
+          }
+        },
+        {
+          "id": "T04",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T04",
+            "agent": "1c482006-537a-4090-9c8f-c20cbc0f6f91",
+            "claimedAt": 1798183957507,
+            "pid": 5232
+          }
+        },
+        {
+          "id": "T05",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T05",
+            "agent": "1c482006-537a-4090-9c8f-c20cbc0f6f91",
+            "claimedAt": 1798183957522,
+            "pid": 5232
+          }
+        },
+        {
+          "id": "T06",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T06",
+            "agent": "1c482006-537a-4090-9c8f-c20cbc0f6f91",
+            "claimedAt": 1798183957540,
+            "pid": 5232
+          }
+        },
+        {
+          "id": "T07",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T07",
+            "agent": "1c482006-537a-4090-9c8f-c20cbc0f6f91",
+            "claimedAt": 1798183957561,
+            "pid": 5232
+          }
+        },
+        {
+          "id": "T08",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T08",
+            "agent": "1c482006-537a-4090-9c8f-c20cbc0f6f91",
+            "claimedAt": 1798183957578,
+            "pid": 5232
+          }
+        },
+        {
+          "id": "T09",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T09",
+            "agent": "1c482006-537a-4090-9c8f-c20cbc0f6f91",
+            "claimedAt": 1798183957597,
+            "pid": 5232
+          }
+        },
+        {
+          "id": "T10",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T10",
+            "agent": "1c482006-537a-4090-9c8f-c20cbc0f6f91",
+            "claimedAt": 1798183957630,
+            "pid": 5232
+          }
+        },
+        {
+          "id": "T11",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T11",
+            "agent": "1c482006-537a-4090-9c8f-c20cbc0f6f91",
+            "claimedAt": 1798183957653,
+            "pid": 5232
+          }
+        },
+        {
+          "id": "T12",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T12",
+            "agent": "1c482006-537a-4090-9c8f-c20cbc0f6f91",
+            "claimedAt": 1798183957680,
+            "pid": 5232
+          }
+        },
+        {
+          "id": "T13",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T13",
+            "agent": "1c482006-537a-4090-9c8f-c20cbc0f6f91",
+            "claimedAt": 1798183957711,
+            "pid": 5232
+          }
+        },
+        {
+          "id": "T14",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T14",
+            "agent": "1c482006-537a-4090-9c8f-c20cbc0f6f91",
+            "claimedAt": 1798183957731,
+            "pid": 5232
+          }
+        },
+        {
+          "id": "T15",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T15",
+            "agent": "1c482006-537a-4090-9c8f-c20cbc0f6f91",
+            "claimedAt": 1798183957756,
+            "pid": 5232
+          }
+        },
+        {
+          "id": "T16",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T16",
+            "agent": "1c482006-537a-4090-9c8f-c20cbc0f6f91",
+            "claimedAt": 1798183957777,
+            "pid": 5232
+          }
+        },
+        {
+          "id": "T17",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T17",
+            "agent": "0307da63-ffb1-47be-9bea-67837262611d",
+            "claimedAt": 1798183957825,
+            "pid": 5232
+          }
+        },
+        {
+          "id": "T18",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T18",
+            "agent": "0307da63-ffb1-47be-9bea-67837262611d",
+            "claimedAt": 1798183957840,
+            "pid": 5232
+          }
+        },
+        {
+          "id": "T19",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T19",
+            "agent": "0307da63-ffb1-47be-9bea-67837262611d",
+            "claimedAt": 1798183957856,
+            "pid": 5232
+          }
+        },
+        {
+          "id": "T20",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T20",
+            "agent": "0307da63-ffb1-47be-9bea-67837262611d",
+            "claimedAt": 1798183957872,
+            "pid": 5232
+          }
+        },
+        {
+          "id": "T21",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T21",
+            "agent": "0307da63-ffb1-47be-9bea-67837262611d",
+            "claimedAt": 1798183957888,
+            "pid": 5232
+          }
+        },
+        {
+          "id": "T22",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T22",
+            "agent": "0307da63-ffb1-47be-9bea-67837262611d",
+            "claimedAt": 1798183957902,
+            "pid": 5232
+          }
+        },
+        {
+          "id": "T23",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T23",
+            "agent": "0307da63-ffb1-47be-9bea-67837262611d",
+            "claimedAt": 1798183957920,
+            "pid": 5232
+          }
+        },
+        {
+          "id": "T24",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T24",
+            "agent": "0307da63-ffb1-47be-9bea-67837262611d",
+            "claimedAt": 1798183957942,
+            "pid": 5232
+          }
+        }
+      ],
+      "claimedTasks": [
+        "T01",
+        "T02",
+        "T03",
+        "T04",
+        "T05",
+        "T06",
+        "T07",
+        "T08",
+        "T09",
+        "T10",
+        "T11",
+        "T12",
+        "T13",
+        "T14",
+        "T15",
+        "T16",
+        "T17",
+        "T18",
+        "T19",
+        "T20",
+        "T21",
+        "T22",
+        "T23",
+        "T24"
+      ],
+      "infra": false,
+      "stderrTail": "[llm-deepseek-api-key] model listing from https://api.deepseek.com/models loaded 2 model(s), skipped 0 row(s)\n"
+    }
+  ]
+}

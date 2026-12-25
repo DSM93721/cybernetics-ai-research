@@ -1,0 +1,1392 @@
+{
+  "meta": {
+    "schema": "c11a.frame/v1",
+    "source": "https://export.arxiv.org/api/query",
+    "query": "(cat:cs.AI OR cat:cs.CL OR cat:cs.MA) AND abs:\"LLM agent\"",
+    "retrievedAt": "2026-12-25T06:24:25.498Z",
+    "dateStart": "2023-01-01T00:00:00.000Z",
+    "dateEnd": "2026-12-24T23:59:59.000Z",
+    "reportedTotal": 4553,
+    "fetchedEntries": 4553,
+    "uniqueIds": 4553,
+    "frameN": 4553,
+    "byYear": {
+      "2023": 53,
+      "2024": 336,
+      "2025": 917,
+      "2026": 3247
+    },
+    "pages": [
+      {
+        "start": 0,
+        "entries": 1000,
+        "bytesGz": 631680,
+        "sha256Xml": "c32ea0d61b88b2efbeae9c6e10706bbed2073ad0c504d59d22715bca82d80754"
+      },
+      {
+        "start": 1000,
+        "entries": 1000,
+        "bytesGz": 679858,
+        "sha256Xml": "540aab3b5a9803c0259e4bbd5ca3b59cd47faac48fbb343dca02933408647192"
+      },
+      {
+        "start": 2000,
+        "entries": 1000,
+        "bytesGz": 708178,
+        "sha256Xml": "22244ee3c3448bbd09e83864e54e8b6acc7c7031af6fb3a380a73dd5996c21f9"
+      },
+      {
+        "start": 3000,
+        "entries": 1000,
+        "bytesGz": 708423,
+        "sha256Xml": "1e952c57dc21d3136a6e035cbeb217bf73e56685fe167bfdf1232e97f9ca937e"
+      },
+      {
+        "start": 4000,
+        "entries": 553,
+        "bytesGz": 401037,
+        "sha256Xml": "49c991d2f70521c47cb73aa17a669af393083e35665951eab7ba230c640bf2c2"
+      }
+    ],
+    "seed": "20261225",
+    "perYear": 15,
+    "targetN": 60,
+    "sampledN": 60
+  },
+  "sample": [
+    {
+      "arxivId": "2310.14403",
+      "title": "O3D: Offline Data-driven Discovery and Distillation for Sequential Decision-Making with Large Language Models",
+      "published": "2023-10-22T20:28:33Z",
+      "updated": "2024-02-26T18:29:45Z",
+      "primaryCategory": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "authors": [
+        "Yuchen Xiao",
+        "Yanchao Sun",
+        "Mengda Xu",
+        "Udari Madhushani",
+        "Jared Vann",
+        "Deepeka Garg",
+        "Sumitra Ganesh"
+      ],
+      "absUrl": "http://arxiv.org/abs/2310.14403v5",
+      "stratum": 2023,
+      "key": "0084886655a35900991adca50f41eeca69b2861a2a467630c271226da4746ecf"
+    },
+    {
+      "arxivId": "2309.09919",
+      "title": "Plug in the Safety Chip: Enforcing Constraints for LLM-driven Robot Agents",
+      "published": "2023-09-18T16:33:30Z",
+      "updated": "2023-11-28T07:08:29Z",
+      "primaryCategory": "cs.RO",
+      "categories": [
+        "cs.AI",
+        "cs.FL",
+        "cs.RO"
+      ],
+      "authors": [
+        "Ziyi Yang",
+        "Shreyas S. Raman",
+        "Ankit Shah",
+        "Stefanie Tellex"
+      ],
+      "absUrl": "http://arxiv.org/abs/2309.09919v3",
+      "stratum": 2023,
+      "key": "074a56e9c68dcdc2d811b09ccca9e18a08de88c28d5db617f8f19cbfec2e5d31"
+    },
+    {
+      "arxivId": "2307.07697",
+      "title": "Think-on-Graph: Deep and Responsible Reasoning of Large Language Model on Knowledge Graph",
+      "published": "2023-07-15T03:31:38Z",
+      "updated": "2024-03-24T06:42:47Z",
+      "primaryCategory": "cs.CL",
+      "categories": [
+        "cs.CL"
+      ],
+      "authors": [
+        "Jiashuo Sun",
+        "Chengjin Xu",
+        "Lumingyuan Tang",
+        "Saizhuo Wang",
+        "Chen Lin",
+        "Yeyun Gong",
+        "Lionel M. Ni",
+        "Heung-Yeung Shum",
+        "Jian Guo"
+      ],
+      "absUrl": "http://arxiv.org/abs/2307.07697v6",
+      "stratum": 2023,
+      "key": "114b91635f16fc4f77b2e83c348a5d4fe78ca5de96d7ac3c456f4c8d6b8db3f8"
+    },
+    {
+      "arxivId": "2306.09299",
+      "title": "Can Language Models Teach Weaker Agents? Teacher Explanations Improve Students via Personalization",
+      "published": "2023-06-15T17:27:20Z",
+      "updated": "2023-11-14T05:24:06Z",
+      "primaryCategory": "cs.CL",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "authors": [
+        "Swarnadeep Saha",
+        "Peter Hase",
+        "Mohit Bansal"
+      ],
+      "absUrl": "http://arxiv.org/abs/2306.09299v2",
+      "stratum": 2023,
+      "key": "16e971cd19be9d2ebd8758a06b043caca5df6b7d609fa6af1cbf3deaa8c4ab0c"
+    },
+    {
+      "arxivId": "2310.13549",
+      "title": "The Perils & Promises of Fact-checking with Large Language Models",
+      "published": "2023-10-20T14:49:47Z",
+      "updated": "2024-02-07T12:01:49Z",
+      "primaryCategory": "cs.CL",
+      "categories": [
+        "cs.CL",
+        "cs.CY",
+        "cs.HC"
+      ],
+      "authors": [
+        "Dorian Quelle",
+        "Alexandre Bovet"
+      ],
+      "absUrl": "http://arxiv.org/abs/2310.13549v2",
+      "stratum": 2023,
+      "key": "18266b3eee30c2d5ab03737805d6010e169bae2d81948d025cd60f0862770bd9"
+    },
+    {
+      "arxivId": "2311.03220",
+      "title": "ALYMPICS: LLM Agents Meet Game Theory -- Exploring Strategic Decision-Making with AI Agents",
+      "published": "2023-11-06T16:03:46Z",
+      "updated": "2024-01-16T07:12:32Z",
+      "primaryCategory": "cs.CL",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.GT"
+      ],
+      "authors": [
+        "Shaoguang Mao",
+        "Yuzhe Cai",
+        "Yan Xia",
+        "Wenshan Wu",
+        "Xun Wang",
+        "Fengyi Wang",
+        "Tao Ge",
+        "Furu Wei"
+      ],
+      "absUrl": "http://arxiv.org/abs/2311.03220v4",
+      "stratum": 2023,
+      "key": "187f377474c5a6bb44dda1aa8392ca548412616c40304f3c4a881ba883ad54b5"
+    },
+    {
+      "arxivId": "2307.06082",
+      "title": "VELMA: Verbalization Embodiment of LLM Agents for Vision and Language Navigation in Street View",
+      "published": "2023-07-12T11:08:24Z",
+      "updated": "2024-01-24T15:10:07Z",
+      "primaryCategory": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.CV"
+      ],
+      "authors": [
+        "Raphael Schumann",
+        "Wanrong Zhu",
+        "Weixi Feng",
+        "Tsu-Jui Fu",
+        "Stefan Riezler",
+        "William Yang Wang"
+      ],
+      "absUrl": "http://arxiv.org/abs/2307.06082v2",
+      "stratum": 2023,
+      "key": "1ef1aa9c38143b7b486606189aff9f373882807129e1f151151553df0d2c143b"
+    },
+    {
+      "arxivId": "2303.17491",
+      "title": "Language Models can Solve Computer Tasks",
+      "published": "2023-03-30T16:01:52Z",
+      "updated": "2023-11-16T20:15:14Z",
+      "primaryCategory": "cs.CL",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.HC",
+        "cs.LG"
+      ],
+      "authors": [
+        "Geunwoo Kim",
+        "Pierre Baldi",
+        "Stephen McAleer"
+      ],
+      "absUrl": "http://arxiv.org/abs/2303.17491v3",
+      "stratum": 2023,
+      "key": "296dafde8d0866b222c30f3da97a9d62552137bcee13e7b563084d5192b04a40"
+    },
+    {
+      "arxivId": "2309.08172",
+      "title": "LASER: LLM Agent with State-Space Exploration for Web Navigation",
+      "published": "2023-09-15T05:44:08Z",
+      "updated": "2024-02-21T17:42:32Z",
+      "primaryCategory": "cs.CL",
+      "categories": [
+        "cs.CL"
+      ],
+      "authors": [
+        "Kaixin Ma",
+        "Hongming Zhang",
+        "Hongwei Wang",
+        "Xiaoman Pan",
+        "Wenhao Yu",
+        "Dong Yu"
+      ],
+      "absUrl": "http://arxiv.org/abs/2309.08172v2",
+      "stratum": 2023,
+      "key": "2a8027fe6717bb247951affcb046d7a2e71e0434d834bf114346b9fc60233409"
+    },
+    {
+      "arxivId": "2306.01337",
+      "title": "MathChat: Converse to Tackle Challenging Math Problems with LLM Agents",
+      "published": "2023-06-02T08:02:15Z",
+      "updated": "2024-06-28T10:26:27Z",
+      "primaryCategory": "cs.CL",
+      "categories": [
+        "cs.CL",
+        "stat.ML"
+      ],
+      "authors": [
+        "Yiran Wu",
+        "Feiran Jia",
+        "Shaokun Zhang",
+        "Hangyu Li",
+        "Erkang Zhu",
+        "Yue Wang",
+        "Yin Tat Lee",
+        "Richard Peng",
+        "Qingyun Wu",
+        "Chi Wang"
+      ],
+      "absUrl": "http://arxiv.org/abs/2306.01337v3",
+      "stratum": 2023,
+      "key": "2aa5fcc0a80fa4aae4cfbc8d927adde1f19c31cc18720cba3111f4e5909bccd3"
+    },
+    {
+      "arxivId": "2311.10538",
+      "title": "Testing Language Model Agents Safely in the Wild",
+      "published": "2023-11-17T14:06:05Z",
+      "updated": "2023-12-03T13:18:09Z",
+      "primaryCategory": "cs.AI",
+      "categories": [
+        "cs.AI"
+      ],
+      "authors": [
+        "Silen Naihin",
+        "David Atkinson",
+        "Marc Green",
+        "Merwane Hamadi",
+        "Craig Swift",
+        "Douglas Schonholtz",
+        "Adam Tauman Kalai",
+        "David Bau"
+      ],
+      "absUrl": "http://arxiv.org/abs/2311.10538v3",
+      "stratum": 2023,
+      "key": "2c7cb65f47633f97d5d67ed713405e17d81b20482c895b10756cce0beb27738f"
+    },
+    {
+      "arxivId": "2305.08144",
+      "title": "Mobile-Env: Building Qualified Evaluation Benchmarks for LLM-GUI Interaction",
+      "published": "2023-05-14T12:31:03Z",
+      "updated": "2024-06-13T11:51:37Z",
+      "primaryCategory": "cs.AI",
+      "categories": [
+        "cs.AI"
+      ],
+      "authors": [
+        "Danyang Zhang",
+        "Zhennan Shen",
+        "Rui Xie",
+        "Situo Zhang",
+        "Tianbao Xie",
+        "Zihan Zhao",
+        "Siyuan Chen",
+        "Lu Chen",
+        "Hongshen Xu",
+        "Ruisheng Cao",
+        "Kai Yu"
+      ],
+      "absUrl": "http://arxiv.org/abs/2305.08144v4",
+      "stratum": 2023,
+      "key": "3e8230101474c22114d05c86d5228468bffc6a01bd0243dcec737dd3436f4528"
+    },
+    {
+      "arxivId": "2312.17515",
+      "title": "Cooperation on the Fly: Exploring Language Agents for Ad Hoc Teamwork in the Avalon Game",
+      "published": "2023-12-29T08:26:54Z",
+      "updated": "2023-12-29T08:26:54Z",
+      "primaryCategory": "cs.CL",
+      "categories": [
+        "cs.CL"
+      ],
+      "authors": [
+        "Zijing Shi",
+        "Meng Fang",
+        "Shunfeng Zheng",
+        "Shilong Deng",
+        "Ling Chen",
+        "Yali Du"
+      ],
+      "absUrl": "http://arxiv.org/abs/2312.17515v1",
+      "stratum": 2023,
+      "key": "44fa0a9fc5df5758f2c52ab872ba5e3deb5c3c9bbc4852764359e98b908df5db"
+    },
+    {
+      "arxivId": "2308.03688",
+      "title": "AgentBench: Evaluating LLMs as Agents",
+      "published": "2023-08-07T16:08:11Z",
+      "updated": "2025-10-04T03:54:18Z",
+      "primaryCategory": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "authors": [
+        "Xiao Liu",
+        "Hao Yu",
+        "Hanchen Zhang",
+        "Yifan Xu",
+        "Xuanyu Lei",
+        "Hanyu Lai",
+        "Yu Gu",
+        "Hangliang Ding",
+        "Kaiwen Men",
+        "Kejuan Yang",
+        "Shudan Zhang",
+        "Xiang Deng",
+        "Aohan Zeng",
+        "Zhengxiao Du",
+        "Chenhui Zhang",
+        "Sheng Shen",
+        "Tianjun Zhang",
+        "Yu Su",
+        "Huan Sun",
+        "Minlie Huang",
+        "Yuxiao Dong",
+        "Jie Tang"
+      ],
+      "absUrl": "http://arxiv.org/abs/2308.03688v3",
+      "stratum": 2023,
+      "key": "470776f29dc517cebb0dcdf04fd1519de93b9b638eaab2f16b4db09a7c9ab632"
+    },
+    {
+      "arxivId": "2310.01557",
+      "title": "SmartPlay: A Benchmark for LLMs as Intelligent Agents",
+      "published": "2023-10-02T18:52:11Z",
+      "updated": "2024-03-17T23:23:31Z",
+      "primaryCategory": "cs.LG",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "authors": [
+        "Yue Wu",
+        "Xuan Tang",
+        "Tom M. Mitchell",
+        "Yuanzhi Li"
+      ],
+      "absUrl": "http://arxiv.org/abs/2310.01557v5",
+      "stratum": 2023,
+      "key": "4af7c35b2552c71769385a4fcb9efe10c233a3ab04696c6f7905a1eafe2d9dca"
+    },
+    {
+      "arxivId": "2408.05346",
+      "title": "DataNarrative: Automated Data-Driven Storytelling with Visualizations and Texts",
+      "published": "2024-08-09T21:31:33Z",
+      "updated": "2024-10-04T01:07:58Z",
+      "primaryCategory": "cs.CL",
+      "categories": [
+        "cs.CL"
+      ],
+      "authors": [
+        "Mohammed Saidul Islam",
+        "Md Tahmid Rahman Laskar",
+        "Md Rizwan Parvez",
+        "Enamul Hoque",
+        "Shafiq Joty"
+      ],
+      "absUrl": "http://arxiv.org/abs/2408.05346v3",
+      "stratum": 2024,
+      "key": "004836b805239cae603ab4d225991be97255b24e3d4ec1b004a2205d59cf42c5"
+    },
+    {
+      "arxivId": "2410.22339",
+      "title": "DAWN: Designing Distributed Agents in a Worldwide Network",
+      "published": "2024-10-11T18:47:04Z",
+      "updated": "2025-06-11T20:01:22Z",
+      "primaryCategory": "cs.NI",
+      "categories": [
+        "cs.AI",
+        "cs.MA",
+        "cs.NI"
+      ],
+      "authors": [
+        "Zahra Aminiranjbar",
+        "Jianan Tang",
+        "Qiudan Wang",
+        "Shubha Pant",
+        "Mahesh Viswanathan"
+      ],
+      "absUrl": "http://arxiv.org/abs/2410.22339v3",
+      "stratum": 2024,
+      "key": "0083208e71e68d607907100e7a81e33dc3d87b38320a1d8a0cd3be783b9b0a6f"
+    },
+    {
+      "arxivId": "2410.10136",
+      "title": "Beyond-RAG: Question Identification and Answer Generation in Real-Time Conversations",
+      "published": "2024-10-14T04:06:22Z",
+      "updated": "2026-09-01T22:53:09Z",
+      "primaryCategory": "cs.CL",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "authors": [
+        "Garima Agrawal",
+        "Sashank Gummuluri",
+        "Cosimo Spera"
+      ],
+      "absUrl": "http://arxiv.org/abs/2410.10136v2",
+      "stratum": 2024,
+      "key": "00d666b649d4ffa00ae93e502d1f5bd34f6d38d4b94c73dd102f87465268be18"
+    },
+    {
+      "arxivId": "2501.14731",
+      "title": "From Critique to Clarity: A Pathway to Faithful and Personalized Code Explanations with Large Language Models",
+      "published": "2024-12-08T09:02:04Z",
+      "updated": "2024-12-08T09:02:04Z",
+      "primaryCategory": "cs.SE",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.SE"
+      ],
+      "authors": [
+        "Zexing Xu",
+        "Zhuang Luo",
+        "Yichuan Li",
+        "Kyumin Lee",
+        "S. Rasoul Etesami"
+      ],
+      "absUrl": "http://arxiv.org/abs/2501.14731v1",
+      "stratum": 2024,
+      "key": "00ec3c2270254863a736635f5a2a339b7537d88f794b111426cf18ca11092691"
+    },
+    {
+      "arxivId": "2402.14744",
+      "title": "Large Language Models as Urban Residents: An LLM Agent Framework for Personal Mobility Generation",
+      "published": "2024-02-22T18:03:14Z",
+      "updated": "2024-10-27T20:02:01Z",
+      "primaryCategory": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.CY",
+        "cs.LG"
+      ],
+      "authors": [
+        "Jiawei Wang",
+        "Renhe Jiang",
+        "Chuang Yang",
+        "Zengqing Wu",
+        "Makoto Onizuka",
+        "Ryosuke Shibasaki",
+        "Noboru Koshizuka",
+        "Chuan Xiao"
+      ],
+      "absUrl": "http://arxiv.org/abs/2402.14744v3",
+      "stratum": 2024,
+      "key": "01724109e364aea136354962b69343d4dc0222ce6a73883e3f91ed1de7cb8135"
+    },
+    {
+      "arxivId": "2411.05349",
+      "title": "Enhancing Cluster Resilience: LLM-agent Based Autonomous Intelligent Cluster Diagnosis System and Evaluation Framework",
+      "published": "2024-11-08T06:12:56Z",
+      "updated": "2024-11-08T06:12:56Z",
+      "primaryCategory": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.DC"
+      ],
+      "authors": [
+        "Honghao Shi",
+        "Longkai Cheng",
+        "Wenli Wu",
+        "Yuhang Wang",
+        "Xuan Liu",
+        "Shaokai Nie",
+        "Weixv Wang",
+        "Xuebin Min",
+        "Chunlei Men",
+        "Yonghua Lin"
+      ],
+      "absUrl": "http://arxiv.org/abs/2411.05349v1",
+      "stratum": 2024,
+      "key": "03585be1bc625e977e772f0dde6e9f0a50a536681b3bed5278dead6d855435c2"
+    },
+    {
+      "arxivId": "2402.01521",
+      "title": "K-Level Reasoning: Establishing Higher Order Beliefs in Large Language Models for Strategic Reasoning",
+      "published": "2024-02-02T16:07:05Z",
+      "updated": "2024-10-17T16:08:15Z",
+      "primaryCategory": "cs.CL",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "authors": [
+        "Yadong Zhang",
+        "Shaoguang Mao",
+        "Tao Ge",
+        "Xun Wang",
+        "Yan Xia",
+        "Man Lan",
+        "Furu Wei"
+      ],
+      "absUrl": "http://arxiv.org/abs/2402.01521v2",
+      "stratum": 2024,
+      "key": "04d2bac7e54fa3e39e0ecf2a23c1fb58911d4103e3044fc971951aba7d56c03e"
+    },
+    {
+      "arxivId": "2406.01364",
+      "title": "BELLS: A Framework Towards Future Proof Benchmarks for the Evaluation of LLM Safeguards",
+      "published": "2024-06-03T14:32:30Z",
+      "updated": "2024-06-03T14:32:30Z",
+      "primaryCategory": "cs.CR",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.CR"
+      ],
+      "authors": [
+        "Diego Dorn",
+        "Alexandre Variengien",
+        "Charbel-Raphaël Segerie",
+        "Vincent Corruble"
+      ],
+      "absUrl": "http://arxiv.org/abs/2406.01364v1",
+      "stratum": 2024,
+      "key": "050ea2072948d78e27ff46eb15c2234619aa38bcae6ed35b48cb7cd6f39dce68"
+    },
+    {
+      "arxivId": "2406.12276",
+      "title": "CodeNav: Beyond tool-use to using real-world codebases with LLM agents",
+      "published": "2024-06-18T05:10:38Z",
+      "updated": "2024-06-18T05:10:38Z",
+      "primaryCategory": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.SE"
+      ],
+      "authors": [
+        "Tanmay Gupta",
+        "Luca Weihs",
+        "Aniruddha Kembhavi"
+      ],
+      "absUrl": "http://arxiv.org/abs/2406.12276v1",
+      "stratum": 2024,
+      "key": "054d8f7cccd5960c85bf547761fdee98407f43ffeb7bb74c2d3ddfbd80c749b1"
+    },
+    {
+      "arxivId": "2404.16698",
+      "title": "Cooperate or Collapse: Emergence of Sustainable Cooperation in a Society of LLM Agents",
+      "published": "2024-04-25T15:59:16Z",
+      "updated": "2024-12-08T11:21:20Z",
+      "primaryCategory": "cs.CL",
+      "categories": [
+        "cs.CL"
+      ],
+      "authors": [
+        "Giorgio Piatti",
+        "Zhijing Jin",
+        "Max Kleiman-Weiner",
+        "Bernhard Schölkopf",
+        "Mrinmaya Sachan",
+        "Rada Mihalcea"
+      ],
+      "absUrl": "http://arxiv.org/abs/2404.16698v4",
+      "stratum": 2024,
+      "key": "05509a7e96b1820e75414832381612d26dc4295bc43c4eaf7a3351992e02319d"
+    },
+    {
+      "arxivId": "2403.06591",
+      "title": "Academically intelligent LLMs are not necessarily socially intelligent",
+      "published": "2024-03-11T10:35:53Z",
+      "updated": "2024-03-11T10:35:53Z",
+      "primaryCategory": "cs.CL",
+      "categories": [
+        "cs.CL",
+        "cs.CY"
+      ],
+      "authors": [
+        "Ruoxi Xu",
+        "Hongyu Lin",
+        "Xianpei Han",
+        "Le Sun",
+        "Yingfei Sun"
+      ],
+      "absUrl": "http://arxiv.org/abs/2403.06591v1",
+      "stratum": 2024,
+      "key": "05b7b8a3d3c6ce8ab145783e7cac999da93244e4d1f9163916e4d0d3ff658dc6"
+    },
+    {
+      "arxivId": "2410.07484",
+      "title": "WALL-E: World Alignment by Rule Learning Improves World Model-based LLM Agents",
+      "published": "2024-10-09T23:37:36Z",
+      "updated": "2024-10-11T23:32:09Z",
+      "primaryCategory": "cs.AI",
+      "categories": [
+        "cs.AI"
+      ],
+      "authors": [
+        "Siyu Zhou",
+        "Tianyi Zhou",
+        "Yijun Yang",
+        "Guodong Long",
+        "Deheng Ye",
+        "Jing Jiang",
+        "Chengqi Zhang"
+      ],
+      "absUrl": "http://arxiv.org/abs/2410.07484v2",
+      "stratum": 2024,
+      "key": "05d01834eeb580ea8570df7a0f6f204cbab2402be9a2a5c4958590ca82fbb9e3"
+    },
+    {
+      "arxivId": "2410.12236",
+      "title": "Enhancing LLM Agents for Code Generation with Possibility and Pass-rate Prioritized Experience Replay",
+      "published": "2024-10-16T04:54:42Z",
+      "updated": "2025-01-11T07:08:29Z",
+      "primaryCategory": "cs.LG",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "authors": [
+        "Yuyang Chen",
+        "Kaiyan Zhao",
+        "Yiming Wang",
+        "Ming Yang",
+        "Jian Zhang",
+        "Xiaoguang Niu"
+      ],
+      "absUrl": "http://arxiv.org/abs/2410.12236v2",
+      "stratum": 2024,
+      "key": "05f2062557e0f741d6516e7969b89c332ba66f7f9ac73ab06fbc4f2e0d0f18a8"
+    },
+    {
+      "arxivId": "2407.00476",
+      "title": "Large Language Models for Power Scheduling: A User-Centric Approach",
+      "published": "2024-06-29T15:47:28Z",
+      "updated": "2024-11-14T06:06:09Z",
+      "primaryCategory": "cs.CL",
+      "categories": [
+        "cs.CL",
+        "eess.SY"
+      ],
+      "authors": [
+        "Thomas Mongaillard",
+        "Samson Lasaulce",
+        "Othman Hicheur",
+        "Chao Zhang",
+        "Lina Bariah",
+        "Vineeth S. Varma",
+        "Hang Zou",
+        "Qiyang Zhao",
+        "Merouane Debbah"
+      ],
+      "absUrl": "http://arxiv.org/abs/2407.00476v3",
+      "stratum": 2024,
+      "key": "066a6c6ba2790022668ddd8b46e406687a449b5bc22f756f6dd01acf1ddcbe53"
+    },
+    {
+      "arxivId": "2401.16788",
+      "title": "Can Large Language Models be Trusted for Evaluation? Scalable Meta-Evaluation of LLMs as Evaluators via Agent Debate",
+      "published": "2024-01-30T07:03:32Z",
+      "updated": "2024-01-30T07:03:32Z",
+      "primaryCategory": "cs.CL",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "authors": [
+        "Steffi Chern",
+        "Ethan Chern",
+        "Graham Neubig",
+        "Pengfei Liu"
+      ],
+      "absUrl": "http://arxiv.org/abs/2401.16788v1",
+      "stratum": 2024,
+      "key": "07538f498b0fe7aacb81072a6dbfcc67861fdd85fb03c904a70ced39ca4fb731"
+    },
+    {
+      "arxivId": "2509.13380",
+      "title": "ASTREA: Introducing Agentic Intelligence for Orbital Thermal Autonomy",
+      "published": "2025-09-16T08:52:13Z",
+      "updated": "2025-10-11T23:26:59Z",
+      "primaryCategory": "cs.RO",
+      "categories": [
+        "cs.AI",
+        "cs.LG",
+        "cs.MA",
+        "cs.RO",
+        "eess.SY"
+      ],
+      "authors": [
+        "Alejandro D. Mousist"
+      ],
+      "absUrl": "http://arxiv.org/abs/2509.13380v2",
+      "stratum": 2025,
+      "key": "01015e2c8b84786997734df1808a1458c460b76d971886cd4117f5f69741969b"
+    },
+    {
+      "arxivId": "2512.11485",
+      "title": "Mistake Notebook Learning: Batch-Clustered Failures for Training-Free Agent Adaptation",
+      "published": "2025-12-12T11:33:09Z",
+      "updated": "2026-01-16T09:51:14Z",
+      "primaryCategory": "cs.CL",
+      "categories": [
+        "cs.CL"
+      ],
+      "authors": [
+        "Xuanbo Su",
+        "Yingfang Zhang",
+        "Hao Luo",
+        "Xiaoteng Liu",
+        "Leo Huang"
+      ],
+      "absUrl": "http://arxiv.org/abs/2512.11485v3",
+      "stratum": 2025,
+      "key": "01071567110390cf2e601bfa5282d9652daa020f64c15a4f11fd6c606be12f76"
+    },
+    {
+      "arxivId": "2508.07976",
+      "title": "Beyond Ten Turns: Unlocking Long-Horizon Agentic Search with Large-Scale Asynchronous RL",
+      "published": "2025-08-11T13:36:57Z",
+      "updated": "2025-10-26T07:06:02Z",
+      "primaryCategory": "cs.CL",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "authors": [
+        "Jiaxuan Gao",
+        "Wei Fu",
+        "Minyang Xie",
+        "Shusheng Xu",
+        "Chuyi He",
+        "Zhiyu Mei",
+        "Banghua Zhu",
+        "Yi Wu"
+      ],
+      "absUrl": "http://arxiv.org/abs/2508.07976v4",
+      "stratum": 2025,
+      "key": "011021ad473673ec698858eed1edae569ecf57803f8c032cfe23c0f8ec09c1e5"
+    },
+    {
+      "arxivId": "2506.21967",
+      "title": "More Vulnerable than You Think: On the Stability of Tool-Integrated LLM Agents",
+      "published": "2025-06-27T07:13:29Z",
+      "updated": "2025-06-27T07:13:29Z",
+      "primaryCategory": "cs.CL",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "authors": [
+        "Weimin Xiong",
+        "Ke Wang",
+        "Yifan Song",
+        "Hanchao Liu",
+        "Sai Zhou",
+        "Wei Peng",
+        "Sujian Li"
+      ],
+      "absUrl": "http://arxiv.org/abs/2506.21967v1",
+      "stratum": 2025,
+      "key": "0153da818a7e6e7b6bd458ba6d5f15dc6112c48536405defdc4417619755d51b"
+    },
+    {
+      "arxivId": "2511.18868",
+      "title": "KernelBand: Steering LLM-based Kernel Optimization via Hardware-Aware Multi-Armed Bandits",
+      "published": "2025-11-24T08:11:50Z",
+      "updated": "2026-02-11T00:57:46Z",
+      "primaryCategory": "cs.LG",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "authors": [
+        "Dezhi Ran",
+        "Shuxiao Xie",
+        "Mingfang Ji",
+        "Anmin Liu",
+        "Mengzhou Wu",
+        "Yuan Cao",
+        "Yuzhe Guo",
+        "Hao Yu",
+        "Linyi Li",
+        "Yitao Hu",
+        "Wei Yang",
+        "Tao Xie"
+      ],
+      "absUrl": "http://arxiv.org/abs/2511.18868v2",
+      "stratum": 2025,
+      "key": "01cba6bad1ceb9b5db00c64d6799d1963f83b9e36f859282fc4416a0239cfeee"
+    },
+    {
+      "arxivId": "2511.00993",
+      "title": "Aligning LLM agents with human learning and adjustment behavior: a dual agent approach",
+      "published": "2025-11-02T16:05:33Z",
+      "updated": "2025-11-02T16:05:33Z",
+      "primaryCategory": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "authors": [
+        "Tianming Liu",
+        "Jirong Yang",
+        "Yafeng Yin",
+        "Manzi Li",
+        "Linghao Wang",
+        "Zheng Zhu"
+      ],
+      "absUrl": "http://arxiv.org/abs/2511.00993v1",
+      "stratum": 2025,
+      "key": "01d1c5990b135f3d488df6779a1b308d89b0c223ea4496cd87e4cce0b8f8e2ad"
+    },
+    {
+      "arxivId": "2503.18666",
+      "title": "AgentSpec: Customizable Runtime Enforcement for Safe and Reliable LLM Agents",
+      "published": "2025-03-24T13:31:48Z",
+      "updated": "2025-07-31T04:00:48Z",
+      "primaryCategory": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "authors": [
+        "Haoyu Wang",
+        "Christopher M. Poskitt",
+        "Jun Sun"
+      ],
+      "absUrl": "http://arxiv.org/abs/2503.18666v3",
+      "stratum": 2025,
+      "key": "01d3c69aae551b4d47d5b568c8bafef8e96e1eea2820faff2cc5be1d91444de0"
+    },
+    {
+      "arxivId": "2507.16799",
+      "title": "Test-Time-Matching: Decouple Personality, Memory, and Linguistic Style in LLM-based Role-Playing Language Agent",
+      "published": "2025-07-22T17:47:44Z",
+      "updated": "2025-07-23T06:06:43Z",
+      "primaryCategory": "cs.CL",
+      "categories": [
+        "cs.CL"
+      ],
+      "authors": [
+        "Xiaoyu Zhan",
+        "Xinyu Fu",
+        "Hao Sun",
+        "Yuanqi Li",
+        "Jie Guo",
+        "Yanwen Guo"
+      ],
+      "absUrl": "http://arxiv.org/abs/2507.16799v2",
+      "stratum": 2025,
+      "key": "020b6bdf8f4240288a984e4addfca45f38a559ba444f254938e486fd8e4ce592"
+    },
+    {
+      "arxivId": "2512.22673",
+      "title": "Beyond Itinerary Planning-A Real-World Benchmark for Multi-Turn and Tool-Using Travel Tasks",
+      "published": "2025-12-27T18:25:14Z",
+      "updated": "2026-04-21T04:13:47Z",
+      "primaryCategory": "cs.AI",
+      "categories": [
+        "cs.AI"
+      ],
+      "authors": [
+        "Xiang Cheng",
+        "Yulan Hu",
+        "Xiangwen Zhang",
+        "Lu Xu",
+        "Lide Tan",
+        "Zheng Pan",
+        "Xin Li",
+        "Yong Liu"
+      ],
+      "absUrl": "http://arxiv.org/abs/2512.22673v3",
+      "stratum": 2025,
+      "key": "0281727a4160456a9737d7a8403ca749dc731d4bf904bb8a04009eff474fdc31"
+    },
+    {
+      "arxivId": "2511.04427",
+      "title": "Speed at the Cost of Quality: How Cursor AI Increases Short-Term Velocity and Long-Term Complexity in Open-Source Projects",
+      "published": "2025-11-06T15:00:51Z",
+      "updated": "2026-01-26T03:02:33Z",
+      "primaryCategory": "cs.SE",
+      "categories": [
+        "cs.AI",
+        "cs.SE"
+      ],
+      "authors": [
+        "Hao He",
+        "Courtney Miller",
+        "Shyam Agarwal",
+        "Christian Kästner",
+        "Bogdan Vasilescu"
+      ],
+      "absUrl": "http://arxiv.org/abs/2511.04427v3",
+      "stratum": 2025,
+      "key": "0341f8206fbc61649ba9b5d785dfc9188bddb201c6bb4640893a025985e14a63"
+    },
+    {
+      "arxivId": "2512.14846",
+      "title": "MALCDF: A Distributed Multi-Agent LLM Framework for Real-Time Cyber",
+      "published": "2025-12-16T19:08:12Z",
+      "updated": "2025-12-16T19:08:12Z",
+      "primaryCategory": "cs.CR",
+      "categories": [
+        "cs.AI",
+        "cs.CR"
+      ],
+      "authors": [
+        "Arth Bhardwaj",
+        "Sia Godika",
+        "Yuvam Loonker"
+      ],
+      "absUrl": "http://arxiv.org/abs/2512.14846v1",
+      "stratum": 2025,
+      "key": "03636c78d88b1d701006f7e84c0f8cf3ba253e2cc8044a679fa1911af78abd76"
+    },
+    {
+      "arxivId": "2502.15865",
+      "title": "Standard Benchmarks Fail -- Auditing LLM Agents in Finance Must Prioritize Risk",
+      "published": "2025-02-21T12:56:15Z",
+      "updated": "2025-06-02T10:13:24Z",
+      "primaryCategory": "q-fin.GN",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "q-fin.GN"
+      ],
+      "authors": [
+        "Zichen Chen",
+        "Jiaao Chen",
+        "Jianda Chen",
+        "Misha Sra"
+      ],
+      "absUrl": "http://arxiv.org/abs/2502.15865v2",
+      "stratum": 2025,
+      "key": "037ddf3299b16cc489a2751761c14b1051f3860e97c40947eba4da84b7623713"
+    },
+    {
+      "arxivId": "2510.08790",
+      "title": "COMPASS: Enhancing Agent Long-Horizon Reasoning with Evolving Context",
+      "published": "2025-10-09T20:14:26Z",
+      "updated": "2025-10-09T20:14:26Z",
+      "primaryCategory": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "authors": [
+        "Guangya Wan",
+        "Mingyang Ling",
+        "Xiaoqi Ren",
+        "Rujun Han",
+        "Sheng Li",
+        "Zizhao Zhang"
+      ],
+      "absUrl": "http://arxiv.org/abs/2510.08790v1",
+      "stratum": 2025,
+      "key": "038cfcf7a3623bcf4a0fc6f363808d40a0807399760e7bd46a13bbef7d3bb5bd"
+    },
+    {
+      "arxivId": "2506.10764",
+      "title": "OPT-BENCH: Evaluating LLM Agent on Large-Scale Search Spaces Optimization Problems",
+      "published": "2025-06-12T14:46:41Z",
+      "updated": "2025-06-12T14:46:41Z",
+      "primaryCategory": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "authors": [
+        "Xiaozhe Li",
+        "Jixuan Chen",
+        "Xinyu Fang",
+        "Shengyuan Ding",
+        "Haodong Duan",
+        "Qingwen Liu",
+        "Kai Chen"
+      ],
+      "absUrl": "http://arxiv.org/abs/2506.10764v1",
+      "stratum": 2025,
+      "key": "03a8a820a4d05d2346bfe1bc83661f918606289307251821a2149c4b723df4ae"
+    },
+    {
+      "arxivId": "2512.11689",
+      "title": "Evaluating Cooperative Resilience in Multiagent Systems: A Comparison Between Humans and LLMs",
+      "published": "2025-12-12T16:11:47Z",
+      "updated": "2025-12-12T16:11:47Z",
+      "primaryCategory": "cs.MA",
+      "categories": [
+        "cs.MA"
+      ],
+      "authors": [
+        "Manuela Chacon-Chamorro",
+        "Juan Sebastián Pinzón",
+        "Rubén Manrique",
+        "Luis Felipe Giraldo",
+        "Nicanor Quijano"
+      ],
+      "absUrl": "http://arxiv.org/abs/2512.11689v1",
+      "stratum": 2025,
+      "key": "0474ef85b5918cc8aeb930d2d200e78f4a33b24221f3fccfd952f09e622fcbff"
+    },
+    {
+      "arxivId": "2605.10787",
+      "title": "ComplexMCP: Evaluation of LLM Agents in Dynamic, Interdependent, and Large-Scale Tool Sandbox",
+      "published": "2026-05-11T16:20:51Z",
+      "updated": "2026-05-20T01:39:17Z",
+      "primaryCategory": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.SE"
+      ],
+      "authors": [
+        "Yuanyang Li",
+        "Xue Yang",
+        "Longyue Wang",
+        "Weihua Luo",
+        "Hongyang Chen"
+      ],
+      "absUrl": "http://arxiv.org/abs/2605.10787v2",
+      "stratum": 2026,
+      "key": "00096fa97093641eaf51431e71d3b3e4f13edb37dc78085f58c70cdf109a0fe9"
+    },
+    {
+      "arxivId": "2607.06080",
+      "title": "From Blueprint to Reality: Modeling and Applying Putnam's Social Capital Theory with LLM-based Multi-agent Simulations",
+      "published": "2026-07-07T09:49:23Z",
+      "updated": "2026-07-07T09:49:23Z",
+      "primaryCategory": "cs.CL",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.SI"
+      ],
+      "authors": [
+        "Shiyi Ling",
+        "Zhi Zheng",
+        "Hui Zheng",
+        "Wenjun Xue",
+        "Feng Ye",
+        "Tong Xu"
+      ],
+      "absUrl": "http://arxiv.org/abs/2607.06080v1",
+      "stratum": 2026,
+      "key": "0014b9ba44e9a4fde00d5a08673ac2c86775317b2cb5ad974dd2d59a0fcbb94d"
+    },
+    {
+      "arxivId": "2608.10037",
+      "title": "DOCSCHISEL: Adaptive Tool Documentation Optimization Framework for LLM Agents",
+      "published": "2026-08-10T08:05:45Z",
+      "updated": "2026-08-10T08:05:45Z",
+      "primaryCategory": "cs.LG",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "authors": [
+        "You Lu",
+        "Kun Zhang",
+        "Bihuan Chen",
+        "Xin Peng"
+      ],
+      "absUrl": "http://arxiv.org/abs/2608.10037v1",
+      "stratum": 2026,
+      "key": "0027d2b0add1d85839e5eb3f4f6cf1f939775064f1b976412bfe293af40f0340"
+    },
+    {
+      "arxivId": "2608.18398",
+      "title": "LEDGER: Claim-to-Evidence Trace Graphs for Auditing LLM Agents",
+      "published": "2026-08-19T00:10:04Z",
+      "updated": "2026-08-19T00:10:04Z",
+      "primaryCategory": "cs.HC",
+      "categories": [
+        "cs.AI",
+        "cs.HC"
+      ],
+      "authors": [
+        "Daehong Kim",
+        "Haichao Miao",
+        "Shusen Liu"
+      ],
+      "absUrl": "http://arxiv.org/abs/2608.18398v1",
+      "stratum": 2026,
+      "key": "0051a6fef4182764b2f64025b0856330723995c233910453d340f7e139100c36"
+    },
+    {
+      "arxivId": "2601.06794",
+      "title": "No More Stale Feedback: Co-Evolving Critics for Open-World Agent Learning",
+      "published": "2026-01-11T07:29:08Z",
+      "updated": "2026-04-14T15:14:10Z",
+      "primaryCategory": "cs.AI",
+      "categories": [
+        "cs.AI"
+      ],
+      "authors": [
+        "Zhicong Li",
+        "Lingjie Jiang",
+        "Yulan Hu",
+        "Xingchen Zeng",
+        "Yixia Li",
+        "Xiangwen Zhang",
+        "Guanhua Chen",
+        "Zheng Pan",
+        "Xin Li",
+        "Yong Liu"
+      ],
+      "absUrl": "http://arxiv.org/abs/2601.06794v2",
+      "stratum": 2026,
+      "key": "006affca6fdce88f240d5d1ec0a1a918bb1ce36c391e63d00a6cea176fde05cc"
+    },
+    {
+      "arxivId": "2610.31366",
+      "title": "AfterDeleteBench: Auditing Post-Deletion Information Persistence in LLM Agents",
+      "published": "2026-10-22T14:41:36Z",
+      "updated": "2026-12-06T04:02:45Z",
+      "primaryCategory": "cs.CR",
+      "categories": [
+        "cs.CL",
+        "cs.CR",
+        "cs.LG"
+      ],
+      "authors": [
+        "Ehsan Saleh",
+        "Roozbeh Nahavandi",
+        "Sama Salarian",
+        "Raef Bassily",
+        "Andrew Perrault"
+      ],
+      "absUrl": "http://arxiv.org/abs/2610.31366v2",
+      "stratum": 2026,
+      "key": "009b151bcfda8bfd2ce7e06d7545c82141f713aa67e5c45404d2deeccaf2715f"
+    },
+    {
+      "arxivId": "2612.06988",
+      "title": "Action-Contrast DPO: Agent Calibration with Competing Actions",
+      "published": "2026-12-04T07:15:34Z",
+      "updated": "2026-12-04T07:15:34Z",
+      "primaryCategory": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "authors": [
+        "Yanlong Song",
+        "Xiaofei Zhou",
+        "Jizheng Ma",
+        "Yu Wang",
+        "Geyuan Zhang",
+        "Gaopeng Gou",
+        "Gang Xiong"
+      ],
+      "absUrl": "http://arxiv.org/abs/2612.06988v1",
+      "stratum": 2026,
+      "key": "00a2f7cc51764671e1b88a84c7e489b00b515bba136f8780e2e8292a25a7bbb4"
+    },
+    {
+      "arxivId": "2605.25310",
+      "title": "Tool-Call Dependency Structure is Linearly Decodable in LLM Agent Residual Streams",
+      "published": "2026-05-25T00:16:32Z",
+      "updated": "2026-05-25T00:16:32Z",
+      "primaryCategory": "cs.CL",
+      "categories": [
+        "cs.CL"
+      ],
+      "authors": [
+        "Tianda Sun",
+        "Dimitar Kazakov"
+      ],
+      "absUrl": "http://arxiv.org/abs/2605.25310v1",
+      "stratum": 2026,
+      "key": "00c7c732dbd2a2475226020942551af77fd1930cd82b4756527c0409ea4e3317"
+    },
+    {
+      "arxivId": "2611.11045",
+      "title": "Schemas That Hold: Verified Agentic Ingestion of Heterogeneous Scientific Tables into Relational Databases",
+      "published": "2026-11-08T00:53:55Z",
+      "updated": "2026-11-28T19:27:54Z",
+      "primaryCategory": "cs.DB",
+      "categories": [
+        "cs.AI",
+        "cs.DB",
+        "q-bio.QM"
+      ],
+      "authors": [
+        "Bharatha Rankothge",
+        "Suzanne Hodgkins",
+        "Virginia Rich",
+        "Michael Kirby"
+      ],
+      "absUrl": "http://arxiv.org/abs/2611.11045v2",
+      "stratum": 2026,
+      "key": "00d247d28449d1bd77adb9d93ca5021db9c2410615633631873be050349f5201"
+    },
+    {
+      "arxivId": "2607.13594",
+      "title": "SAFETY SENTRY: Context-Aware Human Intervention via EXECUTE-ASK-REFUSE Routing",
+      "published": "2026-07-15T08:38:16Z",
+      "updated": "2026-10-08T06:32:32Z",
+      "primaryCategory": "cs.AI",
+      "categories": [
+        "cs.AI"
+      ],
+      "authors": [
+        "Tianyu Chen",
+        "Chujia Hu",
+        "Wenjie Wang"
+      ],
+      "absUrl": "http://arxiv.org/abs/2607.13594v2",
+      "stratum": 2026,
+      "key": "00de92b7d7c56dff2216e91855db175954ec89003214c0ecba5e222f9cfc59eb"
+    },
+    {
+      "arxivId": "2604.01658",
+      "title": "CORAL: Towards Autonomous Multi-Agent Evolution for Open-Ended Discovery",
+      "published": "2026-04-02T05:59:06Z",
+      "updated": "2026-09-02T18:01:22Z",
+      "primaryCategory": "cs.AI",
+      "categories": [
+        "cs.AI"
+      ],
+      "authors": [
+        "Ao Qu",
+        "Han Zheng",
+        "Zijian Zhou",
+        "Yihao Yan",
+        "Yihong Tang",
+        "Shao Yong Ong",
+        "Fenglu Hong",
+        "Kaichen Zhou",
+        "Chonghe Jiang",
+        "Minwei Kong",
+        "Jiacheng Zhu",
+        "Xuan Jiang",
+        "Sirui Li",
+        "Cathy Wu",
+        "Bryan Kian Hsiang Low",
+        "Jinhua Zhao",
+        "Paul Pu Liang"
+      ],
+      "absUrl": "http://arxiv.org/abs/2604.01658v3",
+      "stratum": 2026,
+      "key": "00fe76979190744d3d0f07af1fe85a1eb14c6e4740f8682bf8e624e6feab49f1"
+    },
+    {
+      "arxivId": "2601.12618",
+      "title": "Disagreement as Data: Reasoning Trace Analytics in Multi-Agent Systems",
+      "published": "2026-01-18T23:19:49Z",
+      "updated": "2026-01-18T23:19:49Z",
+      "primaryCategory": "cs.CL",
+      "categories": [
+        "cs.CL"
+      ],
+      "authors": [
+        "Elham Tajik",
+        "Conrad Borchers",
+        "Bahar Shahrokhian",
+        "Sebastian Simon",
+        "Ali Keramati",
+        "Sonika Pal",
+        "Sreecharan Sankaranarayanan"
+      ],
+      "absUrl": "http://arxiv.org/abs/2601.12618v1",
+      "stratum": 2026,
+      "key": "011118280cd2db82a2947e3c6458f37c633cbf6d327531a86d76f9a8cc1946a3"
+    },
+    {
+      "arxivId": "2609.33289",
+      "title": "Learning to Sell: Reinforcement Learning for Strategic Large Language Model Agents in Multi-Product Markets",
+      "published": "2026-09-27T06:51:56Z",
+      "updated": "2026-10-01T06:28:06Z",
+      "primaryCategory": "cs.AI",
+      "categories": [
+        "cs.AI"
+      ],
+      "authors": [
+        "Shuze Daniel Liu",
+        "Claire Chen",
+        "Jiuqi Wang",
+        "David Simchi-Levi",
+        "Thorsten Joachims"
+      ],
+      "absUrl": "http://arxiv.org/abs/2609.33289v2",
+      "stratum": 2026,
+      "key": "011b1c6f67c400eff4af713d641f44c098fed09aebae801e52774500cb8b2c21"
+    },
+    {
+      "arxivId": "2607.16621",
+      "title": "From Memory to Skills: Evidence-Grounded Co-Evolution Governance for Long-Horizon LLM Agents",
+      "published": "2026-07-18T03:46:22Z",
+      "updated": "2026-07-18T03:46:22Z",
+      "primaryCategory": "cs.CL",
+      "categories": [
+        "cs.CL"
+      ],
+      "authors": [
+        "Bo Tang",
+        "Yang Zhang",
+        "Guomian Zhuang",
+        "Wenqiang Wei",
+        "Gaoyang Zheng",
+        "Lindong Xie",
+        "Yanchao Tan",
+        "Feiyu Xiong",
+        "Qingyu Yang",
+        "Edward Chung",
+        "Zhiyu li"
+      ],
+      "absUrl": "http://arxiv.org/abs/2607.16621v1",
+      "stratum": 2026,
+      "key": "011cfca535eff0005fb2bbbfc4a4b0c468ad29a384a36481eb23a7e3b8a0a05d"
+    },
+    {
+      "arxivId": "2612.37895",
+      "title": "Efficient Assertion Judgment Needs More than a Good Detector: A Measurement Audit of Budget-Constrained Agentic Verification",
+      "published": "2026-12-22T20:28:46Z",
+      "updated": "2026-12-22T20:28:46Z",
+      "primaryCategory": "cs.CL",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "authors": [
+        "Mujing Li"
+      ],
+      "absUrl": "http://arxiv.org/abs/2612.37895v1",
+      "stratum": 2026,
+      "key": "01274529fb144b7b87862e393944962d21265cd8efe7ea4b491ea26ed358afde"
+    }
+  ]
+}

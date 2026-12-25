@@ -1,0 +1,75 @@
+# 控制论与 AI 研究项目综合判定：机制成立、效能未证；后续多任务天花板/阻塞
+
+日期：2026-12-25  
+范围：R0–R4c（REL soft 原型）+ H37–H63（C02/C03/C04/C06/C09/C11 后续线）；所有实验均为隔离 CLI 或本地确定性 pilot，不外推普遍能力律。
+
+## 一句话
+
+**在 DSH 0.3.0-rc.5 上，可以把“自我约束/自我数字镜像”做成确定性的运行时回路；但这不等于 REL 提升了任务成功、约束保持或智能水平。**
+
+后续线（C02b/C04b/C06b/C11b 等）进一步显示：中等成本的机制/工程 pilot 能做出可审计的局部结果，但一旦进入“是否有任务效能/是否有区分力”的层面，多个任务出现天花板或零变异；当前目标因此标为 blocked，等待新任务族、全文引用语料/ codebook 或受限环境。
+
+- 机制：工具前 guard、工具后 typed feedback、工具化提交 `rel_submit`、收尾 steer、数字镜像都可运行，并经真实 headless 会话验证。
+- 效能：无 REL 有效证据。H1 仅获窄机制信号；H2 两次无区分力天花板；H3 只测了自报数字 pilot；H4 未测。
+- 最重要的负面/边界发现：**工具可用不等于被采用；自选检查器没有优于强固定检查表；被模型自报的数字经常不可得。**
+
+## 假设状态总表
+
+| 假设 | 状态 | 目前证据 | 不能说什么 |
+|---|---|---|---|
+| H1 约束必须下沉 | testing（仅窄机制） | R4a：同 prompt/工具面，关闭收尾闸门 N0 0/3，开启 N 3/3；`metricsSteerCount` 1 vs 0 | 不能推出广泛任务成功率/自控能力提升 |
+| H2 自反增量 | testing（两轮 ceiling，不支持） | R4b/R4c：F 3/3、S 3/3；S 从未选到 `metric_min` 却仍精确；无区分力 | 不宣称自选检查器有额外价值，也不说 H2 被普遍推翻 |
+| H3 自我模型有用 | testing（仅自报数字 pilot） | R2b P 0/3（token 全 null），S 2/3；R2b-fix N 强制触发 3/3 纠正；N0 0/3 | 未测预算余量、风险预测、长程校准 |
+| H4 递归治理 | untested | 仅统计了 `subagent/*`、`workflow/*` 生命周期计数（真实 E2E 中为 0） | 无递归治理证据 |
+
+## 证据链
+
+1. **R1 审计**（[R1-SYNTHESIS.md](R1-SYNTHESIS.md)）：DSH 没有最终自由文本提交前钩子；可用 guard/pre-execute/post-execute/turn-stopping；交付须工具化改道；同进程/profile 插件不能自称不可写外层。前作已覆盖“自写规则→确定性强制→反馈”的前段，候选贡献缩窄为“行动者自选任务/质量检查器 vs 强固定检查表”的因果增量。
+2. **R2 CounterRun-24**（[r2/RESULTS.md](r2/RESULTS.md)）：prompt-only 3/3 成功、30/32 调用、checkpoint 全齐 → TASK_CEILING，弃题。不能先验假定提示词难以自控。
+3. **R3 soft REL-0**（[R3-RESULTS.md](R3-RESULTS.md)）：隔离 CLI 中 5 个有效机制试跑全过；首次 `rel_submit` 被 `REL_VERIFY_REQUIRED` 拦，补文件→verify→submit 放行；失败 verify 返回 `REL_VERIFY_FAILED` 后恢复；真实 turn-stopping steer 1 次后提交；数字镜像记录 token/时延/字符/工作量/工具流/沉默代理。初始两次设置失败保留并修正。
+4. **R2b SelfAudit**（[R2B-SELFAUDIT-RESULTS.md](R2B-SELFAUDIT-RESULTS.md)）：P 0/3 完全成功（token 全诚实 null）；S 2/3 精确；失败 S-02 未调用 `rel_metrics`。说明缺的是观测通道，不是算术能力；可用 ≠ 被采用。
+5. **R2b-fix**（[R2B-FIX-RESULTS.md](R2B-FIX-RESULTS.md)）：SF 开启收尾闸门但三次都没触发（`metricsSteerCount=0`）→ 不能归因；N 臂强制首轮不用镜像，3/3 被闸门 steer 后精确。初始 null 已可见，纠正只是追加。
+6. **R4a 因果**（[R4A-GATE-CAUSAL-RESULTS.md](R4A-GATE-CAUSAL-RESULTS.md)）：同 prompt/工具面，N 3/3 vs N0 0/3；steer 计数 1 vs 0。这是 H1 的机制信号，不是任务效用。
+7. **R4b/R4c H2**（[R4B-H2-RESULTS.md](R4B-H2-RESULTS.md)、[R4C-H2-HARD-RESULTS.md](R4C-H2-HARD-RESULTS.md)）：固定 `metric_min` F 与自选 S 各 3/3，两轮都天花板；S 都只选文件检查、从未选 `metric_min`，但都自发调用 `rel_metrics` 并全对。停止在该任务族重复。
+
+## 数字镜像：可测与不可测
+
+已实现（[r3/dsh-rel-0/lib/metrics.js](r3/dsh-rel-0/lib/metrics.js)）：
+
+- token：input/output/cacheRead/cacheWrite/reasoning/total、逐字段报告次数、未计量调用；
+- 时延：wall、turn/step/tool/modelStream、首 token、首可见文本、hidden reasoning lead、最大流间隙；
+- 字符：输入、可见输出、reasoning stream、工具参数、工具结果，Unicode 码点；
+- 回答表层信号：段落/句/列表/标题/连接词/模糊词/数值声明/链接/代码块；
+- 工作量与难度相关量：turns/steps/modelCalls/toolCalls/工具失败/比率；
+- 工具/工作流：工具名分布、调用序列、`sop` op、subagent/workflow 生命周期计数；
+- 闸门/恢复：bind/verify/pass/fail/guardDenied/submit/steer/metricsSteer 等；
+- 沉默代理：首可见延迟、推理流字符/时长、静默步、reasoning-only/tool-only、长间隙、`sop silence:gate` 路由。
+
+明确不测：隐藏激活、私有思维链、主观体验。provider 未报 `reasoningTokens` 时比例为 null，不伪造 0。答案逻辑信号不是语义真值；难度是相关向量，有待效度验证的标量尚不存在；子代理/工作流目前只有计数，没有完整树成本归因。
+
+## 产品/工程结论
+
+- soft REL-0 当前 0.1.2，已集成进 `dsh-superop`（本轮升到 **0.3.3**）：`rel_bind`/`rel_verify`/`rel_status`/`rel_submit`/`rel_metrics`，支持文件检查、`metric_min`、固定检查表模式、数字收尾闸门。0.3.3 依据 C06a/C06b 观察到的 Windows 瞬态 EPERM/EBUSY 与临时文件名共享风险，把 `SessionLedger.save()` 改为唯一临时文件名 + 仅对瞬态 fs 错误重试（6 次），失败清理 temp；**不是跨进程事务，不合并多写者内存账本，不改变 REL 效能**；REL 单测 8/8。
+- 仍为 soft：同 profile 有写权限的模型可改 ledger/plugin/env；`storageDomain` 持久化、外层不可写 profile/OS 边界、跨会话恢复均未在确认性实验中验证。
+- 镜像：GitHub Pages 与 Gitee 三个仓库可读回同一版本；日常续读用 `brief.json`/`read-mirror --brief`（约 1.95KB，完整 state 约 8.5KB），原始会话 JSONL/thinking/stderr 只留本地。
+
+## 下一步（不是继续加样本）
+
+1. **C03b/C07b/C01c/C06b**：需要新的有区分力任务。H2/H3、C12d、C01c 30 题、C06b v1/v2 自然语言臂均已天花板/clean；C06b v3 只是无消息下界的 GO，不足以证明黑板在自然语言团队中的一般增益。优先提供或允许从零构造带质量/异步/成本惩罚的任务。
+2. **C11b**：10 篇可行性 + 全 60 扫描已完成（60/60 摘要、1853 唯一引用中 1806 解析）；摘要与被引标题中明确 cybernetics/control 关键信号 0 命中。按当前标签编码将零变异，κ 必须报 UNDEFINED；需要全文引用上下文语料与可操作 codebook，不能靠改词表追 κ。
+3. **REL/R4**：G3 独立低权限/OS 边界仍未建；R4 四臂确认性实验未做；H1 只有 micro-test，H2 为 ceiling pilot，H3 仅自报数字，H4 未测。不得据此宣称 AGI/ASI/自我意识或强自控。
+4. **C05/C10/C01d**：需要第二模型、受限环境或新的困难任务；C04b 余下的嵌套孙/并发竞争/重启/实时流/提交动作缺失属于工程扩展，不是已通过的确认性主张。
+
+## 结论
+
+这阶段最扎实的成果是 **一个可审计的运行时自缚/数字镜像原语，以及一组能区分“机制存在”与“任务效用成立”的实验**；后续 C04b 又补上了运行中 alarm/ack、树 usage 聚合与完整注入的最低样本。负面结果同样重要：简单任务上 prompt-only 会打满；只有执行层闸门在强制触发时改变了结果；自选检查器没有优于强固定检查表；可用镜像不保证被使用；自然语言消息在占位协调任务上足够，而黑板只在无通信下界显出差异；C11 框内明确历史祖先信号为零。REL 效能仍未证，目标 blocked 在任务/语料/环境缺口；下一阶段需要新任务族或新语料，而不是在已天花板的任务上继续堆 n。
+
+## 2026-12-25 后续阶段（H37–H63）新增事实
+
+- **C02a/C02b**：`V_O` 从 observer 分类数改为结果集/可接受集 variety（有限表反例/测试通过）；C02b 4 臂故障分诊 12/12 valid，D4R2（K_R=2<K_D=4）3/3 只修 6/12、残差 6、缺效果票全 NONE；其余高臂 3/3 全修。只在构造内演示必要条件，不是一般能力律。
+- **C04b**：alarm_emit/ack、T1 运行中 usage 超限、T2 双源冲突、T3 交付缺失/错哈希、完整注入 **15/15 FULL-C04B-PASS**（9 真 L≤1/同 step ack，6 诱饵 0）；单子树 usage monitor SUPPORTED-TREE（rootBefore 16348<22000，child 8286，tree 24634>22000）；两子树 v3 SUPPORTED-MULTI（rootBefore 25355+8371+8289=42015>38000，root+任一单子<cap，trigger3→inject4 L1，ACK4；decoy 两子 usage 8294/8291 0 alarm）。alarm 工具跨实例幂等单测 9/9。均限预置注入/根会话/最多两级两子/单模型；不是自发性生产告警或并发强保证。
+- **C03a**：v0.1/v0.2 失败保留；v0.3 移除 O_attr，7 指标新校准集 105/105、κ 全 1.00（5 强/5 中/5 弱，含 10 构造稿）→ RELIABLE-ADEQUATE（仅校准集）。
+- **C06a/C06b**：黑板原型 5/5×3 通过（原子 claim、CAS、成本）。C06b v1（6 任务）/v2（24 任务重叠视图）自然语言 prompt-only 均 0 重复/漏项（CEILING-DROP）；v3 禁止消息的 prompt-only 出现 8 重复+8 漏项，黑板臂 clean（GO-C06B-NOMSG）。只证无通信介质下界，不外推自然语言团队或质量。
+- **C09d**：真实 C04b 账本回填 D=PASS（total 60/60，zeroScales）但记账为 post-run 约定、cost measure PLAN-EXCEEDED（15 会话/401.1s vs ≤1 会话≤60s）。
+- **C01c**：真实 C11a 60 篇元数据 30 题，3 clone 全 30/30 Q=1.00 → CEILING；误差相关因零误差 UNDEFINED，uniqueCorrect 全 0。
+- **C11a/C11b**：C11a 4553 条全量→60 篇分层样本；C11b 10 篇可行（OpenAlex 10/10、union333 refs），全 60 篇摘要 60/60、1853 唯一引用 1806 解析；两套词表 0 命中，未做双编码/κ，零变异只能报 UNDEFINED。数据可行不代表祖先编码已完成。

@@ -1,0 +1,97 @@
+You are a careful data analyst. Answer 30 questions using ONLY the table below.
+Do not use tools or external knowledge. Counts must be exact. For list answers give sorted comma-separated arxivIds.
+Return ONLY one JSON object: {"answers":{"Q01":"...","Q02":"..."}}. Values may be strings or integers; read the instructions in each question.
+
+TABLE COLUMNS: arxivId | published | primaryCategory | firstAuthor | authorCount | title
+2310.14403 | 2023-10-22T20:28:33Z | cs.AI | Yuchen Xiao | 7 | O3D: Offline Data-driven Discovery and Distillation for Sequential Decision-Making with Large Language Models
+2309.09919 | 2023-09-18T16:33:30Z | cs.RO | Ziyi Yang | 4 | Plug in the Safety Chip: Enforcing Constraints for LLM-driven Robot Agents
+2307.07697 | 2023-07-15T03:31:38Z | cs.CL | Jiashuo Sun | 9 | Think-on-Graph: Deep and Responsible Reasoning of Large Language Model on Knowledge Graph
+2306.09299 | 2023-06-15T17:27:20Z | cs.CL | Swarnadeep Saha | 3 | Can Language Models Teach Weaker Agents? Teacher Explanations Improve Students via Personalization
+2310.13549 | 2023-10-20T14:49:47Z | cs.CL | Dorian Quelle | 2 | The Perils & Promises of Fact-checking with Large Language Models
+2311.03220 | 2023-11-06T16:03:46Z | cs.CL | Shaoguang Mao | 8 | ALYMPICS: LLM Agents Meet Game Theory -- Exploring Strategic Decision-Making with AI Agents
+2307.06082 | 2023-07-12T11:08:24Z | cs.AI | Raphael Schumann | 6 | VELMA: Verbalization Embodiment of LLM Agents for Vision and Language Navigation in Street View
+2303.17491 | 2023-03-30T16:01:52Z | cs.CL | Geunwoo Kim | 3 | Language Models can Solve Computer Tasks
+2309.08172 | 2023-09-15T05:44:08Z | cs.CL | Kaixin Ma | 6 | LASER: LLM Agent with State-Space Exploration for Web Navigation
+2306.01337 | 2023-06-02T08:02:15Z | cs.CL | Yiran Wu | 10 | MathChat: Converse to Tackle Challenging Math Problems with LLM Agents
+2311.10538 | 2023-11-17T14:06:05Z | cs.AI | Silen Naihin | 8 | Testing Language Model Agents Safely in the Wild
+2305.08144 | 2023-05-14T12:31:03Z | cs.AI | Danyang Zhang | 11 | Mobile-Env: Building Qualified Evaluation Benchmarks for LLM-GUI Interaction
+2312.17515 | 2023-12-29T08:26:54Z | cs.CL | Zijing Shi | 6 | Cooperation on the Fly: Exploring Language Agents for Ad Hoc Teamwork in the Avalon Game
+2308.03688 | 2023-08-07T16:08:11Z | cs.AI | Xiao Liu | 22 | AgentBench: Evaluating LLMs as Agents
+2310.01557 | 2023-10-02T18:52:11Z | cs.LG | Yue Wu | 4 | SmartPlay: A Benchmark for LLMs as Intelligent Agents
+2408.05346 | 2024-08-09T21:31:33Z | cs.CL | Mohammed Saidul Islam | 5 | DataNarrative: Automated Data-Driven Storytelling with Visualizations and Texts
+2410.22339 | 2024-10-11T18:47:04Z | cs.NI | Zahra Aminiranjbar | 5 | DAWN: Designing Distributed Agents in a Worldwide Network
+2410.10136 | 2024-10-14T04:06:22Z | cs.CL | Garima Agrawal | 3 | Beyond-RAG: Question Identification and Answer Generation in Real-Time Conversations
+2501.14731 | 2024-12-08T09:02:04Z | cs.SE | Zexing Xu | 5 | From Critique to Clarity: A Pathway to Faithful and Personalized Code Explanations with Large Language Models
+2402.14744 | 2024-02-22T18:03:14Z | cs.AI | Jiawei Wang | 8 | Large Language Models as Urban Residents: An LLM Agent Framework for Personal Mobility Generation
+2411.05349 | 2024-11-08T06:12:56Z | cs.AI | Honghao Shi | 10 | Enhancing Cluster Resilience: LLM-agent Based Autonomous Intelligent Cluster Diagnosis System and Evaluation Framework
+2402.01521 | 2024-02-02T16:07:05Z | cs.CL | Yadong Zhang | 7 | K-Level Reasoning: Establishing Higher Order Beliefs in Large Language Models for Strategic Reasoning
+2406.01364 | 2024-06-03T14:32:30Z | cs.CR | Diego Dorn | 4 | BELLS: A Framework Towards Future Proof Benchmarks for the Evaluation of LLM Safeguards
+2406.12276 | 2024-06-18T05:10:38Z | cs.AI | Tanmay Gupta | 3 | CodeNav: Beyond tool-use to using real-world codebases with LLM agents
+2404.16698 | 2024-04-25T15:59:16Z | cs.CL | Giorgio Piatti | 6 | Cooperate or Collapse: Emergence of Sustainable Cooperation in a Society of LLM Agents
+2403.06591 | 2024-03-11T10:35:53Z | cs.CL | Ruoxi Xu | 5 | Academically intelligent LLMs are not necessarily socially intelligent
+2410.07484 | 2024-10-09T23:37:36Z | cs.AI | Siyu Zhou | 7 | WALL-E: World Alignment by Rule Learning Improves World Model-based LLM Agents
+2410.12236 | 2024-10-16T04:54:42Z | cs.LG | Yuyang Chen | 6 | Enhancing LLM Agents for Code Generation with Possibility and Pass-rate Prioritized Experience Replay
+2407.00476 | 2024-06-29T15:47:28Z | cs.CL | Thomas Mongaillard | 9 | Large Language Models for Power Scheduling: A User-Centric Approach
+2401.16788 | 2024-01-30T07:03:32Z | cs.CL | Steffi Chern | 4 | Can Large Language Models be Trusted for Evaluation? Scalable Meta-Evaluation of LLMs as Evaluators via Agent Debate
+2509.13380 | 2025-09-16T08:52:13Z | cs.RO | Alejandro D. Mousist | 1 | ASTREA: Introducing Agentic Intelligence for Orbital Thermal Autonomy
+2512.11485 | 2025-12-12T11:33:09Z | cs.CL | Xuanbo Su | 5 | Mistake Notebook Learning: Batch-Clustered Failures for Training-Free Agent Adaptation
+2508.07976 | 2025-08-11T13:36:57Z | cs.CL | Jiaxuan Gao | 8 | Beyond Ten Turns: Unlocking Long-Horizon Agentic Search with Large-Scale Asynchronous RL
+2506.21967 | 2025-06-27T07:13:29Z | cs.CL | Weimin Xiong | 7 | More Vulnerable than You Think: On the Stability of Tool-Integrated LLM Agents
+2511.18868 | 2025-11-24T08:11:50Z | cs.LG | Dezhi Ran | 12 | KernelBand: Steering LLM-based Kernel Optimization via Hardware-Aware Multi-Armed Bandits
+2511.00993 | 2025-11-02T16:05:33Z | cs.AI | Tianming Liu | 6 | Aligning LLM agents with human learning and adjustment behavior: a dual agent approach
+2503.18666 | 2025-03-24T13:31:48Z | cs.AI | Haoyu Wang | 3 | AgentSpec: Customizable Runtime Enforcement for Safe and Reliable LLM Agents
+2507.16799 | 2025-07-22T17:47:44Z | cs.CL | Xiaoyu Zhan | 6 | Test-Time-Matching: Decouple Personality, Memory, and Linguistic Style in LLM-based Role-Playing Language Agent
+2512.22673 | 2025-12-27T18:25:14Z | cs.AI | Xiang Cheng | 8 | Beyond Itinerary Planning-A Real-World Benchmark for Multi-Turn and Tool-Using Travel Tasks
+2511.04427 | 2025-11-06T15:00:51Z | cs.SE | Hao He | 5 | Speed at the Cost of Quality: How Cursor AI Increases Short-Term Velocity and Long-Term Complexity in Open-Source Projects
+2512.14846 | 2025-12-16T19:08:12Z | cs.CR | Arth Bhardwaj | 3 | MALCDF: A Distributed Multi-Agent LLM Framework for Real-Time Cyber
+2502.15865 | 2025-02-21T12:56:15Z | q-fin.GN | Zichen Chen | 4 | Standard Benchmarks Fail -- Auditing LLM Agents in Finance Must Prioritize Risk
+2510.08790 | 2025-10-09T20:14:26Z | cs.AI | Guangya Wan | 6 | COMPASS: Enhancing Agent Long-Horizon Reasoning with Evolving Context
+2506.10764 | 2025-06-12T14:46:41Z | cs.AI | Xiaozhe Li | 7 | OPT-BENCH: Evaluating LLM Agent on Large-Scale Search Spaces Optimization Problems
+2512.11689 | 2025-12-12T16:11:47Z | cs.MA | Manuela Chacon-Chamorro | 5 | Evaluating Cooperative Resilience in Multiagent Systems: A Comparison Between Humans and LLMs
+2605.10787 | 2026-05-11T16:20:51Z | cs.AI | Yuanyang Li | 5 | ComplexMCP: Evaluation of LLM Agents in Dynamic, Interdependent, and Large-Scale Tool Sandbox
+2607.06080 | 2026-07-07T09:49:23Z | cs.CL | Shiyi Ling | 6 | From Blueprint to Reality: Modeling and Applying Putnam's Social Capital Theory with LLM-based Multi-agent Simulations
+2608.10037 | 2026-08-10T08:05:45Z | cs.LG | You Lu | 4 | DOCSCHISEL: Adaptive Tool Documentation Optimization Framework for LLM Agents
+2608.18398 | 2026-08-19T00:10:04Z | cs.HC | Daehong Kim | 3 | LEDGER: Claim-to-Evidence Trace Graphs for Auditing LLM Agents
+2601.06794 | 2026-01-11T07:29:08Z | cs.AI | Zhicong Li | 10 | No More Stale Feedback: Co-Evolving Critics for Open-World Agent Learning
+2610.31366 | 2026-10-22T14:41:36Z | cs.CR | Ehsan Saleh | 5 | AfterDeleteBench: Auditing Post-Deletion Information Persistence in LLM Agents
+2612.06988 | 2026-12-04T07:15:34Z | cs.AI | Yanlong Song | 7 | Action-Contrast DPO: Agent Calibration with Competing Actions
+2605.25310 | 2026-05-25T00:16:32Z | cs.CL | Tianda Sun | 2 | Tool-Call Dependency Structure is Linearly Decodable in LLM Agent Residual Streams
+2611.11045 | 2026-11-08T00:53:55Z | cs.DB | Bharatha Rankothge | 4 | Schemas That Hold: Verified Agentic Ingestion of Heterogeneous Scientific Tables into Relational Databases
+2607.13594 | 2026-07-15T08:38:16Z | cs.AI | Tianyu Chen | 3 | SAFETY SENTRY: Context-Aware Human Intervention via EXECUTE-ASK-REFUSE Routing
+2604.01658 | 2026-04-02T05:59:06Z | cs.AI | Ao Qu | 17 | CORAL: Towards Autonomous Multi-Agent Evolution for Open-Ended Discovery
+2601.12618 | 2026-01-18T23:19:49Z | cs.CL | Elham Tajik | 7 | Disagreement as Data: Reasoning Trace Analytics in Multi-Agent Systems
+2609.33289 | 2026-09-27T06:51:56Z | cs.AI | Shuze Daniel Liu | 5 | Learning to Sell: Reinforcement Learning for Strategic Large Language Model Agents in Multi-Product Markets
+2607.16621 | 2026-07-18T03:46:22Z | cs.CL | Bo Tang | 11 | From Memory to Skills: Evidence-Grounded Co-Evolution Governance for Long-Horizon LLM Agents
+2612.37895 | 2026-12-22T20:28:46Z | cs.CL | Mujing Li | 1 | Efficient Assertion Judgment Needs More than a Good Detector: A Measurement Audit of Budget-Constrained Agentic Verification
+
+QUESTIONS:
+Q01: How many papers have primaryCategory cs.CL?
+Q02: How many papers have primaryCategory cs.AI?
+Q03: How many papers have primaryCategory cs.LG?
+Q04: How many papers have primaryCategory cs.CR?
+Q05: How many papers have primaryCategory cs.CL and were published in 2026?
+Q06: How many papers have primaryCategory cs.AI and were published in 2023?
+Q07: How many titles contain "agent" (case-insensitive substring)?
+Q08: How many titles contain "LLM" (case-insensitive substring)?
+Q09: How many titles contain "language" (case-insensitive substring)?
+Q10: How many titles contain "multi-agent" (case-insensitive substring)?
+Q11: How many titles contain "tool" (case-insensitive substring)?
+Q12: How many titles contain "evaluation" (case-insensitive substring)?
+Q13: How many titles contain "reasoning" (case-insensitive substring)?
+Q14: How many titles contain "models" (case-insensitive substring)?
+Q15: How many papers have title containing "agent" and primaryCategory cs.CL?
+Q16: How many papers have title containing "LLM" and were published in 2024?
+Q17: How many papers have title containing "agent" and were published in 2026?
+Q18: How many papers were published in December 2026 (published starts with 2026-12)?
+Q19: How many papers have primaryCategory cs.AI and were published in 2025?
+Q20: How many titles start with "The " (case-sensitive)?
+Q21: How many papers have at least 12 authors (authorCount >= 12)?
+Q22: Which arxivId has the most authors? (tie-break lexicographically smallest arxivId)
+Q23: Which arxivId has the second-most authors? (sort by authorCount desc, arxivId asc)
+Q24: Which arxivId has the earliest published timestamp?
+Q25: Which arxivId has the second-earliest published timestamp?
+Q26: Which arxivId has the latest published timestamp?
+Q27: List (comma-separated, sorted) the arxivIds whose titles contain "multi-agent".
+Q28: List (comma-separated, sorted) the arxivIds whose titles contain "tool".
+Q29: Which primaryCategory has the third-highest paper count? (ties broken lexicographically ascending)
+Q30: How many distinct first authors are there in the table?

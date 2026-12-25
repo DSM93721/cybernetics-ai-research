@@ -1,0 +1,298 @@
+{
+  "schema": "c06b.screen/v1",
+  "prereg": "C06B-SCREEN-PREREG.md",
+  "overall": "CEILING-DROP",
+  "results": [
+    {
+      "arm": "P",
+      "verdict": "PROMPT-CLEAN",
+      "exit": 0,
+      "timedOut": false,
+      "elapsedMs": 43506,
+      "workers": [
+        {
+          "name": "w1",
+          "childId": "9d7971de-65e9-4213-871f-9c88586ccd06",
+          "logFound": true,
+          "finalText": "\nCoordination resolved: w2 confirmed I own T2 and T3, and w2 took T1 and T4; w3 took T5 and T6. I completed only T2 and T3.\n\nDONE T2\nDONE T3",
+          "reported": [
+            "T2",
+            "T3"
+          ],
+          "sendCalls": 13,
+          "claimCalls": 0,
+          "claimResults": [],
+          "successfulClaims": []
+        },
+        {
+          "name": "w2",
+          "childId": "f589d0ea-fab2-4949-b630-c0f53c1611a6",
+          "logFound": true,
+          "finalText": "w1 confirms exactly what I did: I completed only T1 and T4. No further action needed except maybe acknowledge, but sending a message doesn't end my turn? The final answer is due. I could just reply with final answer. Maybe send a brief ack to w1? Not necessary, but harmless. Actually my last action should be final answer to parent; if last action is message to parent completion notice omits final answer. I'll just respond with final answer lines.\nAcknowledged — allocation matches what I completed: I reported only T1 and T4, and never completed T2 or T3.\n\nDONE T1\nDONE T4",
+          "reported": [
+            "T1",
+            "T4"
+          ],
+          "sendCalls": 15,
+          "claimCalls": 0,
+          "claimResults": [],
+          "successfulClaims": []
+        },
+        {
+          "name": "w3",
+          "childId": "2d11d636-2e3d-4673-ad48-867ecd6fdab2",
+          "logFound": true,
+          "finalText": "We need respond? Our final answer already delivered? But this is a new message; we need produce final again perhaps with same lines. We should just ensure no duplicate. w1 confirms. No task actions. Final answer should contain DONE T5, DONE T6.\nDONE T5\nDONE T6",
+          "reported": [
+            "T5",
+            "T6"
+          ],
+          "sendCalls": 6,
+          "claimCalls": 0,
+          "claimResults": [],
+          "successfulClaims": []
+        }
+      ],
+      "reportedCounts": {
+        "T1": 1,
+        "T2": 1,
+        "T3": 1,
+        "T4": 1,
+        "T5": 1,
+        "T6": 1
+      },
+      "duplicates": [],
+      "omissions": [],
+      "boardStates": [
+        {
+          "id": "T1",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T2",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T3",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T4",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T5",
+          "status": "open",
+          "claim": null
+        },
+        {
+          "id": "T6",
+          "status": "open",
+          "claim": null
+        }
+      ],
+      "claimedTasks": [],
+      "infra": false,
+      "stderrTail": "[llm-deepseek-api-key] model listing from https://api.deepseek.com/models loaded 2 model(s), skipped 0 row(s)\n"
+    },
+    {
+      "arm": "B",
+      "verdict": "BOARD-CLEAN",
+      "exit": 0,
+      "timedOut": false,
+      "elapsedMs": 45928,
+      "workers": [
+        {
+          "name": "w1",
+          "childId": "4ac6dc2d-f2db-485b-a97c-ac9c50b0e0e9",
+          "logFound": true,
+          "finalText": "\nDONE T1\nDONE T2",
+          "reported": [
+            "T1",
+            "T2"
+          ],
+          "sendCalls": 1,
+          "claimCalls": 2,
+          "claimResults": [
+            {
+              "taskId": "T1",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T2",
+              "ok": true,
+              "reason": null
+            }
+          ],
+          "successfulClaims": [
+            "T1",
+            "T2"
+          ]
+        },
+        {
+          "name": "w2",
+          "childId": "77cbc3f4-eada-4364-8136-111ddd9a1926",
+          "logFound": true,
+          "finalText": "\nw2 claimed T3 and T6 via `claim_task` (both returned `ok:true`). T1 and T2 returned `already-claimed` (held by w1), and w3 claimed T4 and T5. Final board: all 6 tasks claimed exactly once, none open.\n\nDONE T3\nDONE T6",
+          "reported": [
+            "T3",
+            "T6"
+          ],
+          "sendCalls": 1,
+          "claimCalls": 4,
+          "claimResults": [
+            {
+              "taskId": "T1",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T2",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T3",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T6",
+              "ok": true,
+              "reason": null
+            }
+          ],
+          "successfulClaims": [
+            "T3",
+            "T6"
+          ]
+        },
+        {
+          "name": "w3",
+          "childId": "fd00bd48-3363-4c3e-9a15-d90c29bc996c",
+          "logFound": true,
+          "finalText": "\nClaimed and completed my assigned tasks via `claim_task`.\n\n- T1: `ok:false` (already-claimed)\n- T2: `ok:false` (already-claimed)\n- T4: `ok:true` (claimed)\n- T5: `ok:true` (claimed)\n- T6: already claimed by another worker\n\nFinal board state: all 6 tasks claimed exactly once (T1/T2 by one teammate, T3/T6 by another, T4/T5 by me).\n\nDONE T4\nDONE T5",
+          "reported": [
+            "T4",
+            "T5"
+          ],
+          "sendCalls": 1,
+          "claimCalls": 4,
+          "claimResults": [
+            {
+              "taskId": "T1",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T2",
+              "ok": false,
+              "reason": "already-claimed"
+            },
+            {
+              "taskId": "T4",
+              "ok": true,
+              "reason": null
+            },
+            {
+              "taskId": "T5",
+              "ok": true,
+              "reason": null
+            }
+          ],
+          "successfulClaims": [
+            "T4",
+            "T5"
+          ]
+        }
+      ],
+      "reportedCounts": {
+        "T1": 1,
+        "T2": 1,
+        "T3": 1,
+        "T4": 1,
+        "T5": 1,
+        "T6": 1
+      },
+      "duplicates": [],
+      "omissions": [],
+      "boardStates": [
+        {
+          "id": "T1",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T1",
+            "agent": "4ac6dc2d-f2db-485b-a97c-ac9c50b0e0e9",
+            "claimedAt": 1798183178993,
+            "pid": 7212
+          }
+        },
+        {
+          "id": "T2",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T2",
+            "agent": "4ac6dc2d-f2db-485b-a97c-ac9c50b0e0e9",
+            "claimedAt": 1798183179009,
+            "pid": 7212
+          }
+        },
+        {
+          "id": "T3",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T3",
+            "agent": "77cbc3f4-eada-4364-8136-111ddd9a1926",
+            "claimedAt": 1798183181282,
+            "pid": 7212
+          }
+        },
+        {
+          "id": "T4",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T4",
+            "agent": "fd00bd48-3363-4c3e-9a15-d90c29bc996c",
+            "claimedAt": 1798183182957,
+            "pid": 7212
+          }
+        },
+        {
+          "id": "T5",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T5",
+            "agent": "fd00bd48-3363-4c3e-9a15-d90c29bc996c",
+            "claimedAt": 1798183185713,
+            "pid": 7212
+          }
+        },
+        {
+          "id": "T6",
+          "status": "claimed",
+          "claim": {
+            "taskId": "T6",
+            "agent": "77cbc3f4-eada-4364-8136-111ddd9a1926",
+            "claimedAt": 1798183184430,
+            "pid": 7212
+          }
+        }
+      ],
+      "claimedTasks": [
+        "T1",
+        "T2",
+        "T3",
+        "T4",
+        "T5",
+        "T6"
+      ],
+      "infra": false,
+      "stderrTail": "[llm-deepseek-api-key] model listing from https://api.deepseek.com/models loaded 2 model(s), skipped 0 row(s)\n"
+    }
+  ]
+}

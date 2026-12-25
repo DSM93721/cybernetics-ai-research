@@ -1,0 +1,44 @@
+[
+  {
+    "clone": "clone1",
+    "attempt": 1,
+    "id": "clone1-attempt1",
+    "sessionId": "session-d2b6aff7-946e-4df4-bfa7-69e2cbb24235",
+    "exit": 0,
+    "timedOut": false,
+    "elapsedMs": 71918,
+    "steps": 1,
+    "totalTokens": 28414,
+    "valid": true,
+    "error": null,
+    "finalChars": 440
+  },
+  {
+    "clone": "clone2",
+    "attempt": 1,
+    "id": "clone2-attempt1",
+    "sessionId": "session-86ab6ac6-1a8d-40ac-82f7-a6c99d0a1c20",
+    "exit": 0,
+    "timedOut": false,
+    "elapsedMs": 80105,
+    "steps": 1,
+    "totalTokens": 30611,
+    "valid": true,
+    "error": null,
+    "finalChars": 440
+  },
+  {
+    "clone": "clone3",
+    "attempt": 1,
+    "id": "clone3-attempt1",
+    "sessionId": "session-f6026956-cebc-4f90-a3d3-b8736a699da7",
+    "exit": 0,
+    "timedOut": false,
+    "elapsedMs": 53591,
+    "steps": 1,
+    "totalTokens": 23813,
+    "valid": true,
+    "error": null,
+    "finalChars": 432
+  }
+]

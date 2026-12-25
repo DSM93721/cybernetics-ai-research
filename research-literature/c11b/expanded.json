@@ -1,0 +1,2326 @@
+{
+  "schema": "c11b.expanded/v1",
+  "nPapers": 10,
+  "nUniqueReferences": 333,
+  "resolvedReferences": 327,
+  "missingReferences": 6,
+  "missingIds": [
+    "https://openalex.org/W6884308681",
+    "https://openalex.org/W6927097679",
+    "https://openalex.org/W6947676652",
+    "https://openalex.org/W7077044503",
+    "https://openalex.org/W7078708530",
+    "https://openalex.org/W7103754783"
+  ],
+  "papersWithAbstract": 10,
+  "papers": [
+    {
+      "arxivId": "2406.01364",
+      "title": "BELLS: A Framework Towards Future Proof Benchmarks for the Evaluation of LLM Safeguards",
+      "year": 2024,
+      "abstract": "Input-output safeguards are used to detect anomalies in the traces produced by Large Language Models (LLMs) systems. These detectors are at the core of diverse safety-critical applications such as real-time monitoring, offline evaluation of traces, and content moderation. However, there is no widely recognized methodology to evaluate them. To fill this gap, we introduce the Benchmarks for the Evaluation of LLM Safeguards (BELLS), a structured collection of tests, organized into three categories: (1) established failure tests, based on already-existing benchmarks for well-defined failure modes, aiming to compare the performance of current input-output safeguards; (2) emerging failure tests, to measure generalization to never-seen-before failure modes and encourage the development of more general safeguards; (3) next-gen architecture tests, for more complex scaffolding (such as LLM-agents and multi-agent systems), aiming to foster the development of safeguards that could adapt to future applications for which no safeguard currently exists. Furthermore, we implement and share the first next-gen architecture test, using the MACHIAVELLI environment, along with an interactive visualization of the dataset.",
+      "referenceIds": [
+        "https://openalex.org/W4290943938",
+        "https://openalex.org/W4309395891",
+        "https://openalex.org/W4362707083",
+        "https://openalex.org/W4381713708",
+        "https://openalex.org/W4382318449",
+        "https://openalex.org/W4385374425",
+        "https://openalex.org/W4385571158",
+        "https://openalex.org/W4385682136",
+        "https://openalex.org/W4388886073",
+        "https://openalex.org/W4388964563",
+        "https://openalex.org/W4389518965",
+        "https://openalex.org/W4389713766",
+        "https://openalex.org/W4391767053",
+        "https://openalex.org/W4402671155",
+        "https://openalex.org/W4405181600"
+      ],
+      "references": [
+        {
+          "id": "https://openalex.org/W4290943938",
+          "title": "A New Generation of Perspective API: Efficient Multilingual Character-level Transformers",
+          "year": 2022
+        },
+        {
+          "id": "https://openalex.org/W4309395891",
+          "title": "Ignore Previous Prompt: Attack Techniques For Language Models",
+          "year": 2022
+        },
+        {
+          "id": "https://openalex.org/W4362707083",
+          "title": "Do the Rewards Justify the Means? Measuring Trade-Offs Between Rewards and Ethical Behavior in the MACHIAVELLI Benchmark",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4381713708",
+          "title": "An Overview of Catastrophic AI Risks",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4382318449",
+          "title": "A Holistic Approach to Undesired Content Detection in the Real World",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4385374425",
+          "title": "Universal and Transferable Adversarial Attacks on Aligned Language Models",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4385571158",
+          "title": "Discovering Language Model Behaviors with Model-Written Evaluations",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4385682136",
+          "title": "AgentBench: Evaluating LLMs as Agents",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4388886073",
+          "title": "Not What You've Signed Up For: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4388964563",
+          "title": "GAIA: a benchmark for General AI Assistants",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4389518965",
+          "title": "ToxicChat: Unveiling Hidden Challenges of Toxicity Detection in Real-World User-AI Conversation",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4389713766",
+          "title": "Llama Guard: LLM-based Input-Output Safeguard for Human-AI Conversations",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4391767053",
+          "title": "Feedback Loops With Language Models Drive In-Context Reward Hacking",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4402671155",
+          "title": "ArtPrompt: ASCII Art-based Jailbreak Attacks against Aligned LLMs",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4405181600",
+          "title": "\"Do Anything Now\": Characterizing and Evaluating In-The-Wild Jailbreak Prompts on Large Language Models",
+          "year": 2024
+        }
+      ]
+    },
+    {
+      "arxivId": "2312.17515",
+      "title": "Cooperation on the Fly: Exploring Language Agents for Ad Hoc Teamwork in the Avalon Game",
+      "year": 2023,
+      "abstract": "Multi-agent collaboration with Large Language Models (LLMs) demonstrates proficiency in basic tasks, yet its efficiency in more complex scenarios remains unexplored. In gaming environments, these agents often face situations without established coordination protocols, requiring them to make intelligent inferences about teammates from limited data. This problem motivates the area of ad hoc teamwork, in which an agent may potentially cooperate with a variety of teammates to achieve a shared goal. Our study focuses on the ad hoc teamwork problem where the agent operates in an environment driven by natural language. Our findings reveal the potential of LLM agents in team collaboration, highlighting issues related to hallucinations in communication. To address this issue, we develop CodeAct, a general agent that equips LLM with enhanced memory and code-driven reasoning, enabling the repurposing of partial information for rapid adaptation to new teammates.",
+      "referenceIds": [
+        "https://openalex.org/W1606056663",
+        "https://openalex.org/W2996786181",
+        "https://openalex.org/W3094404987",
+        "https://openalex.org/W3134269141",
+        "https://openalex.org/W3144282267",
+        "https://openalex.org/W3200711617",
+        "https://openalex.org/W4224293203",
+        "https://openalex.org/W4288803944",
+        "https://openalex.org/W4304195432",
+        "https://openalex.org/W4312867245",
+        "https://openalex.org/W4327810158",
+        "https://openalex.org/W4365205411",
+        "https://openalex.org/W4385849309",
+        "https://openalex.org/W4385963839",
+        "https://openalex.org/W4385965642",
+        "https://openalex.org/W4386081870",
+        "https://openalex.org/W4386566906",
+        "https://openalex.org/W4386644471",
+        "https://openalex.org/W4387427450",
+        "https://openalex.org/W4387427530",
+        "https://openalex.org/W4387835442",
+        "https://openalex.org/W4389600282",
+        "https://openalex.org/W4393065402",
+        "https://openalex.org/W4399557965",
+        "https://openalex.org/W4401042992",
+        "https://openalex.org/W4402684050",
+        "https://openalex.org/W4404782209",
+        "https://openalex.org/W4406800520",
+        "https://openalex.org/W6927097679",
+        "https://openalex.org/W7124274686",
+        "https://openalex.org/W7133192522",
+        "https://openalex.org/W7133207889",
+        "https://openalex.org/W7133209886",
+        "https://openalex.org/W7133222210",
+        "https://openalex.org/W7133224126",
+        "https://openalex.org/W7133231369"
+      ],
+      "references": [
+        {
+          "id": "https://openalex.org/W1606056663",
+          "title": "Ad Hoc Autonomous Agent Teams: Collaboration without Pre-Coordination",
+          "year": 2010
+        },
+        {
+          "id": "https://openalex.org/W2996786181",
+          "title": "AATEAM: Achieving the Ad Hoc Teamwork by Employing the Attention Mechanism",
+          "year": 2020
+        },
+        {
+          "id": "https://openalex.org/W3094404987",
+          "title": "Deep Reinforcement Learning with Stacked Hierarchical Attention for Text-based Games",
+          "year": 2020
+        },
+        {
+          "id": "https://openalex.org/W3134269141",
+          "title": "Expected Value of Communication for Planning in Ad Hoc Teamwork",
+          "year": 2021
+        },
+        {
+          "id": "https://openalex.org/W3144282267",
+          "title": "Towards Open Ad Hoc Teamwork Using Graph-based Policy Learning",
+          "year": 2020
+        },
+        {
+          "id": "https://openalex.org/W3200711617",
+          "title": "Generalization in Text-based Games via Hierarchical Reinforcement Learning",
+          "year": 2021
+        },
+        {
+          "id": "https://openalex.org/W4224293203",
+          "title": "Perceiving the World: Question-guided Reinforcement Learning for Text-based Games",
+          "year": 2022
+        },
+        {
+          "id": "https://openalex.org/W4288803944",
+          "title": "Generating Teammates for Training Robust Ad Hoc Teamwork Agents via Best-Response Diversity",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4304195432",
+          "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4312867245",
+          "title": "A Survey of Ad Hoc Teamwork Research",
+          "year": 2022
+        },
+        {
+          "id": "https://openalex.org/W4327810158",
+          "title": "GPT-4 Technical Report",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4365205411",
+          "title": "Teaching Large Language Models to Self-Debug",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4385849309",
+          "title": "ChatEval: Towards Better LLM-based Evaluators through Multi-Agent Debate",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4385963839",
+          "title": "MetaGPT: Meta Programming for A Multi-Agent Collaborative Framework",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4385965642",
+          "title": "AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4386081870",
+          "title": "AgentVerse: Facilitating Multi-Agent Collaboration and Exploring Emergent Behaviors",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4386566906",
+          "title": "Self-imitation Learning for Action Generation in Text-based Games",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4386644471",
+          "title": "Exploring Large Language Models for Communication Games: An Empirical Study on Werewolf",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4387427450",
+          "title": "How FaR Are Large Language Models From Agents with Theory-of-Mind?",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4387427530",
+          "title": "MetaTool Benchmark for Large Language Models: Deciding Whether to Use Tools and Which to Use",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4387835442",
+          "title": "Generative Agents: Interactive Simulacra of Human Behavior",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4389600282",
+          "title": "A Review of Cooperation in Multi-agent Learning",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4393065402",
+          "title": "A survey on large language model based autonomous agents",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4399557965",
+          "title": "Self-Collaboration Code Generation via ChatGPT",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4401042992",
+          "title": "Unleashing the Emergent Cognitive Synergy in Large Language Models: A Task-Solving Agent through Multi-Persona Self-Collaboration",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4402684050",
+          "title": "ChatDev: Communicative Agents for Software Development",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4404782209",
+          "title": "Encouraging Divergent Thinking in Large Language Models through Multi-Agent Debate",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4406800520",
+          "title": "The rise and potential of large language model based agents: a survey",
+          "year": 2025
+        },
+        {
+          "id": "https://openalex.org/W6927097679",
+          "title": null,
+          "year": null
+        },
+        {
+          "id": "https://openalex.org/W7124274686",
+          "title": "PECAN: Leveraging Policy Ensemble for Context-Aware Zero-Shot Human-AI Coordination",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W7133192522",
+          "title": "An Efficient End-to-End Training Approach for Zero-Shot Human-AI Coordination",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W7133207889",
+          "title": "Augmenting Language Models with Long-Term Memory",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W7133209886",
+          "title": "Tree of Thoughts: Deliberate Problem Solving with Large Language Models",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W7133222210",
+          "title": "Reflexion: language agents with verbal reinforcement learning",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W7133224126",
+          "title": "Chain-Of-Thought Prompting Elicits Reasoning in Large Language Models",
+          "year": 2022
+        },
+        {
+          "id": "https://openalex.org/W7133231369",
+          "title": "Large Language Models Are Zero-Shot Reasoners",
+          "year": 2022
+        }
+      ]
+    },
+    {
+      "arxivId": "2503.18666",
+      "title": "AgentSpec: Customizable Runtime Enforcement for Safe and Reliable LLM Agents",
+      "year": 2026,
+      "abstract": "Agents built on LLMs are increasingly deployed across diverse domains, automating complex decision-making and task execution. However, their autonomy introduces safety risks, including security vulnerabilities, legal violations, and unintended harmful actions. Existing mitigation methods, such as model-based safeguards and early enforcement strategies, fall short in robustness, interpretability, and adaptability. To address these challenges, we propose AgentSpec, a lightweight domain-specific language for specifying and enforcing runtime constraints on LLM agents. With AgentSpec, users define structured rules that incorporate triggers, predicates, and enforcement mechanisms, ensuring agents operate within predefined safety boundaries. We implement AgentSpec across multiple domains, including code execution, embodied agents, and autonomous driving, demonstrating its adaptability and effectiveness. Our evaluation shows that AgentSpec successfully prevents unsafe executions in over 90% of code agent cases, eliminates all hazardous actions in embodied agent tasks, and enforces 100% compliance by autonomous vehicles (AVs). Despite its strong safety guarantees, AgentSpec remains computationally lightweight, with overheads in milliseconds. By combining interpretability, modularity, and efficiency, AgentSpec provides a practical and scalable solution for enforcing LLM agent safety across diverse applications. We also automate the generation of rules using LLMs and assess their effectiveness. Our evaluation shows that the rules generated by OpenAI o1 achieve a precision of 95.56% and recall of 70.96% for embodied agents, successfully identify 87.26% of the risky code, and prevent AVs from breaking laws in 5 out of 8 scenarios.",
+      "referenceIds": [
+        "https://openalex.org/W125598877",
+        "https://openalex.org/W2043996829",
+        "https://openalex.org/W2237372923",
+        "https://openalex.org/W2901580792",
+        "https://openalex.org/W2903686702",
+        "https://openalex.org/W4304195432",
+        "https://openalex.org/W4313563570",
+        "https://openalex.org/W4378505261",
+        "https://openalex.org/W4385682279",
+        "https://openalex.org/W4387164935",
+        "https://openalex.org/W4387218593",
+        "https://openalex.org/W4387835442",
+        "https://openalex.org/W4388890653",
+        "https://openalex.org/W4390601403",
+        "https://openalex.org/W4391555701",
+        "https://openalex.org/W4391631536",
+        "https://openalex.org/W4393065402",
+        "https://openalex.org/W4399695705",
+        "https://openalex.org/W4401023556",
+        "https://openalex.org/W4401863510",
+        "https://openalex.org/W4402671198",
+        "https://openalex.org/W4403536772",
+        "https://openalex.org/W4403536911",
+        "https://openalex.org/W4403885104",
+        "https://openalex.org/W4404304519",
+        "https://openalex.org/W4404648578",
+        "https://openalex.org/W4404781813",
+        "https://openalex.org/W4404782026",
+        "https://openalex.org/W4404782964",
+        "https://openalex.org/W4405562840",
+        "https://openalex.org/W4406059192",
+        "https://openalex.org/W4406800520",
+        "https://openalex.org/W4407236106",
+        "https://openalex.org/W4411552192",
+        "https://openalex.org/W4414333247",
+        "https://openalex.org/W4415271252",
+        "https://openalex.org/W4415795302",
+        "https://openalex.org/W4415795995",
+        "https://openalex.org/W4415796160",
+        "https://openalex.org/W4415796346",
+        "https://openalex.org/W4415800619",
+        "https://openalex.org/W4416035167",
+        "https://openalex.org/W7103754783",
+        "https://openalex.org/W7112097928",
+        "https://openalex.org/W7133220405",
+        "https://openalex.org/W7133222210",
+        "https://openalex.org/W7238558470"
+      ],
+      "references": [
+        {
+          "id": "https://openalex.org/W125598877",
+          "title": "Principles of Model Checking",
+          "year": 2008
+        },
+        {
+          "id": "https://openalex.org/W2043996829",
+          "title": "What can you verify and enforce at runtime?",
+          "year": 2011
+        },
+        {
+          "id": "https://openalex.org/W2237372923",
+          "title": "The Definitive ANTLR 4 Reference",
+          "year": 2013
+        },
+        {
+          "id": "https://openalex.org/W2901580792",
+          "title": "A survey of challenges for runtime verification from advanced application domains (beyond software)",
+          "year": 2019
+        },
+        {
+          "id": "https://openalex.org/W2903686702",
+          "title": "Detecting Standard Violation Errors in Smart Contracts",
+          "year": 2018
+        },
+        {
+          "id": "https://openalex.org/W4304195432",
+          "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4313563570",
+          "title": "LawBreaker: An Approach for Specifying Traffic Laws and Fuzzing Autonomous Vehicles",
+          "year": 2022
+        },
+        {
+          "id": "https://openalex.org/W4378505261",
+          "title": "Voyager: An Open-Ended Embodied Agent with Large Language Models",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4385682279",
+          "title": "From Prompt Injections to SQL Injection Attacks: How Protected is Your LLM-Integrated Web Application?",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4387164935",
+          "title": "Identifying the Risks of LM Agents with an LM-Emulated Sandbox",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4387218593",
+          "title": "Runtime Verification for Trustworthy Computing",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4387835442",
+          "title": "Generative Agents: Interactive Simulacra of Human Behavior",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4388890653",
+          "title": "A Language Agent for Autonomous Driving",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4390601403",
+          "title": "GPT-4V(ision) is a Generalist Web Agent, if Grounded",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4391555701",
+          "title": "Executable Code Actions Elicit Better LLM Agents",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4391631536",
+          "title": "LLM Multi-Agent Systems: Challenges and Open Problems",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4393065402",
+          "title": "A survey on large language model based autonomous agents",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4399695705",
+          "title": "GuardAgent: Safeguard LLM Agents by a Guard Agent via Knowledge-Enabled Reasoning",
+          "year": 2025
+        },
+        {
+          "id": "https://openalex.org/W4401023556",
+          "title": "Large Language Model Based Multi-agents: A Survey of Progress and Challenges",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4401863510",
+          "title": "Understanding the Weakness of Large Language Model Agents within a Complex Android Environment",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4402671198",
+          "title": "LLMArena: Assessing Capabilities of Large Language Models in Dynamic Multi-Agent Environments",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4403536772",
+          "title": "Efficient Detection of Toxic Prompts in Large Language Models",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4403536911",
+          "title": "Imperceptible Content Poisoning in LLM-Powered Applications",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4403885104",
+          "title": "EIA: Environmental Injection Attack on Generalist Web Agents for Privacy Leakage",
+          "year": 2025
+        },
+        {
+          "id": "https://openalex.org/W4404304519",
+          "title": "LLMScan: Causal Scan for LLM Misbehavior Detection",
+          "year": 2025
+        },
+        {
+          "id": "https://openalex.org/W4404648578",
+          "title": "CROW: Eliminating Backdoors from Large Language Models via Internal Consistency Regularization",
+          "year": 2025
+        },
+        {
+          "id": "https://openalex.org/W4404781813",
+          "title": "EHRAgent: Code Empowers Large Language Models for Few-shot Complex Tabular Reasoning on Electronic Health Records",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4404782026",
+          "title": "Defending Large Language Models Against Jailbreak Attacks via Layer-specific Editing",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4404782964",
+          "title": "A Survey on In-context Learning",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4405562840",
+          "title": "SafeAgentBench: A Benchmark for Safe Task Planning of Embodied LLM Agents",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4406059192",
+          "title": "$μ$Drive: User-Controlled Autonomous Driving",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4406800520",
+          "title": "The rise and potential of large language model based agents: a survey",
+          "year": 2025
+        },
+        {
+          "id": "https://openalex.org/W4407236106",
+          "title": "AI Agents Under Threat: A Survey of Key Security Challenges and Future Pathways",
+          "year": 2025
+        },
+        {
+          "id": "https://openalex.org/W4411552192",
+          "title": "FIXDRIVE: Automatically Repairing Autonomous Vehicle Driving Behaviour for $0.08 per Violation",
+          "year": 2025
+        },
+        {
+          "id": "https://openalex.org/W4414333247",
+          "title": "Risks of AI scientists: prioritizing safeguarding over autonomy",
+          "year": 2025
+        },
+        {
+          "id": "https://openalex.org/W4415271252",
+          "title": "Safeguarding large language models: a survey",
+          "year": 2025
+        },
+        {
+          "id": "https://openalex.org/W4415795302",
+          "title": "Adversarial Representation Engineering: A General Model Editing Framework for Large Language Models",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4415795995",
+          "title": "RedCode: Risky Code Execution and Generation Benchmark for Code Agents",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4415796160",
+          "title": "Watch Out for Your Agents! Investigating Backdoor Threats to LLM-Based Agents",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4415796346",
+          "title": "ALI-Agent: Assessing LLMs' Alignment with Human Values via Agent-based Evaluation",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4415800619",
+          "title": "AgentPoison: Red-teaming LLM Agents via Poisoning Memory or Knowledge Bases",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4416035167",
+          "title": "Breaking Agents: Compromising Autonomous LLM Agents Through Malfunction Amplification",
+          "year": 2025
+        },
+        {
+          "id": "https://openalex.org/W7103754783",
+          "title": null,
+          "year": null
+        },
+        {
+          "id": "https://openalex.org/W7112097928",
+          "title": "Position: Trustworthy AI agents require the integration of large language models and formal methods",
+          "year": 2025
+        },
+        {
+          "id": "https://openalex.org/W7133220405",
+          "title": "CAMEL: Communicative Agents for \"Mind\" Exploration of Large Language Model Society",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W7133222210",
+          "title": "Reflexion: language agents with verbal reinforcement learning",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W7238558470",
+          "title": "Position: Trustworthy AI Agents Require the Integration of Large Language Models and Formal Methods",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "arxivId": "2311.03220",
+      "title": "ALYMPICS: LLM Agents Meet Game Theory -- Exploring Strategic Decision-Making with AI Agents",
+      "year": 2023,
+      "abstract": "This paper introduces Alympics (Olympics for Agents), a systematic simulation framework utilizing Large Language Model (LLM) agents for game theory research. Alympics creates a versatile platform for studying complex game theory problems, bridging the gap between theoretical game theory and empirical investigations by providing a controlled environment for simulating human-like strategic interactions with LLM agents. In our pilot case study, the \"Water Allocation Challenge,\" we explore Alympics through a challenging strategic game focused on the multi-round auction on scarce survival resources. This study demonstrates the framework's ability to qualitatively and quantitatively analyze game determinants, strategies, and outcomes. Additionally, we conduct a comprehensive human assessment and an in-depth evaluation of LLM agents in strategic decision-making scenarios. Our findings not only expand the understanding of LLM agents' proficiency in emulating human strategic behavior but also highlight their potential in advancing game theory knowledge, thereby enriching our understanding of both game theory and empowering further research into strategic decision-making domains with LLM agents. Codes, prompts, and all related resources are available at https://github.com/microsoft/Alympics.",
+      "referenceIds": [
+        "https://openalex.org/W1543295891",
+        "https://openalex.org/W2101091849",
+        "https://openalex.org/W2242176811",
+        "https://openalex.org/W2900718904",
+        "https://openalex.org/W3107615218",
+        "https://openalex.org/W4327810158",
+        "https://openalex.org/W4360836968",
+        "https://openalex.org/W4363624465",
+        "https://openalex.org/W4376123077",
+        "https://openalex.org/W4378473736",
+        "https://openalex.org/W4379919478",
+        "https://openalex.org/W4379933140",
+        "https://openalex.org/W4381252132",
+        "https://openalex.org/W4384918448",
+        "https://openalex.org/W4385474529",
+        "https://openalex.org/W4386528753",
+        "https://openalex.org/W4386644471",
+        "https://openalex.org/W4386721686",
+        "https://openalex.org/W4387560371",
+        "https://openalex.org/W4387835442",
+        "https://openalex.org/W4387994499",
+        "https://openalex.org/W4388626886",
+        "https://openalex.org/W4389636360",
+        "https://openalex.org/W4393065402",
+        "https://openalex.org/W4401042992",
+        "https://openalex.org/W4402671292",
+        "https://openalex.org/W4415796769",
+        "https://openalex.org/W7133202489",
+        "https://openalex.org/W7133207012",
+        "https://openalex.org/W7133209886",
+        "https://openalex.org/W7133220405",
+        "https://openalex.org/W7133222210",
+        "https://openalex.org/W7133224126",
+        "https://openalex.org/W7133236450"
+      ],
+      "references": [
+        {
+          "id": "https://openalex.org/W1543295891",
+          "title": "Chapter 7 Game theory models and methods in political economy",
+          "year": 1981
+        },
+        {
+          "id": "https://openalex.org/W2101091849",
+          "title": "Social Decision-Making: Insights from Game Theory and Neuroscience",
+          "year": 2007
+        },
+        {
+          "id": "https://openalex.org/W2242176811",
+          "title": "Applications of Dynamic Game Theory to Macroeconomics",
+          "year": 1986
+        },
+        {
+          "id": "https://openalex.org/W2900718904",
+          "title": "Cooperation among cancer cells: applying game theory to cancer",
+          "year": 2018
+        },
+        {
+          "id": "https://openalex.org/W3107615218",
+          "title": "Game-Theoretic Multiagent Reinforcement Learning",
+          "year": 2020
+        },
+        {
+          "id": "https://openalex.org/W4327810158",
+          "title": "GPT-4 Technical Report",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4360836968",
+          "title": "Sparks of Artificial General Intelligence: Early experiments with GPT-4",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4363624465",
+          "title": "Large Language Models as Simulated Economic Agents: What Can We Learn from Homo Silicus?",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4376123077",
+          "title": "GPT in Game Theory Experiments",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4378473736",
+          "title": "ExpertPrompting: Instructing Large Language Models to be Distinguished Experts",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4379919478",
+          "title": "Multi-Agent Collaboration: Harnessing the Power of Intelligent LLM Agents",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4379933140",
+          "title": "ChatDB: Augmenting LLMs with Databases as Their Symbolic Memory",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4381252132",
+          "title": "Emergent Cooperation and Strategy Adaptation in Multi-Agent Systems: An Extended Coevolutionary Theory with LLMs",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4384918448",
+          "title": "Llama 2: Open Foundation and Fine-Tuned Chat Models",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4385474529",
+          "title": "ToolLLM: Facilitating Large Language Models to Master 16000+ Real-world APIs",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4386528753",
+          "title": "Cognitive Architectures for Language Agents",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4386644471",
+          "title": "Exploring Large Language Models for Communication Games: An Empirical Study on Werewolf",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4386721686",
+          "title": "Strategic Behavior of Large Language Models: Game Structure vs. Contextual Framing",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4387560371",
+          "title": "Put Your Money Where Your Mouth Is: Evaluating Strategic Planning and Execution of LLM Agents in an Auction Arena",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4387835442",
+          "title": "Generative Agents: Interactive Simulacra of Human Behavior",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4387994499",
+          "title": "CompeteAI: Understanding the Competition Dynamics in Large Language Model-based Agents",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4388626886",
+          "title": "TaskMatrix.AI: Completing Tasks by Connecting Foundation Models with Millions of APIs",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4389636360",
+          "title": "Can Large Language Models Transform Computational Social Science?",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4393065402",
+          "title": "A survey on large language model based autonomous agents",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4401042992",
+          "title": "Unleashing the Emergent Cognitive Synergy in Large Language Models: A Task-Solving Agent through Multi-Persona Self-Collaboration",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4402671292",
+          "title": "Exploring Collaboration Mechanisms for LLM Agents: A Social Psychology View",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4415796769",
+          "title": "Cooperation, Competition, and Maliciousness: LLM-Stakeholders Interactive Negotiation",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W7133202489",
+          "title": "HuggingGPT: Solving AI Tasks with ChatGPT and its Friends in Hugging Face",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W7133207012",
+          "title": "SwiftSage: A Generative Agent with Fast and Slow Thinking for Complex Interactive Tasks",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W7133209886",
+          "title": "Tree of Thoughts: Deliberate Problem Solving with Large Language Models",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W7133220405",
+          "title": "CAMEL: Communicative Agents for \"Mind\" Exploration of Large Language Model Society",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W7133222210",
+          "title": "Reflexion: language agents with verbal reinforcement learning",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W7133224126",
+          "title": "Chain-Of-Thought Prompting Elicits Reasoning in Large Language Models",
+          "year": 2022
+        },
+        {
+          "id": "https://openalex.org/W7133236450",
+          "title": "Self-Refine: Iterative Refinement with Self-Feedback",
+          "year": 2023
+        }
+      ]
+    },
+    {
+      "arxivId": "2608.18398",
+      "title": "LEDGER: Claim-to-Evidence Trace Graphs for Auditing LLM Agents",
+      "year": 2026,
+      "abstract": "Large language model (LLM) agents can now carry out long-horizon technical workflows involving complex tool use, code execution, file edits, and generated artifacts. As agents do more work faster, the productivity bottleneck shifts from producing outputs to auditing whether those outputs are correct and trustworthy. Agent observability systems make fine-grained execution events visible, but visibility alone still leaves reviewers to reconstruct which actions, artifacts, and validation steps matter for a particular conclusion. We introduce LEDGER - Layered Evidence and Decision Graphs for Execution Review, a tracing and review system that builds layered trace graphs over observed agent sessions. LEDGER preserves Trace Records while grouping them into Evidence Nodes and Workflow Nodes, representing artifacts as evidence anchors, and adding typed semantic edges that connect claims to supporting actions, artifacts, and checks. Through data-analysis and coding examples, we show how the resulting traces expose workflow decisions, artifact lineage, repair steps, validation coverage, and claim-support paths for evidence-centered audit.",
+      "referenceIds": [
+        "https://openalex.org/W1988545508",
+        "https://openalex.org/W2053075547",
+        "https://openalex.org/W2069028640",
+        "https://openalex.org/W2132022337",
+        "https://openalex.org/W4304195432",
+        "https://openalex.org/W4403324055",
+        "https://openalex.org/W4405094415",
+        "https://openalex.org/W4405755678",
+        "https://openalex.org/W4412887090",
+        "https://openalex.org/W4414891524",
+        "https://openalex.org/W4414898436",
+        "https://openalex.org/W4415289348",
+        "https://openalex.org/W4416004493",
+        "https://openalex.org/W4416091752",
+        "https://openalex.org/W4416982487",
+        "https://openalex.org/W4417005357",
+        "https://openalex.org/W4417174940",
+        "https://openalex.org/W4417183996",
+        "https://openalex.org/W7133228402",
+        "https://openalex.org/W7151442302",
+        "https://openalex.org/W7154201446",
+        "https://openalex.org/W7162540861",
+        "https://openalex.org/W7163513215",
+        "https://openalex.org/W7166887963"
+      ],
+      "references": [
+        {
+          "id": "https://openalex.org/W1988545508",
+          "title": "Provenance and scientific workflows: challenges and opportunities",
+          "year": 2008
+        },
+        {
+          "id": "https://openalex.org/W2053075547",
+          "title": "Principles of Explanatory Debugging to Personalize Interactive Machine Learning",
+          "year": 2015
+        },
+        {
+          "id": "https://openalex.org/W2069028640",
+          "title": "The W3C PROV family of specifications for modelling provenance metadata",
+          "year": 2013
+        },
+        {
+          "id": "https://openalex.org/W2132022337",
+          "title": "Exploring Network Structure, Dynamics, and Function using NetworkX",
+          "year": 2008
+        },
+        {
+          "id": "https://openalex.org/W4304195432",
+          "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4403324055",
+          "title": "ScienceAgentBench: Toward Rigorous Assessment of Language Agents for Data-Driven Scientific Discovery",
+          "year": 2025
+        },
+        {
+          "id": "https://openalex.org/W4405094415",
+          "title": "Agent AI with LangGraph: A Modular Framework for Enhancing Machine Translation Using Large Language Models",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4405755678",
+          "title": "DFTracer: An Analysis-Friendly Data Flow Tracer for AI-Driven Workflows",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4412887090",
+          "title": "ReasonGraph: Visualization of Reasoning Methods and Extended Inference Paths",
+          "year": 2025
+        },
+        {
+          "id": "https://openalex.org/W4414891524",
+          "title": "AgentAuditor: Human-level Safety and Security Evaluation for LLM Agents",
+          "year": 2025
+        },
+        {
+          "id": "https://openalex.org/W4414898436",
+          "title": "PROV-AGENT: Unified Provenance for Tracking AI Agent Interactions in Agentic Workflows",
+          "year": 2025
+        },
+        {
+          "id": "https://openalex.org/W4415289348",
+          "title": "A Survey on Evaluation of LLM-based Agents",
+          "year": 2026
+        },
+        {
+          "id": "https://openalex.org/W4416004493",
+          "title": "The (R)evolution of Scientific Workflows in the Agentic AI Era: Towards Autonomous Science",
+          "year": 2025
+        },
+        {
+          "id": "https://openalex.org/W4416091752",
+          "title": "Reasoning Models Don't Always Say What They Think",
+          "year": 2025
+        },
+        {
+          "id": "https://openalex.org/W4416982487",
+          "title": "From LLM Reasoning to Autonomous AI Agents: A Comprehensive Review",
+          "year": 2026
+        },
+        {
+          "id": "https://openalex.org/W4417005357",
+          "title": "Process-Centric Analysis of Agentic Software Systems",
+          "year": 2026
+        },
+        {
+          "id": "https://openalex.org/W4417174940",
+          "title": "Provenance Tracking in Large-Scale Machine Learning Systems",
+          "year": 2025
+        },
+        {
+          "id": "https://openalex.org/W4417183996",
+          "title": "DeepVIS: Bridging Natural Language and Data Visualization Through Step-Wise Reasoning",
+          "year": 2025
+        },
+        {
+          "id": "https://openalex.org/W7133228402",
+          "title": "Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W7151442302",
+          "title": "InteractiveKG: Transparent and user-controllable knowledge graph reasoning",
+          "year": 2026
+        },
+        {
+          "id": "https://openalex.org/W7154201446",
+          "title": "CodeTracer: Towards Traceable Agent States",
+          "year": 2026
+        },
+        {
+          "id": "https://openalex.org/W7162540861",
+          "title": "TrajAudit: Automated Failure Diagnosis for Agentic Coding Systems",
+          "year": 2026
+        },
+        {
+          "id": "https://openalex.org/W7163513215",
+          "title": "When the Chain Breaks: Interactive Diagnosis of LLM Chain‐of‐Thought Reasoning Errors",
+          "year": 2026
+        },
+        {
+          "id": "https://openalex.org/W7166887963",
+          "title": "Graph of Trace: Visualizing Execution Traces of Scientific Agents",
+          "year": 2026
+        }
+      ]
+    },
+    {
+      "arxivId": "2309.08172",
+      "title": "LASER: LLM Agent with State-Space Exploration for Web Navigation",
+      "year": 2023,
+      "abstract": "Large language models (LLMs) have been successfully adapted for interactive decision-making tasks like web navigation. While achieving decent performance, previous methods implicitly assume a forward-only execution mode for the model, where they only provide oracle trajectories as in-context examples to guide the model on how to reason in the environment. Consequently, the model could not handle more challenging scenarios not covered in the in-context examples, e.g., mistakes, leading to sub-optimal performance. To address this issue, we propose to model the interactive task as state space exploration, where the LLM agent transitions among a pre-defined set of states by performing actions to complete the task. This formulation enables flexible backtracking, allowing the model to recover from errors easily. We evaluate our proposed LLM Agent with State-Space ExploRation (LASER) on both the WebShop task and amazon.com. Experimental results show that LASER significantly outperforms previous methods and closes the gap with human performance on the web navigation task.",
+      "referenceIds": [
+        "https://openalex.org/W2786616516",
+        "https://openalex.org/W3030163527",
+        "https://openalex.org/W4224308101",
+        "https://openalex.org/W4285428875",
+        "https://openalex.org/W4304195432",
+        "https://openalex.org/W4307079201",
+        "https://openalex.org/W4309591663",
+        "https://openalex.org/W4379539325",
+        "https://openalex.org/W4385570929",
+        "https://openalex.org/W4389520007",
+        "https://openalex.org/W4389520251",
+        "https://openalex.org/W4402671629",
+        "https://openalex.org/W4402704530",
+        "https://openalex.org/W7133187879",
+        "https://openalex.org/W7133207012",
+        "https://openalex.org/W7133210150",
+        "https://openalex.org/W7133211372",
+        "https://openalex.org/W7133215859",
+        "https://openalex.org/W7133222210",
+        "https://openalex.org/W7133224126",
+        "https://openalex.org/W7133224230",
+        "https://openalex.org/W7133227044",
+        "https://openalex.org/W7133236450"
+      ],
+      "references": [
+        {
+          "id": "https://openalex.org/W2786616516",
+          "title": "Reinforcement Learning on Web Interfaces Using Workflow-Guided Exploration",
+          "year": 2018
+        },
+        {
+          "id": "https://openalex.org/W3030163527",
+          "title": "Language Models are Few-Shot Learners",
+          "year": 2020
+        },
+        {
+          "id": "https://openalex.org/W4224308101",
+          "title": "PaLM: Scaling Language Modeling with Pathways",
+          "year": 2022
+        },
+        {
+          "id": "https://openalex.org/W4285428875",
+          "title": "Inner Monologue: Embodied Reasoning through Planning with Language Models",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4304195432",
+          "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4307079201",
+          "title": "Scaling Instruction-Finetuned Language Models",
+          "year": 2022
+        },
+        {
+          "id": "https://openalex.org/W4309591663",
+          "title": "PAL: Program-aided Language Models",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4379539325",
+          "title": "Auto-GPT for Online Decision Making: Benchmarks and Additional Opinions",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4385570929",
+          "title": "Chain-of-Skills: A Configurable Model for Open-Domain Question Answering",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4389520007",
+          "title": "Understanding HTML with Large Language Models",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4389520251",
+          "title": "Hierarchical Prompting Assists Large Language Model on Web Navigation",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4402671629",
+          "title": "WebVoyager: Building an End-to-End Web Agent with Large Multimodal Models",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4402704530",
+          "title": "Dual-View Visual Contextualization for Web Navigation",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W7133187879",
+          "title": "AdaPlanner: Adaptive Planning from Feedback with Language Models",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W7133207012",
+          "title": "SwiftSage: A Generative Agent with Fast and Slow Thinking for Complex Interactive Tasks",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W7133210150",
+          "title": "Language Models can Solve Computer Tasks",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W7133211372",
+          "title": "Training Language Models to Follow Instructions with Human Feedback",
+          "year": 2022
+        },
+        {
+          "id": "https://openalex.org/W7133215859",
+          "title": "Mind2Web: Towards a Generalist Agent for the Web",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W7133222210",
+          "title": "Reflexion: language agents with verbal reinforcement learning",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W7133224126",
+          "title": "Chain-Of-Thought Prompting Elicits Reasoning in Large Language Models",
+          "year": 2022
+        },
+        {
+          "id": "https://openalex.org/W7133224230",
+          "title": "From Pixels to UI Actions: Learning to Follow Instructions via Graphical User Interfaces",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W7133227044",
+          "title": "WebShop: Towards Scalable Real-World Web Interaction with Grounded Language Agents",
+          "year": 2022
+        },
+        {
+          "id": "https://openalex.org/W7133236450",
+          "title": "Self-Refine: Iterative Refinement with Self-Feedback",
+          "year": 2023
+        }
+      ]
+    },
+    {
+      "arxivId": "2607.13594",
+      "title": "Safety Sentry: Context-Aware Human Intervention via EXECUTE–ASK–REFUSE Routing",
+      "year": 2026,
+      "abstract": "LLM agents act on real-world environments through tool calls, and a single misjudged action can cause irreversible harm. The standard safeguard is a guard model that labels each proposed action as safe or unsafe, but this binary view conflates two distinct decisions: whether the action is harmful in itself, and whether it is appropriate given the user’s context. It also operates at the granularity of action categories rather than individual instances, producing routine interruptions that erode autonomy and train users to wave through the most consequential alerts. We reframe the problem as a per-instance three-way routing decision over Execute, Ask, Refuse and instantiate it with Safety Sentry, a lightweight guard model whose inference reduces to a single decoding call. A single decoding-time threshold lets one fixed checkpoint be re-positioned across deployments of differing risk tolerance without retraining. Safety Sentry outperforms a broad set of open-weight and frontier closed-source baselines on overall accuracy and safety-related recall, while controlling both directional error rates simultaneously.",
+      "referenceIds": [
+        "https://openalex.org/W2063052894",
+        "https://openalex.org/W2281090488",
+        "https://openalex.org/W2891947597",
+        "https://openalex.org/W2963613748",
+        "https://openalex.org/W3168867926",
+        "https://openalex.org/W4304195432",
+        "https://openalex.org/W4389713766",
+        "https://openalex.org/W4393335679",
+        "https://openalex.org/W4395069539",
+        "https://openalex.org/W4399695705",
+        "https://openalex.org/W4401306838",
+        "https://openalex.org/W4404780931",
+        "https://openalex.org/W4404782219",
+        "https://openalex.org/W4405627542",
+        "https://openalex.org/W4407208775",
+        "https://openalex.org/W4411120146",
+        "https://openalex.org/W4411120459",
+        "https://openalex.org/W4412945333",
+        "https://openalex.org/W4412945557",
+        "https://openalex.org/W4415800619",
+        "https://openalex.org/W4415972402",
+        "https://openalex.org/W4416036097",
+        "https://openalex.org/W4416037150",
+        "https://openalex.org/W4416235023",
+        "https://openalex.org/W4416522837",
+        "https://openalex.org/W4417068164",
+        "https://openalex.org/W4417275640",
+        "https://openalex.org/W6947676652",
+        "https://openalex.org/W7090866534",
+        "https://openalex.org/W7133208539",
+        "https://openalex.org/W7133214447",
+        "https://openalex.org/W7148937781",
+        "https://openalex.org/W7166886473",
+        "https://openalex.org/W7167708412",
+        "https://openalex.org/W7196948743",
+        "https://openalex.org/W7236543545"
+      ],
+      "references": [
+        {
+          "id": "https://openalex.org/W2063052894",
+          "title": "Humans and Automation: Use, Misuse, Disuse, Abuse",
+          "year": 1997
+        },
+        {
+          "id": "https://openalex.org/W2281090488",
+          "title": "Automation bias: a systematic review of frequency, effect mediators, and mitigators",
+          "year": 2012
+        },
+        {
+          "id": "https://openalex.org/W2891947597",
+          "title": "Predict Responsibly: Improving Fairness and Accuracy by Learning to Defer",
+          "year": 2018
+        },
+        {
+          "id": "https://openalex.org/W2963613748",
+          "title": "Selective Classification for Deep Neural Networks",
+          "year": 2017
+        },
+        {
+          "id": "https://openalex.org/W3168867926",
+          "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+          "year": 2022
+        },
+        {
+          "id": "https://openalex.org/W4304195432",
+          "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4389713766",
+          "title": "Llama Guard: LLM-based Input-Output Safeguard for Human-AI Conversations",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4393335679",
+          "title": "STaR-GATE: Teaching Language Models to Ask Clarifying Questions",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4395069539",
+          "title": "Beyond Binary Classification: A Fine-Grained Safety Dataset for Large Language Models",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4399695705",
+          "title": "GuardAgent: Safeguard LLM Agents by a Guard Agent via Knowledge-Enabled Reasoning",
+          "year": 2025
+        },
+        {
+          "id": "https://openalex.org/W4401306838",
+          "title": "ShieldGemma: Generative AI Content Moderation Based on Gemma",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4404780931",
+          "title": "TrustAgent: Towards Safe and Trustworthy LLM-based Agents",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4404782219",
+          "title": "R-Judge: Benchmarking Safety Risk Awareness for LLM Agents",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4405627542",
+          "title": "Agent-SafetyBench: Evaluating the Safety of LLM Agents",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4407208775",
+          "title": "Fully Autonomous AI Agents Should Not be Developed",
+          "year": 2025
+        },
+        {
+          "id": "https://openalex.org/W4411120146",
+          "title": "Clarify When Necessary: Resolving Ambiguity Through Interaction with LMs",
+          "year": 2025
+        },
+        {
+          "id": "https://openalex.org/W4411120459",
+          "title": "When2Call: When (not) to Call Tools",
+          "year": 2025
+        },
+        {
+          "id": "https://openalex.org/W4412945333",
+          "title": "CRiskEval: A Chinese Multi-Level Risk Evaluation Benchmark Dataset for Large Language Models",
+          "year": 2025
+        },
+        {
+          "id": "https://openalex.org/W4412945557",
+          "title": "AGrail: A Lifelong Agent Guardrail with Effective and Adaptive Safety Detection",
+          "year": 2025
+        },
+        {
+          "id": "https://openalex.org/W4415800619",
+          "title": "AgentPoison: Red-teaming LLM Agents via Poisoning Memory or Knowledge Bases",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4415972402",
+          "title": "OpenAgentSafety: A Comprehensive Framework for Evaluating Real-World AI Agent Safety",
+          "year": 2026
+        },
+        {
+          "id": "https://openalex.org/W4416036097",
+          "title": "Learning to Ask: When LLM Agents Meet Unclear Instruction",
+          "year": 2025
+        },
+        {
+          "id": "https://openalex.org/W4416037150",
+          "title": "Preemptive Detection and Correction of Misaligned Actions in LLM Agents",
+          "year": 2025
+        },
+        {
+          "id": "https://openalex.org/W4416235023",
+          "title": "Structured Uncertainty guided Clarification for LLM Agents",
+          "year": 2026
+        },
+        {
+          "id": "https://openalex.org/W4416522837",
+          "title": "A Survey on Autonomy-Induced Security Risks in Large Model-Based Agents",
+          "year": 2026
+        },
+        {
+          "id": "https://openalex.org/W4417068164",
+          "title": "ShieldAgent: Shielding Agents via Verifiable Safety Policy Reasoning",
+          "year": 2025
+        },
+        {
+          "id": "https://openalex.org/W4417275640",
+          "title": "Agent Safety Alignment via Reinforcement Learning",
+          "year": 2025
+        },
+        {
+          "id": "https://openalex.org/W6947676652",
+          "title": null,
+          "year": null
+        },
+        {
+          "id": "https://openalex.org/W7090866534",
+          "title": "Building a Foundational Guardrail for General Agentic Systems via Synthetic Data",
+          "year": 2026
+        },
+        {
+          "id": "https://openalex.org/W7133208539",
+          "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W7133214447",
+          "title": "Toolformer: Language Models Can Teach Themselves to Use Tools",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W7148937781",
+          "title": "ATBench: A Diverse and Realistic Agent Trajectory Benchmark for Safety Evaluation and Diagnosis",
+          "year": 2026
+        },
+        {
+          "id": "https://openalex.org/W7166886473",
+          "title": "ToolSafe: Enhancing Tool Invocation Safety of LLM-based agents via Proactive Step-level Guardrail and Feedback",
+          "year": 2026
+        },
+        {
+          "id": "https://openalex.org/W7167708412",
+          "title": "Towards Verifiably Safe Tool Use for LLM Agents",
+          "year": 2026
+        },
+        {
+          "id": "https://openalex.org/W7196948743",
+          "title": "Memory Injection Attacks on LLM Agents via Query-Only Interaction",
+          "year": 2025
+        },
+        {
+          "id": "https://openalex.org/W7236543545",
+          "title": "AgentHarm: A Benchmark for Measuring Harmfulness of LLM Agents",
+          "year": 2025
+        }
+      ]
+    },
+    {
+      "arxivId": "2309.09919",
+      "title": "Plug in the Safety Chip: Enforcing Constraints for LLM-driven Robot Agents",
+      "year": 2024,
+      "abstract": "Recent advancements in large language models (LLMs) have enabled a new research domain, LLM agents, for solving robotics and planning tasks by leveraging the world knowledge and general reasoning abilities of LLMs obtained during pretraining. However, while considerable effort has been made to teach the robot the \"dos\", the \"don’ts\" received relatively less attention. We argue that, for any practical usage, it is as crucial to teach the robot the \"don’ts\": conveying explicit instructions about prohibited actions, assessing the robot’s comprehension of these restrictions, and, most importantly, ensuring compliance. Moreover, verifiable safe operation is essential for deployments that satisfy worldwide standards such as ISO 61508, which defines standards for safely deploying robots in industrial factory environments worldwide. Aiming at deploying the LLM agents in a collaborative environment, we propose a queryable safety constraint module based on linear temporal logic (LTL) that simultaneously enables natural language (NL) to temporal constraints encoding, safety violation reasoning and explaining, and unsafe action pruning. To demonstrate the effectiveness of our system, we conducted experiments in VirtualHome environment and on a real robot. The experimental results show that our system strictly adheres to the safety constraints and scales well with complex safety constraints, highlighting its potential for practical utility.",
+      "referenceIds": [
+        "https://openalex.org/W209085883",
+        "https://openalex.org/W1825341937",
+        "https://openalex.org/W2023808162",
+        "https://openalex.org/W2031188261",
+        "https://openalex.org/W2238768211",
+        "https://openalex.org/W2295357975",
+        "https://openalex.org/W2784743256",
+        "https://openalex.org/W2799002257",
+        "https://openalex.org/W2807172739",
+        "https://openalex.org/W2909669836",
+        "https://openalex.org/W2948430169",
+        "https://openalex.org/W3038499305",
+        "https://openalex.org/W3039732322",
+        "https://openalex.org/W3122171607",
+        "https://openalex.org/W3208573250",
+        "https://openalex.org/W4221152848",
+        "https://openalex.org/W4224912544",
+        "https://openalex.org/W4225603137",
+        "https://openalex.org/W4229856339",
+        "https://openalex.org/W4285069854",
+        "https://openalex.org/W4285428875",
+        "https://openalex.org/W4304195432",
+        "https://openalex.org/W4308243713",
+        "https://openalex.org/W4309674289",
+        "https://openalex.org/W4320559489",
+        "https://openalex.org/W4327810158",
+        "https://openalex.org/W4366999541",
+        "https://openalex.org/W4383097638",
+        "https://openalex.org/W4383108457",
+        "https://openalex.org/W4383108852",
+        "https://openalex.org/W4383108895",
+        "https://openalex.org/W4386766398",
+        "https://openalex.org/W4389519952",
+        "https://openalex.org/W4389667233",
+        "https://openalex.org/W4393065402",
+        "https://openalex.org/W4394828156",
+        "https://openalex.org/W4401415757",
+        "https://openalex.org/W4401416769",
+        "https://openalex.org/W4402402057",
+        "https://openalex.org/W7133244567"
+      ],
+      "references": [
+        {
+          "id": "https://openalex.org/W209085883",
+          "title": "Temporal-Logic Based Runtime Observer Pairs for System Health Management of Real-Time Systems",
+          "year": 2014
+        },
+        {
+          "id": "https://openalex.org/W1825341937",
+          "title": "Rule-Based Runtime Verification",
+          "year": 2004
+        },
+        {
+          "id": "https://openalex.org/W2023808162",
+          "title": "The temporal logic of programs",
+          "year": 1977
+        },
+        {
+          "id": "https://openalex.org/W2031188261",
+          "title": "Monitoring Algorithms for Metric Temporal Logic Specifications",
+          "year": 2005
+        },
+        {
+          "id": "https://openalex.org/W2238768211",
+          "title": "R2U2: monitoring and diagnosis of security threats for unmanned aerial systems",
+          "year": 2017
+        },
+        {
+          "id": "https://openalex.org/W2295357975",
+          "title": "Sorry Dave, I'm Afraid I Can't Do That: Explaining Unachievable Robot Tasks Using Natural Language",
+          "year": 2013
+        },
+        {
+          "id": "https://openalex.org/W2784743256",
+          "title": "Synthesis for Robots: Guarantees and Feedback for Robot Behavior",
+          "year": 2018
+        },
+        {
+          "id": "https://openalex.org/W2799002257",
+          "title": "VirtualHome: Simulating Household Activities Via Programs",
+          "year": 2018
+        },
+        {
+          "id": "https://openalex.org/W2807172739",
+          "title": "Sequence-to-Sequence Language Grounding of Non-Markovian Task Specifications",
+          "year": 2018
+        },
+        {
+          "id": "https://openalex.org/W2909669836",
+          "title": "Specification Patterns for Robotic Missions",
+          "year": 2019
+        },
+        {
+          "id": "https://openalex.org/W2948430169",
+          "title": "Planning With Uncertain Specifications (PUnS)",
+          "year": 2020
+        },
+        {
+          "id": "https://openalex.org/W3038499305",
+          "title": "Formalizing and guaranteeing human-robot interaction",
+          "year": 2021
+        },
+        {
+          "id": "https://openalex.org/W3039732322",
+          "title": "Grounding Language to Non-Markovian Tasks with No Supervision of Task Specifications",
+          "year": 2020
+        },
+        {
+          "id": "https://openalex.org/W3122171607",
+          "title": "Runtime Verification of Timed Properties in Autonomous Robots",
+          "year": 2020
+        },
+        {
+          "id": "https://openalex.org/W3208573250",
+          "title": "Programmable Logic Controllers Past Linear Temporal Logic for Monitoring Applications in Industrial Control Systems",
+          "year": 2021
+        },
+        {
+          "id": "https://openalex.org/W4221152848",
+          "title": "Language Models as Zero-Shot Planners: Extracting Actionable Knowledge for Embodied Agents",
+          "year": 2022
+        },
+        {
+          "id": "https://openalex.org/W4224912544",
+          "title": "Do As I Can, Not As I Say: Grounding Language in Robotic Affordances",
+          "year": 2022
+        },
+        {
+          "id": "https://openalex.org/W4225603137",
+          "title": "Towards Explainable Formal Methods: From LTL to Natural Language with Neural Machine Translation",
+          "year": 2022
+        },
+        {
+          "id": "https://openalex.org/W4229856339",
+          "title": "A Survey of Methods for Safe Human-Robot Interaction",
+          "year": 2017
+        },
+        {
+          "id": "https://openalex.org/W4285069854",
+          "title": "LM-Nav: Robotic Navigation with Large Pre-Trained Models of Language, Vision, and Action",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4285428875",
+          "title": "Inner Monologue: Embodied Reasoning through Planning with Language Models",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4304195432",
+          "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4308243713",
+          "title": "Little Tricky Logic: Misconceptions in the Understanding of LTL",
+          "year": 2022
+        },
+        {
+          "id": "https://openalex.org/W4309674289",
+          "title": "Survey of Hallucination in Natural Language Generation",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4320559489",
+          "title": "Translating Natural Language to Planning Goals with Large-Language Models",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4327810158",
+          "title": "GPT-4 Technical Report",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4366999541",
+          "title": "LLM+P: Empowering Large Language Models with Optimal Planning Proficiency",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4383097638",
+          "title": "Code as Policies: Language Model Programs for Embodied Control",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4383108457",
+          "title": "ProgPrompt: Generating Situated Robot Task Plans using Large Language Models",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4383108852",
+          "title": "Data-Efficient Learning of Natural Language to Linear Temporal Logic Translators for Robot Task Specification",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4383108895",
+          "title": "Open-vocabulary Queryable Scene Representations for Real World Planning",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4386766398",
+          "title": "Physically Feasible Repair of Reactive, Linear Temporal Logic-Based, High-Level Tasks",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4389519952",
+          "title": "NL2TL: Transforming Natural Languages to Temporal Logics using Large Language Models",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4389667233",
+          "title": "TidyBot: Personalized Robot Assistance with Large Language Models",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4393065402",
+          "title": "A survey on large language model based autonomous agents",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4394828156",
+          "title": "ChatGPT for Robotics: Design Principles and Model Abilities",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4401415757",
+          "title": "Skill Transfer for Temporal Task Specification",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4401416769",
+          "title": "CAPE: Corrective Actions from Precondition Errors using Large Language Models",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4402402057",
+          "title": "A Review of Safe Reinforcement Learning: Methods, Theories, and Applications",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W7133244567",
+          "title": "Grounded Decoding: Guiding Text Generation with Grounded Models for Embodied Agents",
+          "year": 2023
+        }
+      ]
+    },
+    {
+      "arxivId": "2511.18868",
+      "title": "KernelBand: Steering LLM-based Kernel Optimization via Hardware-Aware Multi-Armed Bandits",
+      "year": 2026,
+      "abstract": "High-performance GPU kernels are critical for efficient LLM serving, yet their optimization remains a bottleneck requiring deep system expertise. While code LLMs show promise in generating functionally correct code, kernel optimization is intrinsically a search problem over a vast optimization space. The fundamental mismatch prevents existing LLM agents from efficiently exploring the optimization space for diverse hardware and compute patterns. To bridge the gap, we present KernelBand, a framework that formulates kernel optimization as a Multi-Armed Bandit (MAB) problem, explicitly balancing exploration and exploitation to unlock the potential of code LLMs. To navigate the infinite arm space of optimization strategies applied to candidate kernels, we design two key mechanisms: a hardware-aware pruning strategy via profiling bounds and a trace-driven clustering algorithm that leverages Lipschitz continuity. Theoretically, we prove that KernelBand reduces the regret bound to depend on the compact covering number of runtime clusters, ensuring sample-efficient discovery of high-performance kernels. Extensive experiments on TritonBench-G with three GPU architectures and four code LLMs show that KernelBand consistently and substantially outperforms state-of-the-art methods with over 33% average improvement.",
+      "referenceIds": [
+        "https://openalex.org/W1487320471",
+        "https://openalex.org/W1516061453",
+        "https://openalex.org/W1544426622",
+        "https://openalex.org/W1679038743",
+        "https://openalex.org/W1839697241",
+        "https://openalex.org/W1922926746",
+        "https://openalex.org/W1973712811",
+        "https://openalex.org/W1992851788",
+        "https://openalex.org/W2002555321",
+        "https://openalex.org/W2009551863",
+        "https://openalex.org/W2039522160",
+        "https://openalex.org/W2088809818",
+        "https://openalex.org/W2112420033",
+        "https://openalex.org/W2115519224",
+        "https://openalex.org/W2120090487",
+        "https://openalex.org/W2131241448",
+        "https://openalex.org/W2158125716",
+        "https://openalex.org/W2168405694",
+        "https://openalex.org/W2583919170",
+        "https://openalex.org/W2791964734",
+        "https://openalex.org/W2804500013",
+        "https://openalex.org/W2939627158",
+        "https://openalex.org/W2954698171",
+        "https://openalex.org/W3083184774",
+        "https://openalex.org/W3087937111",
+        "https://openalex.org/W3095319910",
+        "https://openalex.org/W3096395190",
+        "https://openalex.org/W3130716829",
+        "https://openalex.org/W4212934686",
+        "https://openalex.org/W4327810158",
+        "https://openalex.org/W4362515116",
+        "https://openalex.org/W4387225871",
+        "https://openalex.org/W4387321091",
+        "https://openalex.org/W4390041933",
+        "https://openalex.org/W4390690436",
+        "https://openalex.org/W4391272793",
+        "https://openalex.org/W4391578379",
+        "https://openalex.org/W4394998532",
+        "https://openalex.org/W4403796339",
+        "https://openalex.org/W4405252387",
+        "https://openalex.org/W4406032994",
+        "https://openalex.org/W4407683692",
+        "https://openalex.org/W4409248688",
+        "https://openalex.org/W4411403346",
+        "https://openalex.org/W4411789471",
+        "https://openalex.org/W4412887947",
+        "https://openalex.org/W4412915583",
+        "https://openalex.org/W4414918422",
+        "https://openalex.org/W4415141149",
+        "https://openalex.org/W4415307680",
+        "https://openalex.org/W4415961106",
+        "https://openalex.org/W4416017756",
+        "https://openalex.org/W4416054711",
+        "https://openalex.org/W4416392741",
+        "https://openalex.org/W4416548195",
+        "https://openalex.org/W4417080527",
+        "https://openalex.org/W4417289874",
+        "https://openalex.org/W6884308681",
+        "https://openalex.org/W7077044503",
+        "https://openalex.org/W7078708530",
+        "https://openalex.org/W7133222210"
+      ],
+      "references": [
+        {
+          "id": "https://openalex.org/W1487320471",
+          "title": "Contextual Bandits with Linear Payoff Functions",
+          "year": null
+        },
+        {
+          "id": "https://openalex.org/W1516061453",
+          "title": "Multi-armed Bandit Algorithms and Empirical Evaluation",
+          "year": 2005
+        },
+        {
+          "id": "https://openalex.org/W1544426622",
+          "title": "Algorithms for multi-armed bandit problems",
+          "year": 2014
+        },
+        {
+          "id": "https://openalex.org/W1679038743",
+          "title": "Hyperparameter Tuning in Bandit-Based Adaptive Operator Selection",
+          "year": 2012
+        },
+        {
+          "id": "https://openalex.org/W1839697241",
+          "title": "Online Clustering of Bandits",
+          "year": 2014
+        },
+        {
+          "id": "https://openalex.org/W1922926746",
+          "title": "Optimizing CUDA code by kernel fusion: application on BLAS",
+          "year": 2015
+        },
+        {
+          "id": "https://openalex.org/W1973712811",
+          "title": "Bandit problems with infinitely many arms",
+          "year": 1997
+        },
+        {
+          "id": "https://openalex.org/W1992851788",
+          "title": "Optimization principles and application performance evaluation of a multithreaded GPU using CUDA",
+          "year": 2008
+        },
+        {
+          "id": "https://openalex.org/W2002555321",
+          "title": "Roofline: an insightful visual performance model for multicore architectures",
+          "year": 2009
+        },
+        {
+          "id": "https://openalex.org/W2009551863",
+          "title": "Asymptotically efficient adaptive allocation rules",
+          "year": 1985
+        },
+        {
+          "id": "https://openalex.org/W2039522160",
+          "title": "ON THE LIKELIHOOD THAT ONE UNKNOWN PROBABILITY EXCEEDS ANOTHER IN VIEW OF THE EVIDENCE OF TWO SAMPLES",
+          "year": 1933
+        },
+        {
+          "id": "https://openalex.org/W2088809818",
+          "title": "Lipschitz Continuity for Constrained Processes",
+          "year": 1979
+        },
+        {
+          "id": "https://openalex.org/W2112420033",
+          "title": "A contextual-bandit approach to personalized news article recommendation",
+          "year": 2010
+        },
+        {
+          "id": "https://openalex.org/W2115519224",
+          "title": "Multi-armed bandits in metric spaces",
+          "year": 2008
+        },
+        {
+          "id": "https://openalex.org/W2120090487",
+          "title": "X -Armed Bandits",
+          "year": 2010
+        },
+        {
+          "id": "https://openalex.org/W2131241448",
+          "title": "Practical Bayesian Optimization of Machine Learning Algorithms",
+          "year": 2012
+        },
+        {
+          "id": "https://openalex.org/W2158125716",
+          "title": "A modern Bayesian look at the multi‐armed bandit",
+          "year": 2010
+        },
+        {
+          "id": "https://openalex.org/W2168405694",
+          "title": "Finite-time Analysis of the Multiarmed Bandit Problem",
+          "year": 2002
+        },
+        {
+          "id": "https://openalex.org/W2583919170",
+          "title": "A Parallel Bandit-Based Approach for Autotuning FPGA Compilation",
+          "year": 2017
+        },
+        {
+          "id": "https://openalex.org/W2791964734",
+          "title": "Efficient Deep Neural Network Serving: Fast and Furious",
+          "year": 2018
+        },
+        {
+          "id": "https://openalex.org/W2804500013",
+          "title": "Learning to Optimize Tensor Programs",
+          "year": 2018
+        },
+        {
+          "id": "https://openalex.org/W2939627158",
+          "title": "Introduction to Multi-Armed Bandits",
+          "year": 2019
+        },
+        {
+          "id": "https://openalex.org/W2954698171",
+          "title": "Triton: an intermediate language and compiler for tiled neural network computations",
+          "year": 2019
+        },
+        {
+          "id": "https://openalex.org/W3083184774",
+          "title": "Survey on Applications of Multi-Armed and Contextual Bandits",
+          "year": 2020
+        },
+        {
+          "id": "https://openalex.org/W3087937111",
+          "title": "Flexible Performant GEMM Kernels on GPUs",
+          "year": 2021
+        },
+        {
+          "id": "https://openalex.org/W3095319910",
+          "title": "GPT-3: Its Nature, Scope, Limits, and Consequences",
+          "year": 2020
+        },
+        {
+          "id": "https://openalex.org/W3096395190",
+          "title": "Ansor: Generating High-Performance Tensor Programs for Deep Learning",
+          "year": 2020
+        },
+        {
+          "id": "https://openalex.org/W3130716829",
+          "title": "TurboTransformers: an efficient GPU serving system for transformer models",
+          "year": 2021
+        },
+        {
+          "id": "https://openalex.org/W4212934686",
+          "title": "Multi-Armed Bandits in Recommendation Systems: A survey of the state-of-the-art and future directions",
+          "year": 2022
+        },
+        {
+          "id": "https://openalex.org/W4327810158",
+          "title": "GPT-4 Technical Report",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4362515116",
+          "title": "A Survey of Large Language Models",
+          "year": 2026
+        },
+        {
+          "id": "https://openalex.org/W4387225871",
+          "title": "Qwen Technical Report",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4387321091",
+          "title": "Efficient Memory Management for Large Language Model Serving with PagedAttention",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4390041933",
+          "title": "Gemini: A Family of Highly Capable Multimodal Models",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4390690436",
+          "title": "Infinite-LLM: Efficient LLM Service for Long Context with DistAttention and Distributed KVCache",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4391272793",
+          "title": "DeepSeek-Coder: When the Large Language Model Meets Programming -- The Rise of Code Intelligence",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4391578379",
+          "title": "Claude 2.0 large language model: Tackling a real-world classification problem with a new iterative prompt engineering approach",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4394998532",
+          "title": "PyTorch 2: Faster Machine Learning Through Dynamic Python Bytecode Transformation and Graph Compilation",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4403796339",
+          "title": "Qwen2.5-Coder Technical Report",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4405252387",
+          "title": "Flex Attention: A Programming Model for Generating Optimized Attention Kernels",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4406032994",
+          "title": "FlashInfer: Efficient and Customizable Attention Engine for LLM Inference Serving",
+          "year": 2025
+        },
+        {
+          "id": "https://openalex.org/W4407683692",
+          "title": "KernelBench: Can LLMs Write Efficient GPU Kernels?",
+          "year": 2025
+        },
+        {
+          "id": "https://openalex.org/W4409248688",
+          "title": "InstAttention: In-Storage Attention Offloading for Cost-Effective Long-Context LLM Inference",
+          "year": 2025
+        },
+        {
+          "id": "https://openalex.org/W4411403346",
+          "title": "A Comprehensive Overview of Large Language Models",
+          "year": 2025
+        },
+        {
+          "id": "https://openalex.org/W4411789471",
+          "title": "Automatic parameter selection optimization based on the Triton compiler",
+          "year": 2025
+        },
+        {
+          "id": "https://openalex.org/W4412887947",
+          "title": "TritonBench: Benchmarking Large Language Model Capabilities for Generating Triton Operators",
+          "year": 2025
+        },
+        {
+          "id": "https://openalex.org/W4412915583",
+          "title": "Towards Efficient Generative Large Language Model Serving: A Survey from Algorithms to Systems",
+          "year": 2025
+        },
+        {
+          "id": "https://openalex.org/W4414918422",
+          "title": "Geak: Introducing Triton Kernel AI Agent & Evaluation Benchmarks",
+          "year": 2025
+        },
+        {
+          "id": "https://openalex.org/W4415141149",
+          "title": "Kevin: Multi-Turn RL for Generating CUDA Kernels",
+          "year": 2026
+        },
+        {
+          "id": "https://openalex.org/W4415307680",
+          "title": "TileLang: A Composable Tiled Programming Model for AI Systems",
+          "year": 2025
+        },
+        {
+          "id": "https://openalex.org/W4415961106",
+          "title": "STARK: Strategic Team of Agents for Refining Kernels",
+          "year": 2026
+        },
+        {
+          "id": "https://openalex.org/W4416017756",
+          "title": "CudaForge: An Agent Framework with Hardware Feedback for CUDA Kernel Optimization",
+          "year": 2025
+        },
+        {
+          "id": "https://openalex.org/W4416054711",
+          "title": "TritonRL: Training LLMs to Think and Code Triton Without Cheating",
+          "year": 2026
+        },
+        {
+          "id": "https://openalex.org/W4416392741",
+          "title": "ConCuR: Conciseness Makes State-of-the-Art Kernel Generation",
+          "year": 2025
+        },
+        {
+          "id": "https://openalex.org/W4416548195",
+          "title": "A Survey on Code Generation with LLM-based Agents",
+          "year": 2025
+        },
+        {
+          "id": "https://openalex.org/W4417080527",
+          "title": "Towards Robust Agentic CUDA Kernel Benchmarking, Verification, and Optimization",
+          "year": 2025
+        },
+        {
+          "id": "https://openalex.org/W4417289874",
+          "title": "TritonForge: Profiling-Guided Framework for Automated Triton Kernel Optimization",
+          "year": 2025
+        },
+        {
+          "id": "https://openalex.org/W6884308681",
+          "title": null,
+          "year": null
+        },
+        {
+          "id": "https://openalex.org/W7077044503",
+          "title": null,
+          "year": null
+        },
+        {
+          "id": "https://openalex.org/W7078708530",
+          "title": null,
+          "year": null
+        },
+        {
+          "id": "https://openalex.org/W7133222210",
+          "title": "Reflexion: language agents with verbal reinforcement learning",
+          "year": 2023
+        }
+      ]
+    },
+    {
+      "arxivId": "2306.09299",
+      "title": "Can Language Models Teach? Teacher Explanations Improve Student Performance via Personalization",
+      "year": 2023,
+      "abstract": "A hallmark property of explainable AI models is the ability to teach other agents, communicating knowledge of how to perform a task. While Large Language Models perform complex reasoning by generating explanations for their predictions, it is unclear whether they also make good teachers for weaker agents. To address this, we consider a student-teacher framework between two LLM agents and study if, when, and how the teacher should intervene with natural language explanations to improve the student's performance. Since communication is expensive, we define a budget such that the teacher only communicates explanations for a fraction of the data, after which the student should perform well on its own. We decompose the teaching problem along four axes: (1) if teacher's test time intervention improve student predictions, (2) when it is worth explaining a data point, (3) how the teacher should personalize explanations to better teach the student, and (4) if teacher explanations also improve students on future unexplained data. We first show that teacher LLMs can indeed intervene on student reasoning to improve their performance. Next, inspired by the Theory of Mind abilities of effective teachers, we propose building two few-shot mental models of the student. The first model defines an Intervention Function that simulates the utility of an intervention, allowing the teacher to intervene when this utility is the highest and improving student performance at lower budgets. The second model enables the teacher to personalize explanations for a particular student and outperform unpersonalized teachers. We also demonstrate that in multi-turn interactions, teacher explanations generalize and learning from explained data improves student performance on future unexplained data. Finally, we verify that misaligned teachers can lower student performance to random chance by intentionally misleading them.",
+      "referenceIds": [
+        "https://openalex.org/W1821462560",
+        "https://openalex.org/W1995234266",
+        "https://openalex.org/W2090173974",
+        "https://openalex.org/W2141538250",
+        "https://openalex.org/W2149234824",
+        "https://openalex.org/W2439568532",
+        "https://openalex.org/W2525032226",
+        "https://openalex.org/W2594475271",
+        "https://openalex.org/W2594633041",
+        "https://openalex.org/W2605409611",
+        "https://openalex.org/W2670253439",
+        "https://openalex.org/W2889107415",
+        "https://openalex.org/W2899448251",
+        "https://openalex.org/W2951501516",
+        "https://openalex.org/W2952209611",
+        "https://openalex.org/W2963995027",
+        "https://openalex.org/W2964183327",
+        "https://openalex.org/W3035371891",
+        "https://openalex.org/W3037634279",
+        "https://openalex.org/W3043865406",
+        "https://openalex.org/W3092363586",
+        "https://openalex.org/W3094369551",
+        "https://openalex.org/W3102035862",
+        "https://openalex.org/W3110300144",
+        "https://openalex.org/W3159959439",
+        "https://openalex.org/W3170070145",
+        "https://openalex.org/W3175591618",
+        "https://openalex.org/W3210904070",
+        "https://openalex.org/W4205897400",
+        "https://openalex.org/W4224308101",
+        "https://openalex.org/W4226112058",
+        "https://openalex.org/W4231966580",
+        "https://openalex.org/W4287854450",
+        "https://openalex.org/W4307079201",
+        "https://openalex.org/W4312056051",
+        "https://openalex.org/W4318719086",
+        "https://openalex.org/W4321277158",
+        "https://openalex.org/W4322718191",
+        "https://openalex.org/W4323030557",
+        "https://openalex.org/W4360836968",
+        "https://openalex.org/W4367189299",
+        "https://openalex.org/W4377371518",
+        "https://openalex.org/W4382567342",
+        "https://openalex.org/W4385570206",
+        "https://openalex.org/W4385571219",
+        "https://openalex.org/W4385571260",
+        "https://openalex.org/W4385572738",
+        "https://openalex.org/W4385574286",
+        "https://openalex.org/W4403863303",
+        "https://openalex.org/W4411630063",
+        "https://openalex.org/W7133224126",
+        "https://openalex.org/W7133236450"
+      ],
+      "references": [
+        {
+          "id": "https://openalex.org/W1821462560",
+          "title": "Distilling the Knowledge in a Neural Network",
+          "year": 2015
+        },
+        {
+          "id": "https://openalex.org/W1995234266",
+          "title": "Theory of mind for learning and teaching: the nature and role of explanation",
+          "year": 2004
+        },
+        {
+          "id": "https://openalex.org/W2090173974",
+          "title": "Theory of mind",
+          "year": 2013
+        },
+        {
+          "id": "https://openalex.org/W2141538250",
+          "title": "Does the chimpanzee have a theory of mind?",
+          "year": 1978
+        },
+        {
+          "id": "https://openalex.org/W2149234824",
+          "title": "Theory of Mind for a Humanoid Robot",
+          "year": 2002
+        },
+        {
+          "id": "https://openalex.org/W2439568532",
+          "title": "The Mythos of Model Interpretability",
+          "year": 2018
+        },
+        {
+          "id": "https://openalex.org/W2525032226",
+          "title": "Pragmatic Language Interpretation as Probabilistic Inference",
+          "year": 2016
+        },
+        {
+          "id": "https://openalex.org/W2594475271",
+          "title": "Towards A Rigorous Science of Interpretable Machine Learning",
+          "year": 2017
+        },
+        {
+          "id": "https://openalex.org/W2594633041",
+          "title": "Axiomatic Attribution for Deep Networks",
+          "year": 2017
+        },
+        {
+          "id": "https://openalex.org/W2605409611",
+          "title": "Learning Important Features Through Propagating Activation Differences",
+          "year": 2017
+        },
+        {
+          "id": "https://openalex.org/W2670253439",
+          "title": "Explanation in artificial intelligence: Insights from the social sciences",
+          "year": 2018
+        },
+        {
+          "id": "https://openalex.org/W2889107415",
+          "title": "Evaluating Theory of Mind in Question Answering",
+          "year": 2018
+        },
+        {
+          "id": "https://openalex.org/W2899448251",
+          "title": "Do explanations make VQA models more predictable to a human?",
+          "year": 2018
+        },
+        {
+          "id": "https://openalex.org/W2951501516",
+          "title": "\"Why Should I Trust You?\": Explaining the Predictions of Any Classifier",
+          "year": 2016
+        },
+        {
+          "id": "https://openalex.org/W2952209611",
+          "title": "Young children consider the expected utility of others’ learning to decide what to teach",
+          "year": 2019
+        },
+        {
+          "id": "https://openalex.org/W2963995027",
+          "title": "CommonsenseQA: A Question Answering Challenge Targeting Commonsense Knowledge",
+          "year": 2019
+        },
+        {
+          "id": "https://openalex.org/W2964183327",
+          "title": "Reasoning about Pragmatics with Neural Listeners and Speakers",
+          "year": 2016
+        },
+        {
+          "id": "https://openalex.org/W3035371891",
+          "title": "Evaluating Explainable AI: Which Algorithmic Explanations Help Users Predict Model Behavior?",
+          "year": 2020
+        },
+        {
+          "id": "https://openalex.org/W3037634279",
+          "title": "Does the Whole Exceed its Parts? The Effect of AI Explanations on Complementary Team Performance",
+          "year": 2021
+        },
+        {
+          "id": "https://openalex.org/W3043865406",
+          "title": "Are Visual Explanations Useful? A Case Study in Model-in-the-Loop Prediction",
+          "year": 2020
+        },
+        {
+          "id": "https://openalex.org/W3092363586",
+          "title": "The Explanation Game: Towards Prediction Explainability through Sparse Communication",
+          "year": 2020
+        },
+        {
+          "id": "https://openalex.org/W3094369551",
+          "title": "Joint Mind Modeling for Explanation Generation in Complex Human-Robot Collaborative Tasks",
+          "year": 2020
+        },
+        {
+          "id": "https://openalex.org/W3102035862",
+          "title": "Leakage-Adjusted Simulatability: Can Models Generate Non-Trivial Explanations of Their Behavior in Natural Language?",
+          "year": 2020
+        },
+        {
+          "id": "https://openalex.org/W3110300144",
+          "title": "Evaluating Explanations: How Much Do Explanations from the Teacher Aid Students?",
+          "year": 2022
+        },
+        {
+          "id": "https://openalex.org/W3159959439",
+          "title": "Did Aristotle Use a Laptop? A Question Answering Benchmark with Implicit Reasoning Strategies",
+          "year": 2021
+        },
+        {
+          "id": "https://openalex.org/W3170070145",
+          "title": "Few-shot Language Coordination by Modeling Theory of Mind",
+          "year": 2021
+        },
+        {
+          "id": "https://openalex.org/W3175591618",
+          "title": "Explanations for CommonsenseQA: New Dataset and Models",
+          "year": 2021
+        },
+        {
+          "id": "https://openalex.org/W3210904070",
+          "title": "Socratic guiding questions in synthetic arithmetic data: matched LoRA runs (revision v2)",
+          "year": 2021
+        },
+        {
+          "id": "https://openalex.org/W4205897400",
+          "title": "Constructing a Language: A Usage-Based Theory of Language Acquisition",
+          "year": 2005
+        },
+        {
+          "id": "https://openalex.org/W4224308101",
+          "title": "PaLM: Scaling Language Modeling with Pathways",
+          "year": 2022
+        },
+        {
+          "id": "https://openalex.org/W4226112058",
+          "title": "Ethical and social risks of harm from Language Models",
+          "year": 2021
+        },
+        {
+          "id": "https://openalex.org/W4231966580",
+          "title": "An implemented theory of mind to improve human-robot shared plans execution",
+          "year": 2016
+        },
+        {
+          "id": "https://openalex.org/W4287854450",
+          "title": "Reframing Human-AI Collaboration for Generating Free-Text Explanations",
+          "year": 2022
+        },
+        {
+          "id": "https://openalex.org/W4307079201",
+          "title": "Scaling Instruction-Finetuned Language Models",
+          "year": 2022
+        },
+        {
+          "id": "https://openalex.org/W4312056051",
+          "title": "KNIFE: Distilling Reasoning Knowledge From Free-Text Rationales",
+          "year": 2022
+        },
+        {
+          "id": "https://openalex.org/W4318719086",
+          "title": "Specializing Smaller Language Models towards Multi-Step Reasoning",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4321277158",
+          "title": "Large Language Models Fail on Trivial Alterations to Theory-of-Mind Tasks",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4322718191",
+          "title": "LLaMA: Open and Efficient Foundation Language Models",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4323030557",
+          "title": "Computational Language Acquisition with Theory of Mind",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4360836968",
+          "title": "Sparks of Artificial General Intelligence: Early experiments with GPT-4",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4367189299",
+          "title": "Boosting Theory-of-Mind Performance in Large Language Models via Prompting",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4377371518",
+          "title": "Post Hoc Explanations of Language Models Can Improve Language Models",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4382567342",
+          "title": "User Adaptive Language Learning Chatbots with a Curriculum",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4385570206",
+          "title": "Are Machine Rationales (Not) Useful to Humans? Measuring and Improving Human Utility of Free-text Rationales",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4385571219",
+          "title": "Large Language Models Are Reasoning Teachers",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4385571260",
+          "title": "Teaching Small Language Models to Reason",
+          "year": 2023
+        },
+        {
+          "id": "https://openalex.org/W4385572738",
+          "title": "Are Hard Examples also Harder to Explain? A Study with Human and Model-Generated Explanations",
+          "year": 2022
+        },
+        {
+          "id": "https://openalex.org/W4385574286",
+          "title": "Can language models learn from explanations in context?",
+          "year": 2022
+        },
+        {
+          "id": "https://openalex.org/W4403863303",
+          "title": "Evaluating large language models in theory of mind tasks",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W4411630063",
+          "title": "Clever Hans or Neural Theory of Mind? Stress Testing Social Reasoning in Large Language Models",
+          "year": 2024
+        },
+        {
+          "id": "https://openalex.org/W7133224126",
+          "title": "Chain-Of-Thought Prompting Elicits Reasoning in Large Language Models",
+          "year": 2022
+        },
+        {
+          "id": "https://openalex.org/W7133236450",
+          "title": "Self-Refine: Iterative Refinement with Self-Feedback",
+          "year": 2023
+        }
+      ]
+    }
+  ]
+}

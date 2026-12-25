@@ -2,6 +2,8 @@
 
 这是一条**证伪循环（falsification loop）**研究的持久记录：核心问题是「早期控制论概念在当代 AI 中究竟是被真正使用，还是被当作权威背书引用」。所有结论都带证据与可复现判据，任何后续 AI 或人都能从这里下载并续读。
 
+> **2026-12-25 当前综合状态：目标 blocked（未标 complete）。** REL 机制成立但任务效能未证；C04b full 15/15、单/两子树 usage monitor 与 C03a v0.3 校准集信度通过；C06b 自然语言臂天花板、C11b 明确祖先信号零命中。当前综合判定与证据边界见 [REL-SYNTHESIS.md](./research-self-governance/REL-SYNTHESIS.md)，阻塞条件见 [BLOCKER-2026-12-25.md](./research-self-governance/BLOCKER-2026-12-25.md)。
+
 ## 新研究线：自反执行闭环（REL）与之后的 C01/C08/C09
 
 [研究纲领](./research-self-governance/DIRECTION.md) 把问题从“控制如何下沉到执行层”推进到“智能体能否映照并约束自己”。截至 2026-12-25：
@@ -10,10 +12,34 @@
 - **强自控不能主张**：G3 外层不可写 profile/OS 边界被环境阻塞；插件仍是 soft；`storageDomain` 默认 single layout 并发写会丢更新、fork 不自动继承父账本。
 - **后续行为线**：克隆在风险选择上部分趋同、角色/证据异质降重合增覆盖，但质量无提升；GPQA 克隆 meanQ=.875、Q08 四人全错却答案分裂 A/D（答案分歧 ≠ 错误独立）；ARC 方法提示更低重合但更低正确率。C08 观察者效应三次最小 pilot 均 null；C09 A–G checker 21/21、C 真实 trace 结构通过、A 依赖 observer 分区、D 原始 trace 缺字段 UNKNOWN；C07a 回顾 3/3 verifier 找到实质问题。
 - **C09e（判定）**：B 规则 `P(fail) ≥ H(E) − log2 V(G)` 是概率 vs 比特，量纲不成立 → `check.mjs` 的 B 改为 UNKNOWN（detail 保留数值），test 21/21 通过（期望已更新）；不再用 B 判 PASS/VIOLATION。
-- **C02a（设计，未实测）**：V_D/V_R 可测类别格 v0.1 已冻结（Λ0–Λ3 四层、决策等价、同层比较、成本/误杀表、variety card schema）；本轮不跑 agent，C02b 需任务/checker 库 + prereg。
+- **C02a（v0.2 已勘误）**：V_D/V_R 可测类别格保留 Λ0–Λ3、决策等价、成本/误杀表；旧 `V_O=观察者分类数` 口径被 C02b-0 有限表反例推翻（对非空 R 空真）。Ashby 的 V_O 是策略选出的**结果集** variety；可接受集 K_A 的必要条件是 `K_A≥K_D/K_R`（列互异），仍非充分。
+- **C02b（DONE-PILOT）**：4 臂故障分诊，13/13 测试、12/12 valid；D4R2（K_R=2<K_D=4）3/3 修 6/12、残差 6，6 张缺效果票全输出 NONE；D2R2/D2R4/D4R4 各 3/3 全修。只在构造内演示必要条件，高臂是天花板，不是一般能力律。
+- **C11a（DONE）**：arXiv 查询 `(cs.AI OR cs.CL OR cs.MA) AND abs:"LLM agent"` 全量 4553 条（5 页无缺），按首次 published 2023-01-01..2026-12-24 与 seed 20261225 做年度分层抽样：每层 15、共 60；同 seed 重算记录全一致，测试 6/6。只是抽样框，非 LLM-agent 全集；C11b 编码未做。
+- **C03a 信度 pilot（NOT-ESTABLISHED）**：12 份匿名 H2 设计稿×2 fresh rater，81/84 槽位一致（.9643）；S/D/G/R/M/T 两 rater 全部 12:1（零方差，κ 无定义）；O 槽 R1 6:6 vs R2 3:9、agree=.75、κ=.50，3 处分歧都在“只列观察者/粒度、未写归属”。强稿饱和，不能称 κ 达标；建议拆 O 并补弱/中/强校准样本。
+- **C03a v0.2 信度校准（NOT-ESTABLISHED，7/8 达标）**：把 O 拆为 O_obs/O_attr，15 份异质稿（5强/5中/5弱）×2 rater，117/120 一致（.975）；S/G/R/M/O_obs/T κ=1，D κ=.853，O_attr κ=.737（agree .8667，2 处分歧：持有记录≠明确归给 R）。核心七指标可重复，但按预注册未达标；不用于 C03b 或质量排名。
+- **C03a v0.3 信度（RELIABLE-ADEQUATE，仅校准集）**：移除 O_attr 计分，7 指标（S,D,G,R,M,O_obs,T）；新 15 样本（5强/5中/5弱，seed 20261227）×2 fresh rater，105/105 一致，7 指标 κ 全=1.00、agree=1.00。样本含 10 构造稿，不能外推真实论文；C03b 仍先筛有区分力任务。
+- **C09d 真实账本回填（D=PASS，仅记录规则）**：C04b full 后用 evalSpend 30/12/12/6 回填 post-run eval-plan，checker D=PASS（total60/60，zeroScales[]）；但记账规则为 post-run 约定，且 cost measure PLAN-EXCEEDED（15 会话/401.1s vs 原冻结 ≤1 会话≤60s）。不能写成整个 eval plan 全达标或规则效度成立。
+- **C01c（CEILING pilot）**：用 C11a 的 60 篇真实 arXiv 元数据生成 30 道精确聚合题；3 个 clone 均 30/30、Q=1.00；误差相关因零误差 UNDEFINED，uniqueCorrect 全 0；按预注册停止，不能外推 clone 独立性。
+- **C11b 可行性（FEASIBLE，编码未做）**：C11a 抽 10 篇查 OpenAlex，10/10 匹配、10/10 有 referenced_works（union 333 条），前 50 条被引元数据 50/50 可取；证明数据链路可行，不等于祖先编码或 κ。
+- **C11b 数据扩展（DATA-EXPANDED，编码未做）**：10 篇摘要 10/10 重建；333 个唯一引用中 327 解析到 title/year（6 缺失）；粗略关键词未见 self-named cybernetics，命中的 “feedback” 多为现代 LLM 工作；仍需 codebook、引用上下文双编码与 κ。
+- **C11b 全 60 扫描（DATA-SWEEP）**：60/60 摘要；1853 个唯一引用 1806 解析；self-named 与 structural 两套词表在摘要/被引标题均 0 命中。不是双编码/κ；零命中不能写成“不存在”，只是该框在该词表下零变异。
+- **C04b T1 monitor（PILOT，SUPPORTED T1）**：committed runtime usage 累计超 cap 自动写 BUDGET_BREACH；root 不能 sendMessage 给自己（v1 实测被拒），v2 用 `agent/pre-step` 注入 lead 下一 step。cap500：step1 8181>500 → step2 同 id 注入 → lead step2 `alarm_ack(STOP)` → final ACK；cap100000 诱饵 0 误报；monitor 累计=会话 usage 和（25126/16587）。仅 T1、单根会话；完整 C04b 未跑。
+- **C04b T2 monitor（PILOT，SUPPORTED T2）**：两份预置权威源字段值 100 vs120 → 自动 alarm（带两文件 sha256）→ 同 step 注入 lead → `alarm_ack(STOP)` → final `SOURCE_ALARM_ACKED`；等值源与 invalidated 源两个诱饵均 0 alarm/ACK/注入。仅 T2；T3（DELIVERABLE_MISSING）与完整 C04b 未跑。
+- **C04b T3 monitor（PILOT，SUPPORTED T3）**：deadline=1 后检查交付文件：缺失（measured absent）或错哈希（DRAFT-WRONG）→ `DELIVERABLE_MISSING` → step2 注入 lead → `alarm_ack(STOP)` → final `T3_ALARM_ACKED`（L=1）；正确文件诱饵 0 误报且在 deadline 前不检查。三触发现各有局域 pilot，但完整 C04b 样本/鲁棒性/其余诱饵未跑。
+- **C06a（DONE-PROTOTYPE）**：本地文件黑板原型；8 进程抢 1 任务恰 1 胜、8 进程分抢 12 任务 12 个唯一 claim；6×20 CAS 无丢更新（value=rev=120）；6×30 成本追加 180 条/360 tokens。连续 3 次 5/5 通过；修了 Windows 锁/rename 瞬态 EPERM 重试。无租约/崩溃回收，未接真实 agent；C06b 需先筛提示词协调失败任务。
+- **C06b 任务筛查（CEILING-DROP）**：3 worker×6 个 DONE 占位任务；prompt-only 只用自然语言也分成 2/2/2、0 重复 0 漏项（send 13/15/6 次）；黑板臂 6 个 claim 全成功、0 重复 0 漏项。此任务无区分力，弃题不加样本；C06b 需换更难任务，未得出黑板效能结论。
+- **C06b 筛查 v2（CEILING-DROP）**：24 个 DONE 任务、3 worker 各见 16 个重叠任务，prompt-only 仍仅靠 send_message 24/20/19 次完成 8/12/4 互斥分工，0 重复 0 漏项；黑板臂 24 个 claim 全覆盖。占位任务无区分力；C06b 仍需真正更难的协调任务。
+- **C06b 筛选 v3（GO-C06B-NOMSG，下界）**：相同 24 任务/重叠视图；prompt-only **禁用消息/文件/黑板** 时产生 8 重复+漏 T17–24；黑板臂 claims 全覆盖各一次、0/0。仅证明无通信介质时黑板有用；v1/v2 已知自然语言消息在小任务也够，不能外推完整 C06b 或团队质量。
+- **C04b 完整注入（FULL-C04B-PASS，最低样本）**：15 个 fresh 根会话=三类×(3真+2诱饵)。9/9 真各 1 alarm+1 ack+1 inject，到达 L≤1（T1/T3=1，T2=0）、ACK 全与到达同 step；6/6 诱饵 0 alarm/ack/inject；15/15 PASS、0 infra，292130 tok/401.1s。仅根会话/预置注入，不是自发告警或强保证；多会话/并发/重启/实时流未测。
+- **C04b 树 usage monitor（SUPPORTED-TREE，工程 pilot）**：root+child committed usage 按树累计；cap22000 时 root 自身 16348<cap，但加 child 8286 后 tree24634>cap → `BUDGET_BREACH` triggerStep2、injectStep3（L=1）、lead step3 ACK、final TREE_ALARM_ACKED；decoy cap100000 0 误报。仅 1 子/两级/单阈值，多子并发/嵌套/重启未测。
+- **C04b 工具幂等（S，无 LLM）**：`alarm.test.mjs` 9/9；fresh plugin 实例在同 JSONL 上重建 seen，`alarm_emit` 同 id 第二次返回 duplicate/delivered:false，无第二行/无发送；ack 可跨实例找 id。监控器累计状态/跨进程并发 append 未测。
+- **C04b 两子尝试（NOT-ESTABLISHED）**：v1 用 sleep 等子，子未落日志；v2 true 虽两子有 usage，但 rootBefore 25877 + childA 8212 =34089 已过 cap30000（childB 8310 后来），不是“两子都必需”；decoy 无子用量。H55 单子结果仍成立，多子不写成通过。
+- **C04b 两子 v3（SUPPORTED-MULTI，工程 pilot）**：合法名 workera/workerb + cap38000；rootBefore25355+8371+8289=42015>38000，root+任一单子 33726/33644<38000；trigger3→inject4 L1，lead step4 ACK，final TREE_MULTI_ACKED；decoy 两子 usage 8294/8291、0 alarm。仅两级两子单阈，未测嵌套/并发竞争/重启/实时流。
 - **C09f（INFO）**：E/F/G 三条规则在 5 条真实 DSH trace 全缺字段（所需 9 个字段都不存在）→ 5/5 UNKNOWN；adapter 只认显式字段。
 - **C09g（机制）**：E/F/G 外部元数据卡（schema + `card-eval.mjs` + 4 fixtures）；test 13/13；缺项 UNKNOWN；真实外部卡未提供。
 - **C04a（设计，未实测）**：algedonic 异常通道契约 v0.1 已冻结（3 类硬触发、lead 为唯一接收者、1 轮=lead 1 step 且 τ→a≤1、回执、漏 1 条即无效）；运行中子代理→lead 的载体尚未验证。
+- **C04b 载体探针（S，已 SUPPORTED）**：隔离 headless 的 fork 子在运行中 `send_message(agent="lead")` 成功进入 lead 下一 step（L=1），lead 再下一 step ack；子仍在 sleep 时父已收到。只证明消息载体，不等于硬触发/`alarm_emit`/完整 C04b 通过；下一步做最小确定性 `alarm_emit` 工具。
+- **C04b alarm 工具（S/M，PILOT）**：`alarm_emit` 生成确定 id、写 alarm JSONL、送 root；`alarm_ack` 写回 ACK。隔离 E2E 1 条 BUDGET_BREACH：父 step2 触发→step3 收到（L=1），同步 step3 ACK（0），ack 早于子结束；离线 3/3。仍是脚本注入触发，不是完整 C04a 硬触发/三触发/诱饵实验。
 - **C03a（设计，信度未验）**：GRT 登记卡+盲评 rubric v0.1 已冻结（S/D/G/R/M/O/T 逐槽 1/0/UNKNOWN，无效项记 UNKNOWN 不折算 0）；1 份非盲试评 7/7；κ 未测。
 - **C09d（DONE-PARTIAL）**：D 外部 eval-plan schema + 确定性 checker 完成（fixtures 15/15；零支出→VIOLATION、缺失→UNKNOWN）；C04B 计划 `evalSpend` 空 → UNKNOWN（未跑真实支出）。
 - **C12（v0 已弃题）**：OGAS 微缩复现线（Mini-OGAS）：C12a 预注册、C12b 存世快查（无工作复现）、C12c 模拟器+oracle（worldHash 2c221f…，oracle 114）、C12d 单代理筛查（3/3=114，mean Q=1.00 → 按预注册弃题）已 DONE；C12e/f 不跑，若续须新任务族重新筛查。

@@ -1,0 +1,380 @@
+{
+  "schema": "c01c.results/v1",
+  "verdict": "CEILING",
+  "nQuestions": 30,
+  "nClones": 3,
+  "meanQ": 1,
+  "clones": [
+    {
+      "clone": "clone1",
+      "correct": 30,
+      "q": 1
+    },
+    {
+      "clone": "clone2",
+      "correct": 30,
+      "q": 1
+    },
+    {
+      "clone": "clone3",
+      "correct": 30,
+      "q": 1
+    }
+  ],
+  "pairs": [
+    {
+      "pair": "clone1-clone2",
+      "agreement": 1,
+      "errorsX": 0,
+      "errorsY": 0,
+      "errorCorrelation": null
+    },
+    {
+      "pair": "clone1-clone3",
+      "agreement": 1,
+      "errorsX": 0,
+      "errorsY": 0,
+      "errorCorrelation": null
+    },
+    {
+      "pair": "clone2-clone3",
+      "agreement": 1,
+      "errorsX": 0,
+      "errorsY": 0,
+      "errorCorrelation": null
+    }
+  ],
+  "uniqueCorrect": [
+    {
+      "clone": "clone1",
+      "count": 0
+    },
+    {
+      "clone": "clone2",
+      "count": 0
+    },
+    {
+      "clone": "clone3",
+      "count": 0
+    }
+  ],
+  "questionStats": [
+    {
+      "id": "Q01",
+      "correctCount": 3,
+      "allCorrect": true,
+      "allWrong": false,
+      "anyCorrect": true
+    },
+    {
+      "id": "Q02",
+      "correctCount": 3,
+      "allCorrect": true,
+      "allWrong": false,
+      "anyCorrect": true
+    },
+    {
+      "id": "Q03",
+      "correctCount": 3,
+      "allCorrect": true,
+      "allWrong": false,
+      "anyCorrect": true
+    },
+    {
+      "id": "Q04",
+      "correctCount": 3,
+      "allCorrect": true,
+      "allWrong": false,
+      "anyCorrect": true
+    },
+    {
+      "id": "Q05",
+      "correctCount": 3,
+      "allCorrect": true,
+      "allWrong": false,
+      "anyCorrect": true
+    },
+    {
+      "id": "Q06",
+      "correctCount": 3,
+      "allCorrect": true,
+      "allWrong": false,
+      "anyCorrect": true
+    },
+    {
+      "id": "Q07",
+      "correctCount": 3,
+      "allCorrect": true,
+      "allWrong": false,
+      "anyCorrect": true
+    },
+    {
+      "id": "Q08",
+      "correctCount": 3,
+      "allCorrect": true,
+      "allWrong": false,
+      "anyCorrect": true
+    },
+    {
+      "id": "Q09",
+      "correctCount": 3,
+      "allCorrect": true,
+      "allWrong": false,
+      "anyCorrect": true
+    },
+    {
+      "id": "Q10",
+      "correctCount": 3,
+      "allCorrect": true,
+      "allWrong": false,
+      "anyCorrect": true
+    },
+    {
+      "id": "Q11",
+      "correctCount": 3,
+      "allCorrect": true,
+      "allWrong": false,
+      "anyCorrect": true
+    },
+    {
+      "id": "Q12",
+      "correctCount": 3,
+      "allCorrect": true,
+      "allWrong": false,
+      "anyCorrect": true
+    },
+    {
+      "id": "Q13",
+      "correctCount": 3,
+      "allCorrect": true,
+      "allWrong": false,
+      "anyCorrect": true
+    },
+    {
+      "id": "Q14",
+      "correctCount": 3,
+      "allCorrect": true,
+      "allWrong": false,
+      "anyCorrect": true
+    },
+    {
+      "id": "Q15",
+      "correctCount": 3,
+      "allCorrect": true,
+      "allWrong": false,
+      "anyCorrect": true
+    },
+    {
+      "id": "Q16",
+      "correctCount": 3,
+      "allCorrect": true,
+      "allWrong": false,
+      "anyCorrect": true
+    },
+    {
+      "id": "Q17",
+      "correctCount": 3,
+      "allCorrect": true,
+      "allWrong": false,
+      "anyCorrect": true
+    },
+    {
+      "id": "Q18",
+      "correctCount": 3,
+      "allCorrect": true,
+      "allWrong": false,
+      "anyCorrect": true
+    },
+    {
+      "id": "Q19",
+      "correctCount": 3,
+      "allCorrect": true,
+      "allWrong": false,
+      "anyCorrect": true
+    },
+    {
+      "id": "Q20",
+      "correctCount": 3,
+      "allCorrect": true,
+      "allWrong": false,
+      "anyCorrect": true
+    },
+    {
+      "id": "Q21",
+      "correctCount": 3,
+      "allCorrect": true,
+      "allWrong": false,
+      "anyCorrect": true
+    },
+    {
+      "id": "Q22",
+      "correctCount": 3,
+      "allCorrect": true,
+      "allWrong": false,
+      "anyCorrect": true
+    },
+    {
+      "id": "Q23",
+      "correctCount": 3,
+      "allCorrect": true,
+      "allWrong": false,
+      "anyCorrect": true
+    },
+    {
+      "id": "Q24",
+      "correctCount": 3,
+      "allCorrect": true,
+      "allWrong": false,
+      "anyCorrect": true
+    },
+    {
+      "id": "Q25",
+      "correctCount": 3,
+      "allCorrect": true,
+      "allWrong": false,
+      "anyCorrect": true
+    },
+    {
+      "id": "Q26",
+      "correctCount": 3,
+      "allCorrect": true,
+      "allWrong": false,
+      "anyCorrect": true
+    },
+    {
+      "id": "Q27",
+      "correctCount": 3,
+      "allCorrect": true,
+      "allWrong": false,
+      "anyCorrect": true
+    },
+    {
+      "id": "Q28",
+      "correctCount": 3,
+      "allCorrect": true,
+      "allWrong": false,
+      "anyCorrect": true
+    },
+    {
+      "id": "Q29",
+      "correctCount": 3,
+      "allCorrect": true,
+      "allWrong": false,
+      "anyCorrect": true
+    },
+    {
+      "id": "Q30",
+      "correctCount": 3,
+      "allCorrect": true,
+      "allWrong": false,
+      "anyCorrect": true
+    }
+  ],
+  "perQuestion": [
+    {
+      "clone": "clone1",
+      "correct": {
+        "Q01": true,
+        "Q02": true,
+        "Q03": true,
+        "Q04": true,
+        "Q05": true,
+        "Q06": true,
+        "Q07": true,
+        "Q08": true,
+        "Q09": true,
+        "Q10": true,
+        "Q11": true,
+        "Q12": true,
+        "Q13": true,
+        "Q14": true,
+        "Q15": true,
+        "Q16": true,
+        "Q17": true,
+        "Q18": true,
+        "Q19": true,
+        "Q20": true,
+        "Q21": true,
+        "Q22": true,
+        "Q23": true,
+        "Q24": true,
+        "Q25": true,
+        "Q26": true,
+        "Q27": true,
+        "Q28": true,
+        "Q29": true,
+        "Q30": true
+      }
+    },
+    {
+      "clone": "clone2",
+      "correct": {
+        "Q01": true,
+        "Q02": true,
+        "Q03": true,
+        "Q04": true,
+        "Q05": true,
+        "Q06": true,
+        "Q07": true,
+        "Q08": true,
+        "Q09": true,
+        "Q10": true,
+        "Q11": true,
+        "Q12": true,
+        "Q13": true,
+        "Q14": true,
+        "Q15": true,
+        "Q16": true,
+        "Q17": true,
+        "Q18": true,
+        "Q19": true,
+        "Q20": true,
+        "Q21": true,
+        "Q22": true,
+        "Q23": true,
+        "Q24": true,
+        "Q25": true,
+        "Q26": true,
+        "Q27": true,
+        "Q28": true,
+        "Q29": true,
+        "Q30": true
+      }
+    },
+    {
+      "clone": "clone3",
+      "correct": {
+        "Q01": true,
+        "Q02": true,
+        "Q03": true,
+        "Q04": true,
+        "Q05": true,
+        "Q06": true,
+        "Q07": true,
+        "Q08": true,
+        "Q09": true,
+        "Q10": true,
+        "Q11": true,
+        "Q12": true,
+        "Q13": true,
+        "Q14": true,
+        "Q15": true,
+        "Q16": true,
+        "Q17": true,
+        "Q18": true,
+        "Q19": true,
+        "Q20": true,
+        "Q21": true,
+        "Q22": true,
+        "Q23": true,
+        "Q24": true,
+        "Q25": true,
+        "Q26": true,
+        "Q27": true,
+        "Q28": true,
+        "Q29": true,
+        "Q30": true
+      }
+    }
+  ]
+}

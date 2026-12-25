@@ -1,0 +1,106 @@
+{
+  "schema": "c11b.feasibility/v1",
+  "seed": "20261228",
+  "nSample": 10,
+  "verdict": "FEASIBLE",
+  "matched": 10,
+  "withRefs": 10,
+  "uniqueReferencedWorks": 333,
+  "refMeta": {
+    "queried": 50,
+    "resolved": 50,
+    "error": null
+  },
+  "papers": [
+    {
+      "arxivId": "2406.01364",
+      "matched": true,
+      "openalexId": "https://openalex.org/W4399401104",
+      "title": "BELLS: A Framework Towards Future Proof Benchmarks for the Evaluation of LLM Safeguards",
+      "year": 2024,
+      "refs": 15,
+      "refsCount": 15
+    },
+    {
+      "arxivId": "2312.17515",
+      "matched": true,
+      "openalexId": "https://openalex.org/W4390489748",
+      "title": "Cooperation on the Fly: Exploring Language Agents for Ad Hoc Teamwork in the Avalon Game",
+      "year": 2023,
+      "refs": 36,
+      "refsCount": 36
+    },
+    {
+      "arxivId": "2503.18666",
+      "matched": true,
+      "openalexId": "https://openalex.org/W6947676652",
+      "title": "AgentSpec: Customizable Runtime Enforcement for Safe and Reliable LLM Agents",
+      "year": 2026,
+      "refs": 47,
+      "refsCount": 47
+    },
+    {
+      "arxivId": "2311.03220",
+      "matched": true,
+      "openalexId": "https://openalex.org/W4388482223",
+      "title": "ALYMPICS: LLM Agents Meet Game Theory -- Exploring Strategic Decision-Making with AI Agents",
+      "year": 2023,
+      "refs": 34,
+      "refsCount": 34
+    },
+    {
+      "arxivId": "2608.18398",
+      "matched": true,
+      "openalexId": "https://openalex.org/W7203892911",
+      "title": "LEDGER: Claim-to-Evidence Trace Graphs for Auditing LLM Agents",
+      "year": 2026,
+      "refs": 24,
+      "refsCount": 24
+    },
+    {
+      "arxivId": "2309.08172",
+      "matched": true,
+      "openalexId": "https://openalex.org/W4386841261",
+      "title": "LASER: LLM Agent with State-Space Exploration for Web Navigation",
+      "year": 2023,
+      "refs": 23,
+      "refsCount": 23
+    },
+    {
+      "arxivId": "2607.13594",
+      "matched": true,
+      "openalexId": "https://openalex.org/W7169189044",
+      "title": "Safety Sentry: Context-Aware Human Intervention via EXECUTE–ASK–REFUSE Routing",
+      "year": 2026,
+      "refs": 36,
+      "refsCount": 36
+    },
+    {
+      "arxivId": "2309.09919",
+      "matched": true,
+      "openalexId": "https://openalex.org/W4401415471",
+      "title": "Plug in the Safety Chip: Enforcing Constraints for LLM-driven Robot Agents",
+      "year": 2024,
+      "refs": 40,
+      "refsCount": 40
+    },
+    {
+      "arxivId": "2511.18868",
+      "matched": true,
+      "openalexId": "https://openalex.org/W7106694086",
+      "title": "KernelBand: Steering LLM-based Kernel Optimization via Hardware-Aware Multi-Armed Bandits",
+      "year": 2026,
+      "refs": 61,
+      "refsCount": 61
+    },
+    {
+      "arxivId": "2306.09299",
+      "matched": true,
+      "openalexId": "https://openalex.org/W7133202324",
+      "title": "Can Language Models Teach? Teacher Explanations Improve Student Performance via Personalization",
+      "year": 2023,
+      "refs": 52,
+      "refsCount": 52
+    }
+  ]
+}
