@@ -2,13 +2,22 @@
 
 这是一条**证伪循环（falsification loop）**研究的持久记录：核心问题是「早期控制论概念在当代 AI 中究竟是被真正使用，还是被当作权威背书引用」。所有结论都带证据与可复现判据，任何后续 AI 或人都能从这里下载并续读。
 
-## 新研究线：自反执行闭环（REL，2026-12-25 启动，尚无实证结论）
+## 新研究线：自反执行闭环（REL）与之后的 C01/C08/C09
 
-[研究纲领](https://github.com/DSM93721/rel-self-governance/blob/main/DIRECTION.md) 把问题从“控制如何下沉到执行层”推进到“智能体能否映照并约束自己”。当前只冻结了可证伪假设 H1–H4、四臂设计（P/R/F/S）与停止规则，**尚无 REL 有效性的实证结论**。
+[研究纲领](./research-self-governance/DIRECTION.md) 把问题从“控制如何下沉到执行层”推进到“智能体能否映照并约束自己”。截至 2026-12-25：
+
+- **REL 机制成立、任务效能未确认**：soft guard、typed feedback、`rel_submit`、turn-stopping steer、数字镜像、`storageDomain` 读写/崩溃/重开均已测；旧任务多次天花板。小样本 BudgetReply：P 1/3 → 反馈-only R 2/3 → 固定外部 gate 3/3 → 自选绑定 S 3/3（S 未优于 F）；不是确认性 R4。
+- **强自控不能主张**：G3 外层不可写 profile/OS 边界被环境阻塞；插件仍是 soft；`storageDomain` 默认 single layout 并发写会丢更新、fork 不自动继承父账本。
+- **后续行为线**：克隆在风险选择上部分趋同、角色/证据异质降重合增覆盖，但质量无提升；GPQA 克隆 meanQ=.875、Q08 四人全错却答案分裂 A/D（答案分歧 ≠ 错误独立）；ARC 方法提示更低重合但更低正确率。C08 观察者效应三次最小 pilot 均 null；C09 A–G checker 21/21、C 真实 trace 结构通过、A 依赖 observer 分区、D 原始 trace 缺字段 UNKNOWN；C07a 回顾 3/3 verifier 找到实质问题。
+- **C04a（设计，未实测）**：algedonic 异常通道契约 v0.1 已冻结（3 类硬触发、lead 为唯一接收者、1 轮=lead 1 step 且 τ→a≤1、回执、漏 1 条即无效）；运行中子代理→lead 的载体尚未验证。
+- **C03a（设计，信度未验）**：GRT 登记卡+盲评 rubric v0.1 已冻结（S/D/G/R/M/O/T 逐槽 1/0/UNKNOWN，无效项记 UNKNOWN 不折算 0）；1 份非盲试评 7/7；κ 未测。
+- **C09d（DONE-PARTIAL）**：D 外部 eval-plan schema + 确定性 checker 完成（fixtures 15/15；零支出→VIOLATION、缺失→UNKNOWN）；C04B 计划 `evalSpend` 空 → UNKNOWN（未跑真实支出）。
+- **C12（新线，进行中）**：OGAS 微缩复现线（Mini-OGAS）：C12a 预注册、C12b 存世快查（无工作复现）、C12c 确定性模拟器+oracle（worldHash 2c221f…，oracle 114）已 DONE；下一步 C12d 单代理筛查（Q≤0.60 才跑架构对照）。
 
 - GitHub：[DSM93721/rel-self-governance](https://github.com/DSM93721/rel-self-governance)
 - 公开镜像页：[Self-Mirror](https://dsm93721.github.io/rel-self-governance/)
 - 机器可读自我状态：[state.json](https://raw.githubusercontent.com/DSM93721/rel-self-governance/main/state.json)
+- 成本化 backlog 与下一会话交接：[RESEARCH-BACKLOG.md](./research-self-governance/RESEARCH-BACKLOG.md)、[HANDOFF-NEXT-SESSION.md](./research-self-governance/HANDOFF-NEXT-SESSION.md)
 
 ---
 
