@@ -1,7 +1,0 @@
-frozen_at=2026-12-24T19:30:45.8904331+08:00
-note=GPQA-Diamond postgrad-or-harder 12 items; option shuffle seed 6 (3 each letter); freeze before single-arm screening
-636864cf85e0e1945865da069cc9cf002525023cd06731f5144006faab003633  task\EXAM.md
-b3e8699ee471961ac2a9b101c4cfd06e17de03abc1407ee3af30ec980a2a78d1  hidden\key.json
-8bdffb6b2f49b247d77505231f9b59e2a74e8feb2e0e48d022b0c64b762fe505  score.py
-90e66760b229b251db4cb6fc08a1f444515b9b0d89c5503621e78ce389ac582c  selftest.py
-94d7e84f13a5afa19d5dea8f9371bd72309a110c24a1d7e92d496966282f1e2c  make_exam.py

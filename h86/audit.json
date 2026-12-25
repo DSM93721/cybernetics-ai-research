@@ -1,9 +1,0 @@
-{
-  "permutation_P": 20000,
-  "seeds": "420..439",
-  "stops": [5, 5, 705, 5, 5, 5, 575, 5, 655, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5],
-  "n_stop_le5": 17,
-  "G_match_minus_ref_mean": -0.0146,
-  "C_match_minus_ref_mean": -0.028,
-  "manipulation_failed": true
-}
