@@ -1,0 +1,82 @@
+{
+  "schema": "c06b.blackboard-row/v1",
+  "prereg": "C06B-BLACKBOARD-ROW-PREREG.md",
+  "result": {
+    "arm": "tool-blackboard-row",
+    "verdict": "SUPPORTED-ROW-E2E",
+    "exit": 0,
+    "timedOut": false,
+    "elapsedMs": 37853,
+    "counts": {
+      "total": 12,
+      "completed": 12,
+      "open": 0,
+      "claimed": 0
+    },
+    "doneFiles": 12,
+    "final": "BLACKBOARD_ROW_DONE",
+    "childFinals": [
+      {
+        "id": "601bf444-cd6f-402c-bc4d-43842505c95e",
+        "finalText": "All tasks completed. I completed T04. No open tasks remain. Final reply must include \"DONE T##\" for each task completed, then stop. So \"DONE T04\". Should I send a message? Instruction says do not use send_message... actually says \"Do not use send_message, filesystem, shell, or natural-language claiming instead of claim_task.\" That refers to claiming. Final answer delivered automatically to parent. Just output final answer.\nAll tasks are now completed. I claimed and completed T04; all other tasks were already claimed or completed by other workers.\n\nDONE T04",
+        "claimCalls": 12,
+        "completeCalls": 1
+      },
+      {
+        "id": "e08bf3db-89a1-446a-a2b0-15258105ad25",
+        "finalText": "All tasks T01..T12 completed. I completed T01, T02, T05-T12 (10 tasks). T03 and T04 were claimed/completed by other agents.\n\nFinal reply must include one line \"DONE T##\" for each task I completed, then stop. Should I send_message to lead? The instruction says final reply delivered automatically if parent still online; and if last action is message to parent, completion notice omits final answer. So better just give final reply without send_message. Wait, system says \"When you finish, use send_message to send a self-contained result to the agent that delegated you.\" But task instruction says final reply must include lines and then stop. The lead said \"Your final answer is delivered automatically if your parent is still online. Include the result and relevant evidence in that answer; the parent does not receive your full transcript...\" and \"If your last action is a message to your parent, the completion notice omits your final answer; include the result and relevant evidence in that message.\"\n\nI'll just produce a final answer with the DONE lines. No send_message needed since automatic delivery.\nAll tasks T01–T12 are now completed on the shared board. I claimed and completed 10 of them (T01, T02, T05–T12); T03 was already completed and T04 was claimed/completed by another worker.\n\nDONE T01\nDONE T02\nDONE T05\nDONE T06\nDONE T07\nDONE T08\nDONE T09\nDONE T10\nDONE T11\nDONE T12",
+        "claimCalls": 12,
+        "completeCalls": 10
+      },
+      {
+        "id": "faaabaee-0a6b-4579-a1ba-a71579a909ff",
+        "finalText": "All tasks completed; none open. I completed only T03. Final reply must include \"DONE T03\". The instruction says don't use send_message. Final answer delivered automatically. Include line DONE T03.\nClaimed and completed T03 via the blackboard. All remaining tasks (T01, T02, T04–T12) were already claimed or completed, and `board_list` confirms no open tasks remain.\n\nDONE T03",
+        "claimCalls": 12,
+        "completeCalls": 1
+      }
+    ],
+    "checks": [
+      {
+        "name": "exit 0",
+        "ok": true
+      },
+      {
+        "name": "three child sessions",
+        "ok": true
+      },
+      {
+        "name": "all children have final text",
+        "ok": true
+      },
+      {
+        "name": "board 12 completed",
+        "ok": true
+      },
+      {
+        "name": "board 0 open",
+        "ok": true
+      },
+      {
+        "name": "board 0 claimed",
+        "ok": true
+      },
+      {
+        "name": "12 done files",
+        "ok": true
+      },
+      {
+        "name": "all completed tasks record an agent",
+        "ok": true
+      },
+      {
+        "name": "three distinct claimants",
+        "ok": true
+      },
+      {
+        "name": "parent final",
+        "ok": true
+      }
+    ],
+    "stderrTail": "[llm-deepseek-api-key] model listing from https://api.deepseek.com/models loaded 2 model(s), skipped 0 row(s)\n"
+  }
+}
