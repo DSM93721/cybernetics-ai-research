@@ -9,6 +9,7 @@
 - **REL 机制成立、任务效能未确认**：soft guard、typed feedback、`rel_submit`、turn-stopping steer、数字镜像、`storageDomain` 读写/崩溃/重开均已测；旧任务多次天花板。小样本 BudgetReply：P 1/3 → 反馈-only R 2/3 → 固定外部 gate 3/3 → 自选绑定 S 3/3（S 未优于 F）；不是确认性 R4。
 - **强自控不能主张**：G3 外层不可写 profile/OS 边界被环境阻塞；插件仍是 soft；`storageDomain` 默认 single layout 并发写会丢更新、fork 不自动继承父账本。
 - **后续行为线**：克隆在风险选择上部分趋同、角色/证据异质降重合增覆盖，但质量无提升；GPQA 克隆 meanQ=.875、Q08 四人全错却答案分裂 A/D（答案分歧 ≠ 错误独立）；ARC 方法提示更低重合但更低正确率。C08 观察者效应三次最小 pilot 均 null；C09 A–G checker 21/21、C 真实 trace 结构通过、A 依赖 observer 分区、D 原始 trace 缺字段 UNKNOWN；C07a 回顾 3/3 verifier 找到实质问题。
+- **C09e（判定）**：B 规则 `P(fail) ≥ H(E) − log2 V(G)` 是概率 vs 比特，量纲不成立 → `check.mjs` 的 B 改为 UNKNOWN（detail 保留数值），test 21/21 通过（期望已更新）；不再用 B 判 PASS/VIOLATION。
 - **C04a（设计，未实测）**：algedonic 异常通道契约 v0.1 已冻结（3 类硬触发、lead 为唯一接收者、1 轮=lead 1 step 且 τ→a≤1、回执、漏 1 条即无效）；运行中子代理→lead 的载体尚未验证。
 - **C03a（设计，信度未验）**：GRT 登记卡+盲评 rubric v0.1 已冻结（S/D/G/R/M/O/T 逐槽 1/0/UNKNOWN，无效项记 UNKNOWN 不折算 0）；1 份非盲试评 7/7；κ 未测。
 - **C09d（DONE-PARTIAL）**：D 外部 eval-plan schema + 确定性 checker 完成（fixtures 15/15；零支出→VIOLATION、缺失→UNKNOWN）；C04B 计划 `evalSpend` 空 → UNKNOWN（未跑真实支出）。
