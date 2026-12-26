@@ -1,0 +1,21 @@
+﻿{
+    "startUtc":  "2026-12-26T09:42:24.6442632Z",
+    "files":  [
+                  {
+                      "path":  "research-handoff-language/PREREG-P46.md",
+                      "sha256":  "554c870465766b9068329d30163b14e9db2ed2ad1420a2f4f9e89a3822ade68d"
+                  },
+                  {
+                      "path":  "research-handoff-language/hidden/pilot-keys.json",
+                      "sha256":  "da80532dc998122c6cc48d7e2499a6fd995c94469d9d7ff134587a6fb1f03dfa"
+                  },
+                  {
+                      "path":  "research-handoff-language/experiment/pilot-messages.json",
+                      "sha256":  "c7cdf70376f0388e91145662765f3776171a467b5310378aa421eb5262961997"
+                  },
+                  {
+                      "path":  "research-handoff-language/experiment/pilot-followups.json",
+                      "sha256":  "2ea2498236e801349449d8472a51fc654fc22a7c29a2571f3554cc15cff827af"
+                  }
+              ]
+}

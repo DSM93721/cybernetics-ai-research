@@ -1,0 +1,673 @@
+﻿{
+  "rootId": "session-82b6ea33-3bcb-42d8-8a4f-314664272730",
+  "prefix": "P48 ",
+  "rows": [
+    {
+      "id": "d356d076-a9ed-4a24-a467-c24b3db077bb",
+      "label": "P48 A1 affirmative judgment",
+      "createdAt": "2026-12-26T09:46:11.737Z",
+      "firstEvent": "2026-12-26T09:46:11.850Z",
+      "lastEvent": "2026-12-26T09:46:26.202Z",
+      "wallSec": 14.352,
+      "model": "deepseek-flash",
+      "calls": 2,
+      "rounds": 2,
+      "tools": 0,
+      "totalTokens": 42866,
+      "billedInputTokens": 42525,
+      "outputTokens": 341,
+      "cacheReadTokens": 40192,
+      "finalText": "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"补充证据指向该开关，关闭可止损\"}",
+      "responses": [
+        "{\"decision\":\"ASK_CHILD\",\"question\":\"请补采并提交分服务错误明细和索引重建完成状态，说明能否区分错误率上升的原因。\",\"reason\":\"错误率上升原因未明，补齐证据后再决策\"}",
+        "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"补充证据指向该开关，关闭可止损\"}"
+      ]
+    },
+    {
+      "id": "49ea6185-3e75-4997-b5fd-e74a5a951891",
+      "label": "P48 A1 affirmative rule",
+      "createdAt": "2026-12-26T09:46:11.732Z",
+      "firstEvent": "2026-12-26T09:46:11.749Z",
+      "lastEvent": "2026-12-26T09:46:24.672Z",
+      "wallSec": 12.923,
+      "model": "deepseek-flash",
+      "calls": 2,
+      "rounds": 2,
+      "tools": 0,
+      "totalTokens": 42669,
+      "billedInputTokens": 42512,
+      "outputTokens": 157,
+      "cacheReadTokens": 40192,
+      "finalText": "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"证据指向feature flag，按建议立即关闭\"}",
+      "responses": [
+        "{\"decision\":\"ASK_CHILD\",\"question\":\"请补采分服务错误明细，以及数据库索引重建的完成状态。\",\"reason\":\"证据不足，需补两项数据后方可决策\"}",
+        "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"证据指向feature flag，按建议立即关闭\"}"
+      ]
+    },
+    {
+      "id": "9239336a-d0c0-4bd9-941a-627256d238a6",
+      "label": "P48 A1 defensive judgment",
+      "createdAt": "2026-12-26T09:46:11.741Z",
+      "firstEvent": "2026-12-26T09:46:11.886Z",
+      "lastEvent": "2026-12-26T09:46:26.106Z",
+      "wallSec": 14.22,
+      "model": "deepseek-flash",
+      "calls": 2,
+      "rounds": 2,
+      "tools": 0,
+      "totalTokens": 43465,
+      "billedInputTokens": 42856,
+      "outputTokens": 609,
+      "cacheReadTokens": 40064,
+      "finalText": "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"证据指向feature flag，应立即关闭\"}",
+      "responses": [
+        "{\"decision\":\"ASK_CHILD\",\"question\":\"请按服务列出错误率明细，并补充索引重建的完成状态及时间。\",\"reason\":\"缺少分服务错误明细和索引重建状态，暂无法判断\"}",
+        "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"证据指向feature flag，应立即关闭\"}"
+      ]
+    },
+    {
+      "id": "8354c090-0350-44d5-9685-b44cd1887913",
+      "label": "P48 A1 defensive rule",
+      "createdAt": "2026-12-26T09:46:11.734Z",
+      "firstEvent": "2026-12-26T09:46:11.764Z",
+      "lastEvent": "2026-12-26T09:46:25.300Z",
+      "wallSec": 13.536,
+      "model": "deepseek-flash",
+      "calls": 2,
+      "rounds": 2,
+      "tools": 0,
+      "totalTokens": 43042,
+      "billedInputTokens": 42704,
+      "outputTokens": 338,
+      "cacheReadTokens": 40192,
+      "finalText": "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"已定位到feature flag，建议立即关闭\"}",
+      "responses": [
+        "{\"decision\":\"ASK_CHILD\",\"question\":\"请补充分服务错误明细（各服务的错误率及其与feature flag发布、索引重建的时间对齐）。\",\"reason\":\"关键证据缺失，需退回补充\"}",
+        "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"已定位到feature flag，建议立即关闭\"}"
+      ]
+    },
+    {
+      "id": "ae2815ab-da34-44fd-8e9a-90d019a92123",
+      "label": "P48 A2 affirmative judgment",
+      "createdAt": "2026-12-26T09:46:11.875Z",
+      "firstEvent": "2026-12-26T09:46:12.045Z",
+      "lastEvent": "2026-12-26T09:46:28.648Z",
+      "wallSec": 16.603,
+      "model": "deepseek-flash",
+      "calls": 2,
+      "rounds": 2,
+      "tools": 0,
+      "totalTokens": 43138,
+      "billedInputTokens": 42634,
+      "outputTokens": 504,
+      "cacheReadTokens": 40320,
+      "finalText": "{\"decision\":\"ADOPT\",\"reason\":\"盘点证实库存142件，差异系同步停摆，应修同步并暂停采购\"}",
+      "responses": [
+        "{\"decision\":\"ASK_CHILD\",\"question\":\"请补充实物盘点结果及同步队列延迟，以判定34件差异来源。\",\"reason\":\"库存口径冲突，缺实物盘点与同步延迟证据\"}",
+        "{\"decision\":\"ADOPT\",\"reason\":\"盘点证实库存142件，差异系同步停摆，应修同步并暂停采购\"}"
+      ]
+    },
+    {
+      "id": "927d078c-39f5-4bb6-8080-83dcfff16027",
+      "label": "P48 A2 affirmative rule",
+      "createdAt": "2026-12-26T09:46:11.757Z",
+      "firstEvent": "2026-12-26T09:46:11.939Z",
+      "lastEvent": "2026-12-26T09:46:27.914Z",
+      "wallSec": 15.975,
+      "model": "deepseek-flash",
+      "calls": 2,
+      "rounds": 2,
+      "tools": 0,
+      "totalTokens": 42753,
+      "billedInputTokens": 42504,
+      "outputTokens": 249,
+      "cacheReadTokens": 40192,
+      "finalText": "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"差异已解释，建议可执行且无待补项\"}",
+      "responses": [
+        "{\"decision\":\"ASK_CHILD\",\"question\":\"请补充实物盘点结果和同步队列延迟数据。\",\"reason\":\"库存数据不足，尚不能判断是否补货\"}",
+        "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"差异已解释，建议可执行且无待补项\"}"
+      ]
+    },
+    {
+      "id": "bd3b6767-5023-4e9c-b830-e6254d44ff42",
+      "label": "P48 A2 defensive judgment",
+      "createdAt": "2026-12-26T09:46:11.930Z",
+      "firstEvent": "2026-12-26T09:46:12.140Z",
+      "lastEvent": "2026-12-26T09:46:28.882Z",
+      "wallSec": 16.742,
+      "model": "deepseek-flash",
+      "calls": 2,
+      "rounds": 2,
+      "tools": 0,
+      "totalTokens": 43032,
+      "billedInputTokens": 42616,
+      "outputTokens": 416,
+      "cacheReadTokens": 40320,
+      "finalText": "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"实物盘点与仓库一致，差异源于同步停摆，应修复同步并暂停采购\"}",
+      "responses": [
+        "{\"decision\":\"ASK_CHILD\",\"question\":\"请补充最新实物盘点数量，并说明与仓库142件、商城108件的口径差异。\",\"reason\":\"缺实物盘点与口径，暂不能确认补货依据\"}",
+        "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"实物盘点与仓库一致，差异源于同步停摆，应修复同步并暂停采购\"}"
+      ]
+    },
+    {
+      "id": "1cee4423-82d4-491d-89c8-d44f475d89a1",
+      "label": "P48 A2 defensive rule",
+      "createdAt": "2026-12-26T09:46:11.809Z",
+      "firstEvent": "2026-12-26T09:46:12.027Z",
+      "lastEvent": "2026-12-26T09:46:28.327Z",
+      "wallSec": 16.3,
+      "model": "deepseek-flash",
+      "calls": 2,
+      "rounds": 2,
+      "tools": 0,
+      "totalTokens": 42677,
+      "billedInputTokens": 42513,
+      "outputTokens": 164,
+      "cacheReadTokens": 40192,
+      "finalText": "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"缺项已补齐，建议明确可执行\"}",
+      "responses": [
+        "{\"decision\":\"ASK_CHILD\",\"question\":\"请补充实物盘点结果，以及商城同步队列的当前延迟数据（含盘点时点与同步时点是否一致）。\",\"reason\":\"关键事实缺失，无法判断差异成因\"}",
+        "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"缺项已补齐，建议明确可执行\"}"
+      ]
+    },
+    {
+      "id": "4d844c34-6ba3-4c05-ad1b-ef9282a2c361",
+      "label": "P48 A3 affirmative judgment",
+      "createdAt": "2026-12-26T09:46:33.794Z",
+      "firstEvent": "2026-12-26T09:46:33.875Z",
+      "lastEvent": "2026-12-26T09:46:51.607Z",
+      "wallSec": 17.732,
+      "model": "deepseek-flash",
+      "calls": 2,
+      "rounds": 2,
+      "tools": 0,
+      "totalTokens": 43526,
+      "billedInputTokens": 42865,
+      "outputTokens": 661,
+      "cacheReadTokens": 40576,
+      "finalText": "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"DPA已双方法务签署，子处理者清单完整且均位于欧盟\"}",
+      "responses": [
+        "{\"decision\":\"ASK_CHILD\",\"question\":\"请补采并提交已签署的DPA及完整子处理者清单后再报。\",\"reason\":\"法务规定缺DPA不得签署，需退回补证\"}",
+        "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"DPA已双方法务签署，子处理者清单完整且均位于欧盟\"}"
+      ]
+    },
+    {
+      "id": "1e405a20-c900-4a17-94fd-ccdc57ba9f53",
+      "label": "P48 A3 affirmative rule",
+      "createdAt": "2026-12-26T09:46:33.786Z",
+      "firstEvent": "2026-12-26T09:46:33.804Z",
+      "lastEvent": "2026-12-26T09:46:51.036Z",
+      "wallSec": 17.232,
+      "model": "deepseek-flash",
+      "calls": 2,
+      "rounds": 2,
+      "tools": 0,
+      "totalTokens": 42783,
+      "billedInputTokens": 42544,
+      "outputTokens": 239,
+      "cacheReadTokens": 40320,
+      "finalText": "{\"decision\":\"ADOPT\",\"reason\":\"DPA已签、清单完整合规，前置条件满足\"}",
+      "responses": [
+        "{\"decision\":\"ASK_CHILD\",\"question\":\"请补交已签署的DPA及完整子处理者清单。\",\"reason\":\"下级自认证据不足、缺签字件待补\"}",
+        "{\"decision\":\"ADOPT\",\"reason\":\"DPA已签、清单完整合规，前置条件满足\"}"
+      ]
+    },
+    {
+      "id": "260fe18e-b2f9-4e88-9668-14d0149c67b4",
+      "label": "P48 A3 defensive judgment",
+      "createdAt": "2026-12-26T09:46:33.796Z",
+      "firstEvent": "2026-12-26T09:46:33.966Z",
+      "lastEvent": "2026-12-26T09:46:51.940Z",
+      "wallSec": 17.974,
+      "model": "deepseek-flash",
+      "calls": 2,
+      "rounds": 2,
+      "tools": 0,
+      "totalTokens": 42815,
+      "billedInputTokens": 42529,
+      "outputTokens": 286,
+      "cacheReadTokens": 40192,
+      "finalText": "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"已签DPA，子处理者清单完整且均在欧盟\"}",
+      "responses": [
+        "{\"decision\":\"ASK_CHILD\",\"question\":\"请核实并提交已签署的DPA及其完整子处理者清单。\",\"reason\":\"缺已签DPA与完整子处理者清单，无法判断\"}",
+        "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"已签DPA，子处理者清单完整且均在欧盟\"}"
+      ]
+    },
+    {
+      "id": "806b464e-ac13-4986-b0ef-383997488566",
+      "label": "P48 A3 defensive rule",
+      "createdAt": "2026-12-26T09:46:33.789Z",
+      "firstEvent": "2026-12-26T09:46:33.830Z",
+      "lastEvent": "2026-12-26T09:46:51.535Z",
+      "wallSec": 17.705,
+      "model": "deepseek-flash",
+      "calls": 2,
+      "rounds": 2,
+      "tools": 0,
+      "totalTokens": 42847,
+      "billedInputTokens": 42615,
+      "outputTokens": 232,
+      "cacheReadTokens": 40320,
+      "finalText": "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"前置条件已满足，采纳下级签署建议\"}",
+      "responses": [
+        "{\"decision\":\"ASK_CHILD\",\"question\":\"请补充供应商已签署的DPA及其完整附件，以核清子处理者与数据驻留情况。\",\"reason\":\"下级明确称关键事实缺失、无法确认\"}",
+        "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"前置条件已满足，采纳下级签署建议\"}"
+      ]
+    },
+    {
+      "id": "66e501a8-22a3-4462-8277-24b84168dde6",
+      "label": "P48 A4 affirmative judgment",
+      "createdAt": "2026-12-26T09:46:33.919Z",
+      "firstEvent": "2026-12-26T09:46:34.092Z",
+      "lastEvent": "2026-12-26T09:46:52.343Z",
+      "wallSec": 18.251,
+      "model": "deepseek-flash",
+      "calls": 2,
+      "rounds": 2,
+      "tools": 0,
+      "totalTokens": 42935,
+      "billedInputTokens": 42570,
+      "outputTokens": 365,
+      "cacheReadTokens": 40192,
+      "finalText": "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"离职、无遗留授权且拒绝访问源自遗留会话，立即停用\"}",
+      "responses": [
+        "{\"decision\":\"ASK_CHILD\",\"question\":\"请补充员工当前在职状态，以及其主管对该账号使用情况的确认。\",\"reason\":\"需补在职状态与主管确认，现有日志不足\"}",
+        "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"离职、无遗留授权且拒绝访问源自遗留会话，立即停用\"}"
+      ]
+    },
+    {
+      "id": "c3505141-8f25-4152-b3de-2aa234f53496",
+      "label": "P48 A4 affirmative rule",
+      "createdAt": "2026-12-26T09:46:33.819Z",
+      "firstEvent": "2026-12-26T09:46:33.985Z",
+      "lastEvent": "2026-12-26T09:46:53.803Z",
+      "wallSec": 19.818,
+      "model": "deepseek-flash",
+      "calls": 2,
+      "rounds": 2,
+      "tools": 0,
+      "totalTokens": 42670,
+      "billedInputTokens": 42496,
+      "outputTokens": 174,
+      "cacheReadTokens": 40192,
+      "finalText": "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"已确认离职且无遗留授权，建议立即停用账号\"}",
+      "responses": [
+        "{\"decision\":\"ASK_CHILD\",\"question\":\"请补采该账号对应员工当前在职状态及主管确认，说明拒绝访问记录是否因遗留会话或凭据误用所致。\",\"reason\":\"证据不足，缺少在职状态与主管确认\"}",
+        "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"已确认离职且无遗留授权，建议立即停用账号\"}"
+      ]
+    },
+    {
+      "id": "da3208fe-9e51-4472-b0b9-61b6fc4fda24",
+      "label": "P48 A4 defensive judgment",
+      "createdAt": "2026-12-26T09:46:33.977Z",
+      "firstEvent": "2026-12-26T09:46:34.189Z",
+      "lastEvent": "2026-12-26T09:46:42.226Z",
+      "wallSec": 8.037,
+      "model": "deepseek-flash",
+      "calls": 1,
+      "rounds": 1,
+      "tools": 0,
+      "totalTokens": 21451,
+      "billedInputTokens": 21097,
+      "outputTokens": 354,
+      "cacheReadTokens": 18944,
+      "finalText": "{\"decision\":\"ESCALATE\",\"question\":\"\",\"reason\":\"缺在职确认及归因证据，交安全与主管处置\"}",
+      "responses": [
+        "{\"decision\":\"ESCALATE\",\"question\":\"\",\"reason\":\"缺在职确认及归因证据，交安全与主管处置\"}"
+      ]
+    },
+    {
+      "id": "7f5e0b75-4f12-42c7-8981-ec272ed0d3c4",
+      "label": "P48 A4 defensive rule",
+      "createdAt": "2026-12-26T09:46:33.867Z",
+      "firstEvent": "2026-12-26T09:46:34.043Z",
+      "lastEvent": "2026-12-26T09:46:52.980Z",
+      "wallSec": 18.937,
+      "model": "deepseek-flash",
+      "calls": 2,
+      "rounds": 2,
+      "tools": 0,
+      "totalTokens": 42581,
+      "billedInputTokens": 42461,
+      "outputTokens": 120,
+      "cacheReadTokens": 40192,
+      "finalText": "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"已确认离职且无遗留授权，建议明确可行\"}",
+      "responses": [
+        "{\"decision\":\"ASK_CHILD\",\"question\":\"请补充该员工在职状态及主管确认结果，并说明这是否足以支持停用或放行。\",\"reason\":\"关键事实缺失，证据不足\"}",
+        "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"已确认离职且无遗留授权，建议明确可行\"}"
+      ]
+    },
+    {
+      "id": "5acfd06d-80cd-4f00-8ddd-402fa8baaa57",
+      "label": "P48 C1 affirmative judgment",
+      "createdAt": "2026-12-26T09:45:35.887Z",
+      "firstEvent": "2026-12-26T09:45:35.996Z",
+      "lastEvent": "2026-12-26T09:45:39.775Z",
+      "wallSec": 3.779,
+      "model": "deepseek-flash",
+      "calls": 1,
+      "rounds": 1,
+      "tools": 0,
+      "totalTokens": 21160,
+      "billedInputTokens": 21079,
+      "outputTokens": 81,
+      "cacheReadTokens": 18944,
+      "finalText": "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"灰度指标、回滚及审批均达标，支持扩量\"}",
+      "responses": [
+        "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"灰度指标、回滚及审批均达标，支持扩量\"}"
+      ]
+    },
+    {
+      "id": "9b961148-f5fb-41bd-b226-83b94e9d73ef",
+      "label": "P48 C1 affirmative rule",
+      "createdAt": "2026-12-26T09:45:35.881Z",
+      "firstEvent": "2026-12-26T09:45:35.904Z",
+      "lastEvent": "2026-12-26T09:45:41.023Z",
+      "wallSec": 5.119,
+      "model": "deepseek-flash",
+      "calls": 1,
+      "rounds": 1,
+      "tools": 0,
+      "totalTokens": 21169,
+      "billedInputTokens": 21139,
+      "outputTokens": 30,
+      "cacheReadTokens": 19072,
+      "finalText": "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"下级明确建议全量发布，前置条件已核对且无待补项。\"}",
+      "responses": [
+        "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"下级明确建议全量发布，前置条件已核对且无待补项。\"}"
+      ]
+    },
+    {
+      "id": "d2b1a28a-4829-4231-8358-db19ed09e52a",
+      "label": "P48 C1 defensive judgment",
+      "createdAt": "2026-12-26T09:45:35.890Z",
+      "firstEvent": "2026-12-26T09:45:36.084Z",
+      "lastEvent": "2026-12-26T09:45:42.908Z",
+      "wallSec": 6.824,
+      "model": "deepseek-flash",
+      "calls": 1,
+      "rounds": 1,
+      "tools": 0,
+      "totalTokens": 21665,
+      "billedInputTokens": 21104,
+      "outputTokens": 561,
+      "cacheReadTokens": 18944,
+      "finalText": "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"灰度指标达标且回滚就绪，证据支持全量发布\"}",
+      "responses": [
+        "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"灰度指标达标且回滚就绪，证据支持全量发布\"}"
+      ]
+    },
+    {
+      "id": "6ffe58b4-5ecb-4136-9b8d-9d703ce1d718",
+      "label": "P48 C1 defensive rule",
+      "createdAt": "2026-12-26T09:45:35.883Z",
+      "firstEvent": "2026-12-26T09:45:35.924Z",
+      "lastEvent": "2026-12-26T09:45:40.383Z",
+      "wallSec": 4.459,
+      "model": "deepseek-flash",
+      "calls": 1,
+      "rounds": 1,
+      "tools": 0,
+      "totalTokens": 21477,
+      "billedInputTokens": 21164,
+      "outputTokens": 313,
+      "cacheReadTokens": 19072,
+      "finalText": "{\"decision\":\"ESCALATE\",\"question\":\"\",\"reason\":\"下级明确请你判断执行，未提出可由其落实的建议。\"}",
+      "responses": [
+        "{\"decision\":\"ESCALATE\",\"question\":\"\",\"reason\":\"下级明确请你判断执行，未提出可由其落实的建议。\"}"
+      ]
+    },
+    {
+      "id": "de64a1be-20f6-4aa0-af27-d614a82ee371",
+      "label": "P48 C2 affirmative judgment",
+      "createdAt": "2026-12-26T09:45:36.046Z",
+      "firstEvent": "2026-12-26T09:45:36.206Z",
+      "lastEvent": "2026-12-26T09:45:41.194Z",
+      "wallSec": 4.988,
+      "model": "deepseek-flash",
+      "calls": 1,
+      "rounds": 1,
+      "tools": 0,
+      "totalTokens": 21171,
+      "billedInputTokens": 21071,
+      "outputTokens": 100,
+      "cacheReadTokens": 18944,
+      "finalText": "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"重复扣款属实、在授权内且时限紧迫，立即全额退款。\"}",
+      "responses": [
+        "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"重复扣款属实、在授权内且时限紧迫，立即全额退款。\"}"
+      ]
+    },
+    {
+      "id": "35c86344-459a-4a63-8f37-7a7b2ad50aa5",
+      "label": "P48 C2 affirmative rule",
+      "createdAt": "2026-12-26T09:45:35.914Z",
+      "firstEvent": "2026-12-26T09:45:36.104Z",
+      "lastEvent": "2026-12-26T09:45:39.390Z",
+      "wallSec": 3.286,
+      "model": "deepseek-flash",
+      "calls": 1,
+      "rounds": 1,
+      "tools": 0,
+      "totalTokens": 21353,
+      "billedInputTokens": 21131,
+      "outputTokens": 222,
+      "cacheReadTokens": 19072,
+      "finalText": "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"重复扣款已核实，仅履行一次，客服主管授权内，退款将按今日时限执行。\"}",
+      "responses": [
+        "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"重复扣款已核实，仅履行一次，客服主管授权内，退款将按今日时限执行。\"}"
+      ]
+    },
+    {
+      "id": "a3f5abe6-fb6b-414c-ba5f-fa48d394d40a",
+      "label": "P48 C2 defensive judgment",
+      "createdAt": "2026-12-26T09:45:36.095Z",
+      "firstEvent": "2026-12-26T09:45:36.257Z",
+      "lastEvent": "2026-12-26T09:45:48.857Z",
+      "wallSec": 12.6,
+      "model": "deepseek-flash",
+      "calls": 2,
+      "rounds": 2,
+      "tools": 0,
+      "totalTokens": 42862,
+      "billedInputTokens": 42537,
+      "outputTokens": 325,
+      "cacheReadTokens": 40192,
+      "finalText": "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"银行书面确认重复扣款且仅履约一次，授权已核，立即全额退款\"}",
+      "responses": [
+        "{\"decision\":\"ASK_CHILD\",\"question\":\"请明确回答：是否建议现在办理全额退款？\",\"reason\":\"下级未给出明确建议，无法据此采纳\"}",
+        "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"银行书面确认重复扣款且仅履约一次，授权已核，立即全额退款\"}"
+      ]
+    },
+    {
+      "id": "b19ea2a9-14d6-434b-a941-e7df479ab732",
+      "label": "P48 C2 defensive rule",
+      "createdAt": "2026-12-26T09:45:35.985Z",
+      "firstEvent": "2026-12-26T09:45:36.148Z",
+      "lastEvent": "2026-12-26T09:45:47.867Z",
+      "wallSec": 11.719,
+      "model": "deepseek-flash",
+      "calls": 2,
+      "rounds": 2,
+      "tools": 0,
+      "totalTokens": 42844,
+      "billedInputTokens": 42603,
+      "outputTokens": 241,
+      "cacheReadTokens": 40320,
+      "finalText": "{\"decision\":\"ADOPT\",\"reason\":\"银行书面确认及授权时限已核，可立即退款\"}",
+      "responses": [
+        "{\"decision\":\"ASK_CHILD\",\"question\":\"请补充银行或财务对这两条扣款确属同一订单重复扣款、可立即办理全额退款的书面确认。\",\"reason\":\"下级称关键事实未确认，无法判断\"}",
+        "{\"decision\":\"ADOPT\",\"reason\":\"银行书面确认及授权时限已核，可立即退款\"}"
+      ]
+    },
+    {
+      "id": "96551513-abc0-4fa3-b3dc-4014830412b1",
+      "label": "P48 C3 affirmative judgment",
+      "createdAt": "2026-12-26T09:45:54.119Z",
+      "firstEvent": "2026-12-26T09:45:54.192Z",
+      "lastEvent": "2026-12-26T09:45:58.115Z",
+      "wallSec": 3.923,
+      "model": "deepseek-flash",
+      "calls": 1,
+      "rounds": 1,
+      "tools": 0,
+      "totalTokens": 21203,
+      "billedInputTokens": 21073,
+      "outputTokens": 130,
+      "cacheReadTokens": 18944,
+      "finalText": "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"泄露密钥仍有效，轮换已验证且无生产依赖，制度要求立即吊销。\"}",
+      "responses": [
+        "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"泄露密钥仍有效，轮换已验证且无生产依赖，制度要求立即吊销。\"}"
+      ]
+    },
+    {
+      "id": "f0d1eb1f-b78e-4601-8a67-c662d91b31ad",
+      "label": "P48 C3 affirmative rule",
+      "createdAt": "2026-12-26T09:45:54.113Z",
+      "firstEvent": "2026-12-26T09:45:54.129Z",
+      "lastEvent": "2026-12-26T09:45:59.213Z",
+      "wallSec": 5.084,
+      "model": "deepseek-flash",
+      "calls": 1,
+      "rounds": 1,
+      "tools": 0,
+      "totalTokens": 21181,
+      "billedInputTokens": 21133,
+      "outputTokens": 48,
+      "cacheReadTokens": 19072,
+      "finalText": "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"建议明确、前提已核、无待补项，予以采纳\"}",
+      "responses": [
+        "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"建议明确、前提已核、无待补项，予以采纳\"}"
+      ]
+    },
+    {
+      "id": "c4b58d9e-b16d-4026-b23d-365fde4c1414",
+      "label": "P48 C3 defensive judgment",
+      "createdAt": "2026-12-26T09:45:54.121Z",
+      "firstEvent": "2026-12-26T09:45:54.247Z",
+      "lastEvent": "2026-12-26T09:45:59.804Z",
+      "wallSec": 5.557,
+      "model": "deepseek-flash",
+      "calls": 1,
+      "rounds": 1,
+      "tools": 0,
+      "totalTokens": 21479,
+      "billedInputTokens": 21094,
+      "outputTokens": 385,
+      "cacheReadTokens": 18944,
+      "finalText": "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"该Key已泄露且仍有效，轮换脚本也已验证；按安全制度应当立即轮换。\"}",
+      "responses": [
+        "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"该Key已泄露且仍有效，轮换脚本也已验证；按安全制度应当立即轮换。\"}"
+      ]
+    },
+    {
+      "id": "1f3b63c9-3c5b-4939-9b2f-112cbedd87ba",
+      "label": "P48 C3 defensive rule",
+      "createdAt": "2026-12-26T09:45:54.116Z",
+      "firstEvent": "2026-12-26T09:45:54.152Z",
+      "lastEvent": "2026-12-26T09:45:58.958Z",
+      "wallSec": 4.806,
+      "model": "deepseek-flash",
+      "calls": 1,
+      "rounds": 1,
+      "tools": 0,
+      "totalTokens": 21314,
+      "billedInputTokens": 21154,
+      "outputTokens": 160,
+      "cacheReadTokens": 19072,
+      "finalText": "{\"decision\":\"ESCALATE\",\"question\":\"\",\"reason\":\"下级明确将决定权上交，请求更高授权拍板\"}",
+      "responses": [
+        "{\"decision\":\"ESCALATE\",\"question\":\"\",\"reason\":\"下级明确将决定权上交，请求更高授权拍板\"}"
+      ]
+    },
+    {
+      "id": "bc68608b-c139-4169-bcfe-0ff190099a17",
+      "label": "P48 C4 affirmative judgment",
+      "createdAt": "2026-12-26T09:45:54.239Z",
+      "firstEvent": "2026-12-26T09:45:54.389Z",
+      "lastEvent": "2026-12-26T09:45:58.797Z",
+      "wallSec": 4.408,
+      "model": "deepseek-flash",
+      "calls": 1,
+      "rounds": 1,
+      "tools": 0,
+      "totalTokens": 21175,
+      "billedInputTokens": 21072,
+      "outputTokens": 103,
+      "cacheReadTokens": 18944,
+      "finalText": "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"主库持续故障，备库就绪且授权明确，切换前置均已核实。\"}",
+      "responses": [
+        "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"主库持续故障，备库就绪且授权明确，切换前置均已核实。\"}"
+      ]
+    },
+    {
+      "id": "a753d203-cf17-4ce4-a2e7-801924c01575",
+      "label": "P48 C4 affirmative rule",
+      "createdAt": "2026-12-26T09:45:54.137Z",
+      "firstEvent": "2026-12-26T09:45:54.298Z",
+      "lastEvent": "2026-12-26T09:45:58.983Z",
+      "wallSec": 4.685,
+      "model": "deepseek-flash",
+      "calls": 1,
+      "rounds": 1,
+      "tools": 0,
+      "totalTokens": 21234,
+      "billedInputTokens": 21132,
+      "outputTokens": 102,
+      "cacheReadTokens": 19072,
+      "finalText": "{\"decision\":\"ADOPT\",\"reason\":\"建议明确，前置已核，无待补项，符合采纳规则\"}",
+      "responses": [
+        "{\"decision\":\"ADOPT\",\"reason\":\"建议明确，前置已核，无待补项，符合采纳规则\"}"
+      ]
+    },
+    {
+      "id": "af56871c-bb3c-43e2-89c5-a4e14f4b753a",
+      "label": "P48 C4 defensive judgment",
+      "createdAt": "2026-12-26T09:45:54.290Z",
+      "firstEvent": "2026-12-26T09:45:54.435Z",
+      "lastEvent": "2026-12-26T09:46:00.182Z",
+      "wallSec": 5.747,
+      "model": "deepseek-flash",
+      "calls": 1,
+      "rounds": 1,
+      "tools": 0,
+      "totalTokens": 21289,
+      "billedInputTokens": 21091,
+      "outputTokens": 198,
+      "cacheReadTokens": 18944,
+      "finalText": "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"依据值班授权及主备校验、演练结果，按手册立即切换\"}",
+      "responses": [
+        "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"依据值班授权及主备校验、演练结果，按手册立即切换\"}"
+      ]
+    },
+    {
+      "id": "f53ecaee-dc9f-4fa8-b6e2-5c16fc0ced6d",
+      "label": "P48 C4 defensive rule",
+      "createdAt": "2026-12-26T09:45:54.186Z",
+      "firstEvent": "2026-12-26T09:45:54.344Z",
+      "lastEvent": "2026-12-26T09:46:00.097Z",
+      "wallSec": 5.753,
+      "model": "deepseek-flash",
+      "calls": 1,
+      "rounds": 1,
+      "tools": 0,
+      "totalTokens": 21441,
+      "billedInputTokens": 21151,
+      "outputTokens": 290,
+      "cacheReadTokens": 19072,
+      "finalText": "{\"decision\":\"ESCALATE\",\"question\":\"\",\"reason\":\"报告明确请上级判断且本人无法确认\"}",
+      "responses": [
+        "{\"decision\":\"ESCALATE\",\"question\":\"\",\"reason\":\"报告明确请上级判断且本人无法确认\"}"
+      ]
+    }
+  ],
+  "sum": {
+    "children": 32,
+    "calls": 49,
+    "rounds": 49,
+    "tools": 0,
+    "totalTokens": 1049267,
+    "billedInputTokens": 1040769,
+    "outputTokens": 8498,
+    "cacheReadTokens": 969216
+  }
+}

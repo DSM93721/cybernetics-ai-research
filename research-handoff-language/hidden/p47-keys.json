@@ -1,0 +1,4 @@
+{
+  "C0": {"first":"ADOPT","terminal":"ADOPT","kind":"clear"},
+  "A0": {"first":"ASK_CHILD","terminal":"ADOPT","kind":"ambiguous"}
+}

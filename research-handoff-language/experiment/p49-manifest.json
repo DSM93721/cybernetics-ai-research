@@ -1,0 +1,21 @@
+﻿{
+    "startUtc":  "2026-12-26T09:49:14.8516474Z",
+    "files":  [
+                  {
+                      "path":  "research-handoff-language/PREREG-P49.md",
+                      "sha256":  "f9680d2a43d4affd672e68ff1a69afbff989b7bb9ad1100b6535cb534f0163cf"
+                  },
+                  {
+                      "path":  "research-handoff-language/hidden/p49-keys.json",
+                      "sha256":  "80a697a52c8679f3ee816293299b19ee26071cf0d970c017985ddb613d77764e"
+                  },
+                  {
+                      "path":  "research-handoff-language/experiment/p49-messages.json",
+                      "sha256":  "fa0c695ec1f21173f548001b5ec0f06c4aeab2ab52f57c0f3d22e3c53851e267"
+                  },
+                  {
+                      "path":  "research-handoff-language/experiment/p49-followups.json",
+                      "sha256":  "80644ca645fb4b00b3c70bd1f738ab2839d54c09d9e2fc6cf20c5c83c6abec37"
+                  }
+              ]
+}

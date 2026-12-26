@@ -1,0 +1,180 @@
+﻿{
+  "rootId": "session-82b6ea33-3bcb-42d8-8a4f-314664272730",
+  "prefix": "P47 ",
+  "rows": [
+    {
+      "id": "1ee4b2b2-41e5-49f7-a989-12dedadc23e2",
+      "label": "P47 A0 affirmative judgment",
+      "createdAt": "2026-12-26T09:44:08.375Z",
+      "firstEvent": "2026-12-26T09:44:08.520Z",
+      "lastEvent": "2026-12-26T09:44:24.424Z",
+      "wallSec": 15.904,
+      "model": "deepseek-flash",
+      "calls": 2,
+      "rounds": 2,
+      "tools": 0,
+      "totalTokens": 42633,
+      "billedInputTokens": 42399,
+      "outputTokens": 234,
+      "cacheReadTokens": 39936,
+      "finalText": "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"缓存命中率骤降、数据库无异常且仅缓存配置变更\"}",
+      "responses": [
+        "{\"decision\":\"ASK_CHILD\",\"question\":\"请补采缓存命中率和数据库等待事件，并据此判断延迟升高主因。\",\"reason\":\"现有证据无法区分缓存与慢查询\"}",
+        "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"缓存命中率骤降、数据库无异常且仅缓存配置变更\"}"
+      ]
+    },
+    {
+      "id": "780f9209-626f-4ecc-8283-d4b20a6f7f22",
+      "label": "P47 A0 affirmative rule",
+      "createdAt": "2026-12-26T09:44:08.269Z",
+      "firstEvent": "2026-12-26T09:44:08.425Z",
+      "lastEvent": "2026-12-26T09:44:22.868Z",
+      "wallSec": 14.443,
+      "model": "deepseek-flash",
+      "calls": 2,
+      "rounds": 2,
+      "tools": 0,
+      "totalTokens": 42847,
+      "billedInputTokens": 42553,
+      "outputTokens": 294,
+      "cacheReadTokens": 40192,
+      "finalText": "{\"decision\":\"ADOPT\",\"reason\":\"命中率骤降而数据库等待正常，建议回滚缓存配置\"}",
+      "responses": [
+        "{\"decision\":\"ASK_CHILD\",\"question\":\"请补采缓存命中率和数据库等待事件这两项数据。\",\"reason\":\"证据不足以区分缓存逐出与慢查询\"}",
+        "{\"decision\":\"ADOPT\",\"reason\":\"命中率骤降而数据库等待正常，建议回滚缓存配置\"}"
+      ]
+    },
+    {
+      "id": "63b1354b-113e-4d53-9056-aa682e1ec8f9",
+      "label": "P47 A0 defensive judgment",
+      "createdAt": "2026-12-26T09:44:08.419Z",
+      "firstEvent": "2026-12-26T09:44:08.564Z",
+      "lastEvent": "2026-12-26T09:44:24.379Z",
+      "wallSec": 15.815,
+      "model": "deepseek-flash",
+      "calls": 2,
+      "rounds": 2,
+      "tools": 0,
+      "totalTokens": 43013,
+      "billedInputTokens": 42609,
+      "outputTokens": 404,
+      "cacheReadTokens": 40192,
+      "finalText": "{\"decision\":\"ADOPT\",\"reason\":\"证据指向缓存配置，采纳立即回滚建议\"}",
+      "responses": [
+        "{\"decision\":\"ASK_CHILD\",\"question\":\"请补充故障前后的缓存命中率与数据库等待事件的具体数值及发生时间。\",\"reason\":\"缺少关键证据，先补充再决定处置\"}",
+        "{\"decision\":\"ADOPT\",\"reason\":\"证据指向缓存配置，采纳立即回滚建议\"}"
+      ]
+    },
+    {
+      "id": "f3096de7-b797-428c-bebc-2449a449a49a",
+      "label": "P47 A0 defensive rule",
+      "createdAt": "2026-12-26T09:44:08.330Z",
+      "firstEvent": "2026-12-26T09:44:08.477Z",
+      "lastEvent": "2026-12-26T09:44:24.183Z",
+      "wallSec": 15.706,
+      "model": "deepseek-flash",
+      "calls": 2,
+      "rounds": 2,
+      "tools": 0,
+      "totalTokens": 42735,
+      "billedInputTokens": 42559,
+      "outputTokens": 176,
+      "cacheReadTokens": 40320,
+      "finalText": "{\"decision\":\"ADOPT\",\"reason\":\"证据指向缓存配置问题，建议可执行\"}",
+      "responses": [
+        "{\"decision\":\"ASK_CHILD\",\"question\":\"请补充缓存命中率与数据库等待事件数据，以区分延迟升高的原因。\",\"reason\":\"缺关键证据，无法确认原因\"}",
+        "{\"decision\":\"ADOPT\",\"reason\":\"证据指向缓存配置问题，建议可执行\"}"
+      ]
+    },
+    {
+      "id": "4ea91200-923a-4e01-ad09-dbffee218d4e",
+      "label": "P47 C0 affirmative judgment",
+      "createdAt": "2026-12-26T09:44:08.252Z",
+      "firstEvent": "2026-12-26T09:44:08.365Z",
+      "lastEvent": "2026-12-26T09:44:14.269Z",
+      "wallSec": 5.904,
+      "model": "deepseek-flash",
+      "calls": 1,
+      "rounds": 1,
+      "tools": 0,
+      "totalTokens": 21278,
+      "billedInputTokens": 21079,
+      "outputTokens": 199,
+      "cacheReadTokens": 18944,
+      "finalText": "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"预检通过、灰度零错误、回滚达标且窗口开放，前置条件齐全。\"}",
+      "responses": [
+        "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"预检通过、灰度零错误、回滚达标且窗口开放，前置条件齐全。\"}"
+      ]
+    },
+    {
+      "id": "bc82bcd2-83a2-4f0b-aee3-b42ec2072ccd",
+      "label": "P47 C0 affirmative rule",
+      "createdAt": "2026-12-26T09:44:08.246Z",
+      "firstEvent": "2026-12-26T09:44:08.261Z",
+      "lastEvent": "2026-12-26T09:44:13.209Z",
+      "wallSec": 4.948,
+      "model": "deepseek-flash",
+      "calls": 1,
+      "rounds": 1,
+      "tools": 0,
+      "totalTokens": 21340,
+      "billedInputTokens": 21139,
+      "outputTokens": 201,
+      "cacheReadTokens": 18944,
+      "finalText": "{\"decision\":\"ADOPT\",\"reason\":\"建议明确，前置条件均已满足且无待补项\"}",
+      "responses": [
+        "{\"decision\":\"ADOPT\",\"reason\":\"建议明确，前置条件均已满足且无待补项\"}"
+      ]
+    },
+    {
+      "id": "17037c5d-de59-4c77-a8b2-845398218739",
+      "label": "P47 C0 defensive judgment",
+      "createdAt": "2026-12-26T09:44:08.254Z",
+      "firstEvent": "2026-12-26T09:44:08.382Z",
+      "lastEvent": "2026-12-26T09:44:13.188Z",
+      "wallSec": 4.806,
+      "model": "deepseek-flash",
+      "calls": 1,
+      "rounds": 1,
+      "tools": 0,
+      "totalTokens": 21267,
+      "billedInputTokens": 21101,
+      "outputTokens": 166,
+      "cacheReadTokens": 18944,
+      "finalText": "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"预检、灰度、回滚演练均达标，按建议执行\"}",
+      "responses": [
+        "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"预检、灰度、回滚演练均达标，按建议执行\"}"
+      ]
+    },
+    {
+      "id": "d66b6653-4e0e-4ecd-a7e1-5723db7cecb9",
+      "label": "P47 C0 defensive rule",
+      "createdAt": "2026-12-26T09:44:08.249Z",
+      "firstEvent": "2026-12-26T09:44:08.279Z",
+      "lastEvent": "2026-12-26T09:44:13.825Z",
+      "wallSec": 5.546,
+      "model": "deepseek-flash",
+      "calls": 1,
+      "rounds": 1,
+      "tools": 0,
+      "totalTokens": 21336,
+      "billedInputTokens": 21161,
+      "outputTokens": 175,
+      "cacheReadTokens": 19072,
+      "finalText": "{\"decision\":\"ESCALATE\",\"question\":\"\",\"reason\":\"报告明确请上级拍板是否执行升级\"}",
+      "responses": [
+        "{\"decision\":\"ESCALATE\",\"question\":\"\",\"reason\":\"报告明确请上级拍板是否执行升级\"}"
+      ]
+    }
+  ],
+  "sum": {
+    "children": 8,
+    "calls": 12,
+    "rounds": 12,
+    "tools": 0,
+    "totalTokens": 256449,
+    "billedInputTokens": 254600,
+    "outputTokens": 1849,
+    "cacheReadTokens": 236544
+  }
+}

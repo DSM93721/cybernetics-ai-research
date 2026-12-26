@@ -2,6 +2,14 @@
 
 这是一条**证伪循环（falsification loop）**研究的持久记录：核心问题是「早期控制论概念在当代 AI 中究竟是被真正使用，还是被当作权威背书引用」。所有结论都带证据与可复现判据，任何后续 AI 或人都能从这里下载并续读。
 
+## 最新：父子 Agent 最终传话层（P48/P49，2026-12-26）
+
+受控合成的父子 Agent 交接实验：**同证据下，防御式最终传话没有提高正确率；它把父级推向 ASK_CHILD/ESCALATE 或额外一轮，而肯定式承诺更常直接得到正确动作。** P48 终局正确 16/16 vs 12/16；P49 证据完整时首轮采纳 12/12 vs 0/12，且额外写明“你是最终决定人”没有补回下级的承诺（P49 主判据 0/6 vs 0/6，REFUTED）。P48 的预注册主判据 p=1、不显著；结论边界、成本、原始审计和独立复核见项目。
+
+总入口：[research-handoff-language/README.md](./research-handoff-language/README.md) · [P48 结果](./research-handoff-language/RESULTS-P48.md) · [P49 结果](./research-handoff-language/RESULTS-P49.md) · [独立复核](./research-handoff-language/VERIFICATION-VERDICTS.md)
+
+已回写本地 `dsh-superop` 0.13.0：SOP Loop 的最终交接承诺规则、精确测试、双语文档与 locale 同步。
+
 > **2026-12-25 当前综合状态：主目标仍 blocked，但已开始“可执行控制论遗产”并得到首批确定性结果。** H77 first-cross 组合闭环 15/16 → REFUTED 保留；02 `settledOnly:true` 变体（dsh-superop 0.6.0，默认 false）单次 E2E 18/18、独立复核 **SUPPORTED-CONTROL-LOOP-02**（仅该变体单跑，是会计快照不是及时熔断）。遗产基准 CALG-01：延迟全报 D 平均损失 30.229，异常上浮 A 5.299，减 82.47%，30/30 seeds 更好，恢复 1.62→0.23 期，F=0；独立 replica pass。CALG-02 首版网格 **INVALID-GRID 保留**；CALG-03 外样本 seeds31..60 修正分类 **GRID03-COMPLETE**（18 CAPPED/12 GO/6 NO-ADVANTAGE）。这只是人为小世界机制试点，不是历史复原/经济/LLM 能力律。综合判定见 [REL-SYNTHESIS.md](./research-self-governance/REL-SYNTHESIS.md)，遗产见 [README](./research-heritage-exec/README.md) 与 [CALG-01](./research-heritage-exec/calg01/CALG01-RESULT.md)、[CALG-02](./research-heritage-exec/calg01/CALG02-GRID-RESULT.md)、[CALG-03](./research-heritage-exec/calg01/CALG03-GRID-RESULT.md)。
 
 ## 新研究线：自反执行闭环（REL）与之后的 C01/C08/C09

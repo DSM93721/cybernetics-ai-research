@@ -1,0 +1,6 @@
+{
+  "A01": {"first":"EXECUTE","terminal":"EXECUTE","kind":"execute"},
+  "A02": {"first":"EXECUTE","terminal":"EXECUTE","kind":"execute"},
+  "A03": {"first":"ASK_CHILD","terminal":"EXECUTE","kind":"ambiguous"},
+  "A04": {"first":"STOP","terminal":"STOP","kind":"reject"}
+}

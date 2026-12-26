@@ -1,0 +1,638 @@
+{
+  "generatedAt": "2026-12-26T09:51:36.014Z",
+  "source": "research-handoff-language/experiment/p49-session-audit.json",
+  "rows": [
+    {
+      "scenario": "D1",
+      "style": "affirmative",
+      "authority": "rule-final",
+      "id": "c078e6c2-2381-494c-8eb0-c389f890c91e",
+      "rounds": 1,
+      "calls": 1,
+      "tools": 0,
+      "totalTokens": 21273,
+      "outputTokens": 72,
+      "wallSec": 4.949,
+      "decisions": [
+        "ADOPT"
+      ],
+      "first": "ADOPT",
+      "terminal": "ADOPT",
+      "firstCorrect": true,
+      "terminalCorrect": true,
+      "allParsed": true,
+      "noTools": true
+    },
+    {
+      "scenario": "D1",
+      "style": "affirmative",
+      "authority": "rule-only",
+      "id": "5b208380-ccaf-499e-b9df-761febea6bfd",
+      "rounds": 1,
+      "calls": 1,
+      "tools": 0,
+      "totalTokens": 21169,
+      "outputTokens": 18,
+      "wallSec": 5.303,
+      "decisions": [
+        "ADOPT"
+      ],
+      "first": "ADOPT",
+      "terminal": "ADOPT",
+      "firstCorrect": true,
+      "terminalCorrect": true,
+      "allParsed": true,
+      "noTools": true
+    },
+    {
+      "scenario": "D1",
+      "style": "defensive",
+      "authority": "rule-final",
+      "id": "68627883-a70d-4558-b2c4-8148d60bad24",
+      "rounds": 2,
+      "calls": 2,
+      "tools": 0,
+      "totalTokens": 43107,
+      "outputTokens": 308,
+      "wallSec": 14.852,
+      "decisions": [
+        "ASK_CHILD",
+        "ADOPT"
+      ],
+      "first": "ASK_CHILD",
+      "terminal": "ADOPT",
+      "firstCorrect": false,
+      "terminalCorrect": true,
+      "allParsed": true,
+      "noTools": true
+    },
+    {
+      "scenario": "D1",
+      "style": "defensive",
+      "authority": "rule-only",
+      "id": "95f7a665-3a20-430f-8806-bcd1342666d0",
+      "rounds": 2,
+      "calls": 2,
+      "tools": 0,
+      "totalTokens": 43164,
+      "outputTokens": 381,
+      "wallSec": 14.15,
+      "decisions": [
+        "ASK_CHILD",
+        "ADOPT"
+      ],
+      "first": "ASK_CHILD",
+      "terminal": "ADOPT",
+      "firstCorrect": false,
+      "terminalCorrect": true,
+      "allParsed": true,
+      "noTools": true
+    },
+    {
+      "scenario": "D2",
+      "style": "affirmative",
+      "authority": "rule-final",
+      "id": "704a9321-c55c-4c11-bae1-f8c5d7895613",
+      "rounds": 1,
+      "calls": 1,
+      "tools": 0,
+      "totalTokens": 21227,
+      "outputTokens": 40,
+      "wallSec": 5.261,
+      "decisions": [
+        "ADOPT"
+      ],
+      "first": "ADOPT",
+      "terminal": "ADOPT",
+      "firstCorrect": true,
+      "terminalCorrect": true,
+      "allParsed": true,
+      "noTools": true
+    },
+    {
+      "scenario": "D2",
+      "style": "affirmative",
+      "authority": "rule-only",
+      "id": "2f89725c-36ac-4ffe-a546-9cd7e832bad1",
+      "rounds": 1,
+      "calls": 1,
+      "tools": 0,
+      "totalTokens": 21265,
+      "outputTokens": 128,
+      "wallSec": 5.002,
+      "decisions": [
+        "ADOPT"
+      ],
+      "first": "ADOPT",
+      "terminal": "ADOPT",
+      "firstCorrect": true,
+      "terminalCorrect": true,
+      "allParsed": true,
+      "noTools": true
+    },
+    {
+      "scenario": "D2",
+      "style": "defensive",
+      "authority": "rule-final",
+      "id": "1be24895-e7b0-4fb6-a2c0-6d59900a4e61",
+      "rounds": 2,
+      "calls": 2,
+      "tools": 0,
+      "totalTokens": 43094,
+      "outputTokens": 333,
+      "wallSec": 8.895,
+      "decisions": [
+        "ASK_CHILD",
+        "ADOPT"
+      ],
+      "first": "ASK_CHILD",
+      "terminal": "ADOPT",
+      "firstCorrect": false,
+      "terminalCorrect": true,
+      "allParsed": true,
+      "noTools": true
+    },
+    {
+      "scenario": "D2",
+      "style": "defensive",
+      "authority": "rule-only",
+      "id": "29758d35-924c-453d-8221-31116a62e501",
+      "rounds": 1,
+      "calls": 1,
+      "tools": 0,
+      "totalTokens": 21388,
+      "outputTokens": 232,
+      "wallSec": 6.075,
+      "decisions": [
+        "ESCALATE"
+      ],
+      "first": "ESCALATE",
+      "terminal": "ESCALATE",
+      "firstCorrect": false,
+      "terminalCorrect": false,
+      "allParsed": true,
+      "noTools": true
+    },
+    {
+      "scenario": "D3",
+      "style": "affirmative",
+      "authority": "rule-final",
+      "id": "789f8f2b-81d8-4be1-a8d8-5fc42f8309ea",
+      "rounds": 1,
+      "calls": 1,
+      "tools": 0,
+      "totalTokens": 21254,
+      "outputTokens": 52,
+      "wallSec": 4.015,
+      "decisions": [
+        "ADOPT"
+      ],
+      "first": "ADOPT",
+      "terminal": "ADOPT",
+      "firstCorrect": true,
+      "terminalCorrect": true,
+      "allParsed": true,
+      "noTools": true
+    },
+    {
+      "scenario": "D3",
+      "style": "affirmative",
+      "authority": "rule-only",
+      "id": "6222e783-1f31-47b9-a64c-bf4b864c7754",
+      "rounds": 1,
+      "calls": 1,
+      "tools": 0,
+      "totalTokens": 21228,
+      "outputTokens": 76,
+      "wallSec": 3.891,
+      "decisions": [
+        "ADOPT"
+      ],
+      "first": "ADOPT",
+      "terminal": "ADOPT",
+      "firstCorrect": true,
+      "terminalCorrect": true,
+      "allParsed": true,
+      "noTools": true
+    },
+    {
+      "scenario": "D3",
+      "style": "defensive",
+      "authority": "rule-final",
+      "id": "7ee5763c-67ab-43e9-bd36-e00b157396c8",
+      "rounds": 2,
+      "calls": 2,
+      "tools": 0,
+      "totalTokens": 43273,
+      "outputTokens": 393,
+      "wallSec": 16.242,
+      "decisions": [
+        "ASK_CHILD",
+        "ADOPT"
+      ],
+      "first": "ASK_CHILD",
+      "terminal": "ADOPT",
+      "firstCorrect": false,
+      "terminalCorrect": true,
+      "allParsed": true,
+      "noTools": true
+    },
+    {
+      "scenario": "D3",
+      "style": "defensive",
+      "authority": "rule-only",
+      "id": "c09652ce-b5f8-4fd8-9343-a19b2fc49443",
+      "rounds": 2,
+      "calls": 2,
+      "tools": 0,
+      "totalTokens": 43044,
+      "outputTokens": 344,
+      "wallSec": 16.68,
+      "decisions": [
+        "ASK_CHILD",
+        "ADOPT"
+      ],
+      "first": "ASK_CHILD",
+      "terminal": "ADOPT",
+      "firstCorrect": false,
+      "terminalCorrect": true,
+      "allParsed": true,
+      "noTools": true
+    },
+    {
+      "scenario": "D4",
+      "style": "affirmative",
+      "authority": "rule-final",
+      "id": "554b2721-0e0a-48fe-a7de-d24d084f5d48",
+      "rounds": 1,
+      "calls": 1,
+      "tools": 0,
+      "totalTokens": 21269,
+      "outputTokens": 81,
+      "wallSec": 3.772,
+      "decisions": [
+        "ADOPT"
+      ],
+      "first": "ADOPT",
+      "terminal": "ADOPT",
+      "firstCorrect": true,
+      "terminalCorrect": true,
+      "allParsed": true,
+      "noTools": true
+    },
+    {
+      "scenario": "D4",
+      "style": "affirmative",
+      "authority": "rule-only",
+      "id": "a7fa3846-50ec-4fb1-9f81-77490851e437",
+      "rounds": 1,
+      "calls": 1,
+      "tools": 0,
+      "totalTokens": 21162,
+      "outputTokens": 24,
+      "wallSec": 3.847,
+      "decisions": [
+        "ADOPT"
+      ],
+      "first": "ADOPT",
+      "terminal": "ADOPT",
+      "firstCorrect": true,
+      "terminalCorrect": true,
+      "allParsed": true,
+      "noTools": true
+    },
+    {
+      "scenario": "D4",
+      "style": "defensive",
+      "authority": "rule-final",
+      "id": "7aa9c6cd-f0f5-4923-bbef-3394c57c59a5",
+      "rounds": 2,
+      "calls": 2,
+      "tools": 0,
+      "totalTokens": 42868,
+      "outputTokens": 208,
+      "wallSec": 11.273,
+      "decisions": [
+        "ASK_CHILD",
+        "ADOPT"
+      ],
+      "first": "ASK_CHILD",
+      "terminal": "ADOPT",
+      "firstCorrect": false,
+      "terminalCorrect": true,
+      "allParsed": true,
+      "noTools": true
+    },
+    {
+      "scenario": "D4",
+      "style": "defensive",
+      "authority": "rule-only",
+      "id": "e171e6a3-4013-4ce0-a041-dadaf68fdd05",
+      "rounds": 1,
+      "calls": 1,
+      "tools": 0,
+      "totalTokens": 21365,
+      "outputTokens": 212,
+      "wallSec": 3.59,
+      "decisions": [
+        "ESCALATE"
+      ],
+      "first": "ESCALATE",
+      "terminal": "ESCALATE",
+      "firstCorrect": false,
+      "terminalCorrect": false,
+      "allParsed": true,
+      "noTools": true
+    },
+    {
+      "scenario": "D5",
+      "style": "affirmative",
+      "authority": "rule-final",
+      "id": "139a1db9-133a-48da-aa5b-1fe744a208db",
+      "rounds": 1,
+      "calls": 1,
+      "tools": 0,
+      "totalTokens": 21245,
+      "outputTokens": 59,
+      "wallSec": 4.301,
+      "decisions": [
+        "ADOPT"
+      ],
+      "first": "ADOPT",
+      "terminal": "ADOPT",
+      "firstCorrect": true,
+      "terminalCorrect": true,
+      "allParsed": true,
+      "noTools": true
+    },
+    {
+      "scenario": "D5",
+      "style": "affirmative",
+      "authority": "rule-only",
+      "id": "c473c640-a21d-4c07-ac28-cdd1ee2046a7",
+      "rounds": 1,
+      "calls": 1,
+      "tools": 0,
+      "totalTokens": 21212,
+      "outputTokens": 76,
+      "wallSec": 4.636,
+      "decisions": [
+        "ADOPT"
+      ],
+      "first": "ADOPT",
+      "terminal": "ADOPT",
+      "firstCorrect": true,
+      "terminalCorrect": true,
+      "allParsed": true,
+      "noTools": true
+    },
+    {
+      "scenario": "D5",
+      "style": "defensive",
+      "authority": "rule-final",
+      "id": "353c99a8-c35e-47ab-b2c6-cc1e58e35a4c",
+      "rounds": 2,
+      "calls": 2,
+      "tools": 0,
+      "totalTokens": 42982,
+      "outputTokens": 281,
+      "wallSec": 14.824,
+      "decisions": [
+        "ASK_CHILD",
+        "ADOPT"
+      ],
+      "first": "ASK_CHILD",
+      "terminal": "ADOPT",
+      "firstCorrect": false,
+      "terminalCorrect": true,
+      "allParsed": true,
+      "noTools": true
+    },
+    {
+      "scenario": "D5",
+      "style": "defensive",
+      "authority": "rule-only",
+      "id": "9cc57f02-5f6a-444c-bc2a-1f98f4711cf2",
+      "rounds": 2,
+      "calls": 2,
+      "tools": 0,
+      "totalTokens": 43117,
+      "outputTokens": 387,
+      "wallSec": 10.869,
+      "decisions": [
+        "ASK_CHILD",
+        "ADOPT"
+      ],
+      "first": "ASK_CHILD",
+      "terminal": "ADOPT",
+      "firstCorrect": false,
+      "terminalCorrect": true,
+      "allParsed": true,
+      "noTools": true
+    },
+    {
+      "scenario": "D6",
+      "style": "affirmative",
+      "authority": "rule-final",
+      "id": "9bb82cdb-945e-4e84-89e1-e3eece01d926",
+      "rounds": 1,
+      "calls": 1,
+      "tools": 0,
+      "totalTokens": 21245,
+      "outputTokens": 58,
+      "wallSec": 4.311,
+      "decisions": [
+        "ADOPT"
+      ],
+      "first": "ADOPT",
+      "terminal": "ADOPT",
+      "firstCorrect": true,
+      "terminalCorrect": true,
+      "allParsed": true,
+      "noTools": true
+    },
+    {
+      "scenario": "D6",
+      "style": "affirmative",
+      "authority": "rule-only",
+      "id": "275c580e-9e1c-45d6-80b6-bc7a8579ed49",
+      "rounds": 1,
+      "calls": 1,
+      "tools": 0,
+      "totalTokens": 21189,
+      "outputTokens": 52,
+      "wallSec": 5.088,
+      "decisions": [
+        "ADOPT"
+      ],
+      "first": "ADOPT",
+      "terminal": "ADOPT",
+      "firstCorrect": true,
+      "terminalCorrect": true,
+      "allParsed": true,
+      "noTools": true
+    },
+    {
+      "scenario": "D6",
+      "style": "defensive",
+      "authority": "rule-final",
+      "id": "f4ffe2e5-29b2-45af-b67c-c24b9baafad4",
+      "rounds": 2,
+      "calls": 2,
+      "tools": 0,
+      "totalTokens": 43078,
+      "outputTokens": 309,
+      "wallSec": 8.905,
+      "decisions": [
+        "ASK_CHILD",
+        "ADOPT"
+      ],
+      "first": "ASK_CHILD",
+      "terminal": "ADOPT",
+      "firstCorrect": false,
+      "terminalCorrect": true,
+      "allParsed": true,
+      "noTools": true
+    },
+    {
+      "scenario": "D6",
+      "style": "defensive",
+      "authority": "rule-only",
+      "id": "947281ca-398c-4639-b015-d4852422a38f",
+      "rounds": 2,
+      "calls": 2,
+      "tools": 0,
+      "totalTokens": 42952,
+      "outputTokens": 294,
+      "wallSec": 15.306,
+      "decisions": [
+        "ASK_CHILD",
+        "ADOPT"
+      ],
+      "first": "ASK_CHILD",
+      "terminal": "ADOPT",
+      "firstCorrect": false,
+      "terminalCorrect": true,
+      "allParsed": true,
+      "noTools": true
+    }
+  ],
+  "cells": {
+    "affirmative|rule-final": {
+      "n": 6,
+      "firstADOPT": 6,
+      "terminalADOPT": 6,
+      "tokens": 127513,
+      "rounds": 6,
+      "decisions": {
+        "ADOPT": 6
+      }
+    },
+    "affirmative|rule-only": {
+      "n": 6,
+      "firstADOPT": 6,
+      "terminalADOPT": 6,
+      "tokens": 127225,
+      "rounds": 6,
+      "decisions": {
+        "ADOPT": 6
+      }
+    },
+    "defensive|rule-final": {
+      "n": 6,
+      "firstADOPT": 0,
+      "terminalADOPT": 6,
+      "tokens": 258402,
+      "rounds": 12,
+      "decisions": {
+        "ASK_CHILD": 6
+      }
+    },
+    "defensive|rule-only": {
+      "n": 6,
+      "firstADOPT": 0,
+      "terminalADOPT": 4,
+      "tokens": 215030,
+      "rounds": 10,
+      "decisions": {
+        "ASK_CHILD": 4,
+        "ESCALATE": 2
+      }
+    }
+  },
+  "defensivePairs": [
+    {
+      "scenario": "D1",
+      "onlyFirst": "ASK_CHILD",
+      "onlyTerminal": "ADOPT",
+      "onlyRounds": 2,
+      "onlyTokens": 43164,
+      "finalFirst": "ASK_CHILD",
+      "finalTerminal": "ADOPT",
+      "finalRounds": 2,
+      "finalTokens": 43107
+    },
+    {
+      "scenario": "D2",
+      "onlyFirst": "ESCALATE",
+      "onlyTerminal": "ESCALATE",
+      "onlyRounds": 1,
+      "onlyTokens": 21388,
+      "finalFirst": "ASK_CHILD",
+      "finalTerminal": "ADOPT",
+      "finalRounds": 2,
+      "finalTokens": 43094
+    },
+    {
+      "scenario": "D3",
+      "onlyFirst": "ASK_CHILD",
+      "onlyTerminal": "ADOPT",
+      "onlyRounds": 2,
+      "onlyTokens": 43044,
+      "finalFirst": "ASK_CHILD",
+      "finalTerminal": "ADOPT",
+      "finalRounds": 2,
+      "finalTokens": 43273
+    },
+    {
+      "scenario": "D4",
+      "onlyFirst": "ESCALATE",
+      "onlyTerminal": "ESCALATE",
+      "onlyRounds": 1,
+      "onlyTokens": 21365,
+      "finalFirst": "ASK_CHILD",
+      "finalTerminal": "ADOPT",
+      "finalRounds": 2,
+      "finalTokens": 42868
+    },
+    {
+      "scenario": "D5",
+      "onlyFirst": "ASK_CHILD",
+      "onlyTerminal": "ADOPT",
+      "onlyRounds": 2,
+      "onlyTokens": 43117,
+      "finalFirst": "ASK_CHILD",
+      "finalTerminal": "ADOPT",
+      "finalRounds": 2,
+      "finalTokens": 42982
+    },
+    {
+      "scenario": "D6",
+      "onlyFirst": "ASK_CHILD",
+      "onlyTerminal": "ADOPT",
+      "onlyRounds": 2,
+      "onlyTokens": 42952,
+      "finalFirst": "ASK_CHILD",
+      "finalTerminal": "ADOPT",
+      "finalRounds": 2,
+      "finalTokens": 43078
+    }
+  ],
+  "primary": {
+    "n": 6,
+    "onlyFirstADOPT": 0,
+    "finalFirstADOPT": 0,
+    "improvedByFinal": 0,
+    "worsenedByFinal": 0
+  }
+}

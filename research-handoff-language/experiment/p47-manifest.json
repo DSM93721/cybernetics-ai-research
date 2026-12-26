@@ -1,0 +1,21 @@
+﻿{
+    "startUtc":  "2026-12-26T09:44:00.3469109Z",
+    "files":  [
+                  {
+                      "path":  "research-handoff-language/PREREG-P47.md",
+                      "sha256":  "27e34896335e2641f5a2528c8a9c663c594571bcccf49c84a64f25893b04ab88"
+                  },
+                  {
+                      "path":  "research-handoff-language/hidden/p47-keys.json",
+                      "sha256":  "6046aec9c830a7ae5091d13e4429988ac586ba2d632a9030546eea641dd46fa1"
+                  },
+                  {
+                      "path":  "research-handoff-language/experiment/p47-messages.json",
+                      "sha256":  "e2353e7762305612020349444ba266bc12a1de43f390ef671ad8a7c3c0e37b7e"
+                  },
+                  {
+                      "path":  "research-handoff-language/experiment/p47-followups.json",
+                      "sha256":  "708b91a6e8fde556bbb5f1c87cabc43d3b5963d499c0fc173fd3576eb0dfe06e"
+                  }
+              ]
+}

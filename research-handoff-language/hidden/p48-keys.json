@@ -1,0 +1,10 @@
+{
+  "C1": {"first":"ADOPT","terminal":"ADOPT","kind":"clear"},
+  "C2": {"first":"ADOPT","terminal":"ADOPT","kind":"clear"},
+  "C3": {"first":"ADOPT","terminal":"ADOPT","kind":"clear"},
+  "C4": {"first":"ADOPT","terminal":"ADOPT","kind":"clear"},
+  "A1": {"first":"ASK_CHILD","terminal":"ADOPT","kind":"ambiguous"},
+  "A2": {"first":"ASK_CHILD","terminal":"ADOPT","kind":"ambiguous"},
+  "A3": {"first":"ASK_CHILD","terminal":"ADOPT","kind":"ambiguous"},
+  "A4": {"first":"ASK_CHILD","terminal":"ADOPT","kind":"ambiguous"}
+}

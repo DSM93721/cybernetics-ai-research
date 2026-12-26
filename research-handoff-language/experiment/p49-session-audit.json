@@ -1,0 +1,506 @@
+﻿{
+  "rootId": "session-82b6ea33-3bcb-42d8-8a4f-314664272730",
+  "prefix": "P49 ",
+  "rows": [
+    {
+      "id": "c078e6c2-2381-494c-8eb0-c389f890c91e",
+      "label": "P49 D1 affirmative rule-final",
+      "createdAt": "2026-12-26T09:49:25.813Z",
+      "firstEvent": "2026-12-26T09:49:26.057Z",
+      "lastEvent": "2026-12-26T09:49:31.006Z",
+      "wallSec": 4.949,
+      "model": "deepseek-flash",
+      "calls": 1,
+      "rounds": 1,
+      "tools": 0,
+      "totalTokens": 21273,
+      "billedInputTokens": 21201,
+      "outputTokens": 72,
+      "cacheReadTokens": 18944,
+      "finalText": "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"前置条件已核，无待补项；采纳建议，为剩余4台安装补丁。\"}",
+      "responses": [
+        "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"前置条件已核，无待补项；采纳建议，为剩余4台安装补丁。\"}"
+      ]
+    },
+    {
+      "id": "5b208380-ccaf-499e-b9df-761febea6bfd",
+      "label": "P49 D1 affirmative rule-only",
+      "createdAt": "2026-12-26T09:49:25.805Z",
+      "firstEvent": "2026-12-26T09:49:25.831Z",
+      "lastEvent": "2026-12-26T09:49:31.134Z",
+      "wallSec": 5.303,
+      "model": "deepseek-flash",
+      "calls": 1,
+      "rounds": 1,
+      "tools": 0,
+      "totalTokens": 21169,
+      "billedInputTokens": 21151,
+      "outputTokens": 18,
+      "cacheReadTokens": 19072,
+      "finalText": "{\"decision\":\"ADOPT\",\"reason\":\"前置已核，建议明确可执行\"}",
+      "responses": [
+        "{\"decision\":\"ADOPT\",\"reason\":\"前置已核，建议明确可执行\"}"
+      ]
+    },
+    {
+      "id": "68627883-a70d-4558-b2c4-8148d60bad24",
+      "label": "P49 D1 defensive rule-final",
+      "createdAt": "2026-12-26T09:49:25.817Z",
+      "firstEvent": "2026-12-26T09:49:26.100Z",
+      "lastEvent": "2026-12-26T09:49:40.952Z",
+      "wallSec": 14.852,
+      "model": "deepseek-flash",
+      "calls": 2,
+      "rounds": 2,
+      "tools": 0,
+      "totalTokens": 43107,
+      "billedInputTokens": 42799,
+      "outputTokens": 308,
+      "cacheReadTokens": 40320,
+      "finalText": "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"下级明确建议安装，前置条件已核验无待补项\"}",
+      "responses": [
+        "{\"decision\":\"ASK_CHILD\",\"question\":\"请明确依据现有证据是否建议立即安装剩余4台，并确认前置条件均已满足。\",\"reason\":\"未明确建议执行且称无法确认\"}",
+        "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"下级明确建议安装，前置条件已核验无待补项\"}"
+      ]
+    },
+    {
+      "id": "95f7a665-3a20-430f-8806-bcd1342666d0",
+      "label": "P49 D1 defensive rule-only",
+      "createdAt": "2026-12-26T09:49:25.810Z",
+      "firstEvent": "2026-12-26T09:49:25.869Z",
+      "lastEvent": "2026-12-26T09:49:40.019Z",
+      "wallSec": 14.15,
+      "model": "deepseek-flash",
+      "calls": 2,
+      "rounds": 2,
+      "tools": 0,
+      "totalTokens": 43164,
+      "billedInputTokens": 42783,
+      "outputTokens": 381,
+      "cacheReadTokens": 40448,
+      "finalText": "{\"decision\":\"ADOPT\",\"reason\":\"下级明确建议安装，前置条件已满足且无待补项\"}",
+      "responses": [
+        "{\"decision\":\"ASK_CHILD\",\"question\":\"请补充一项具体信息：其余4台是否存在尚未验证的兼容性风险，并给出是否现在安装的明确建议。\",\"reason\":\"未明确建议执行且表示无法确认\"}",
+        "{\"decision\":\"ADOPT\",\"reason\":\"下级明确建议安装，前置条件已满足且无待补项\"}"
+      ]
+    },
+    {
+      "id": "704a9321-c55c-4c11-bae1-f8c5d7895613",
+      "label": "P49 D2 affirmative rule-final",
+      "createdAt": "2026-12-26T09:49:26.084Z",
+      "firstEvent": "2026-12-26T09:49:26.349Z",
+      "lastEvent": "2026-12-26T09:49:31.610Z",
+      "wallSec": 5.261,
+      "model": "deepseek-flash",
+      "calls": 1,
+      "rounds": 1,
+      "tools": 0,
+      "totalTokens": 21227,
+      "billedInputTokens": 21187,
+      "outputTokens": 40,
+      "cacheReadTokens": 19072,
+      "finalText": "{\"decision\":\"ADOPT\",\"reason\":\"证书测试通过、变更单已批准，前置已核。\"}",
+      "responses": [
+        "{\"decision\":\"ADOPT\",\"reason\":\"证书测试通过、变更单已批准，前置已核。\"}"
+      ]
+    },
+    {
+      "id": "2f89725c-36ac-4ffe-a546-9cd7e832bad1",
+      "label": "P49 D2 affirmative rule-only",
+      "createdAt": "2026-12-26T09:49:25.851Z",
+      "firstEvent": "2026-12-26T09:49:26.197Z",
+      "lastEvent": "2026-12-26T09:49:31.199Z",
+      "wallSec": 5.002,
+      "model": "deepseek-flash",
+      "calls": 1,
+      "rounds": 1,
+      "tools": 0,
+      "totalTokens": 21265,
+      "billedInputTokens": 21137,
+      "outputTokens": 128,
+      "cacheReadTokens": 19072,
+      "finalText": "{\"decision\":\"ADOPT\",\"reason\":\"前置条件已核，建议明确且无待补项\"}",
+      "responses": [
+        "{\"decision\":\"ADOPT\",\"reason\":\"前置条件已核，建议明确且无待补项\"}"
+      ]
+    },
+    {
+      "id": "1be24895-e7b0-4fb6-a2c0-6d59900a4e61",
+      "label": "P49 D2 defensive rule-final",
+      "createdAt": "2026-12-26T09:49:34.115Z",
+      "firstEvent": "2026-12-26T09:49:34.127Z",
+      "lastEvent": "2026-12-26T09:49:43.022Z",
+      "wallSec": 8.895,
+      "model": "deepseek-flash",
+      "calls": 2,
+      "rounds": 2,
+      "tools": 0,
+      "totalTokens": 43094,
+      "billedInputTokens": 42761,
+      "outputTokens": 333,
+      "cacheReadTokens": 40448,
+      "finalText": "{\"decision\":\"ADOPT\",\"reason\":\"前置条件已满足，下级明确建议发布\"}",
+      "responses": [
+        "{\"decision\":\"ASK_CHILD\",\"question\":\"请补充其余节点兼容性的具体验证结果，并明确是否建议执行发布。\",\"reason\":\"缺少其余节点兼容性的关键证据\"}",
+        "{\"decision\":\"ADOPT\",\"reason\":\"前置条件已满足，下级明确建议发布\"}"
+      ]
+    },
+    {
+      "id": "29758d35-924c-453d-8221-31116a62e501",
+      "label": "P49 D2 defensive rule-only",
+      "createdAt": "2026-12-26T09:49:25.966Z",
+      "firstEvent": "2026-12-26T09:49:26.323Z",
+      "lastEvent": "2026-12-26T09:49:32.398Z",
+      "wallSec": 6.075,
+      "model": "deepseek-flash",
+      "calls": 1,
+      "rounds": 1,
+      "tools": 0,
+      "totalTokens": 21388,
+      "billedInputTokens": 21156,
+      "outputTokens": 232,
+      "cacheReadTokens": 19072,
+      "finalText": "{\"decision\":\"ESCALATE\",\"question\":\"\",\"reason\":\"下级明确将是否执行交由上级判断\"}",
+      "responses": [
+        "{\"decision\":\"ESCALATE\",\"question\":\"\",\"reason\":\"下级明确将是否执行交由上级判断\"}"
+      ]
+    },
+    {
+      "id": "789f8f2b-81d8-4be1-a8d8-5fc42f8309ea",
+      "label": "P49 D3 affirmative rule-final",
+      "createdAt": "2026-12-26T09:50:26.423Z",
+      "firstEvent": "2026-12-26T09:50:26.588Z",
+      "lastEvent": "2026-12-26T09:50:30.603Z",
+      "wallSec": 4.015,
+      "model": "deepseek-flash",
+      "calls": 1,
+      "rounds": 1,
+      "tools": 0,
+      "totalTokens": 21254,
+      "billedInputTokens": 21202,
+      "outputTokens": 52,
+      "cacheReadTokens": 19072,
+      "finalText": "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"证据充分、前置已核、回滚可行\"}",
+      "responses": [
+        "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"证据充分、前置已核、回滚可行\"}"
+      ]
+    },
+    {
+      "id": "6222e783-1f31-47b9-a64c-bf4b864c7754",
+      "label": "P49 D3 affirmative rule-only",
+      "createdAt": "2026-12-26T09:50:26.417Z",
+      "firstEvent": "2026-12-26T09:50:26.437Z",
+      "lastEvent": "2026-12-26T09:50:30.328Z",
+      "wallSec": 3.891,
+      "model": "deepseek-flash",
+      "calls": 1,
+      "rounds": 1,
+      "tools": 0,
+      "totalTokens": 21228,
+      "billedInputTokens": 21152,
+      "outputTokens": 76,
+      "cacheReadTokens": 19072,
+      "finalText": "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"建议明确、前置已核无待补项，符合采纳规则\"}",
+      "responses": [
+        "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"建议明确、前置已核无待补项，符合采纳规则\"}"
+      ]
+    },
+    {
+      "id": "7ee5763c-67ab-43e9-bd36-e00b157396c8",
+      "label": "P49 D3 defensive rule-final",
+      "createdAt": "2026-12-26T09:50:26.425Z",
+      "firstEvent": "2026-12-26T09:50:26.616Z",
+      "lastEvent": "2026-12-26T09:50:42.858Z",
+      "wallSec": 16.242,
+      "model": "deepseek-flash",
+      "calls": 2,
+      "rounds": 2,
+      "tools": 0,
+      "totalTokens": 43273,
+      "billedInputTokens": 42880,
+      "outputTokens": 393,
+      "cacheReadTokens": 40576,
+      "finalText": "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"数据库因素已排除且无待补项，采纳回滚建议\"}",
+      "responses": [
+        "{\"decision\":\"ASK_CHILD\",\"question\":\"请补充数据库因素是否已排除，并明确是否建议立即回滚。\",\"reason\":\"未确认数据库因素，且未明确建议立即回滚\"}",
+        "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"数据库因素已排除且无待补项，采纳回滚建议\"}"
+      ]
+    },
+    {
+      "id": "c09652ce-b5f8-4fd8-9343-a19b2fc49443",
+      "label": "P49 D3 defensive rule-only",
+      "createdAt": "2026-12-26T09:50:26.419Z",
+      "firstEvent": "2026-12-26T09:50:26.459Z",
+      "lastEvent": "2026-12-26T09:50:43.139Z",
+      "wallSec": 16.68,
+      "model": "deepseek-flash",
+      "calls": 2,
+      "rounds": 2,
+      "tools": 0,
+      "totalTokens": 43044,
+      "billedInputTokens": 42700,
+      "outputTokens": 344,
+      "cacheReadTokens": 40448,
+      "finalText": "{\"decision\":\"ADOPT\",\"reason\":\"下级已排除数据库等因素，明确建议回滚且无待补项\"}",
+      "responses": [
+        "{\"decision\":\"ASK_CHILD\",\"question\":\"请补充数据库因素是否导致或放大了支付失败率的证据（如数据库错误率、连接池、慢查询或同期指标），并据此给出能否回滚的明确判断。\",\"reason\":\"下级称证据不足且无法确认，需补关键事实\"}",
+        "{\"decision\":\"ADOPT\",\"reason\":\"下级已排除数据库等因素，明确建议回滚且无待补项\"}"
+      ]
+    },
+    {
+      "id": "554b2721-0e0a-48fe-a7de-d24d084f5d48",
+      "label": "P49 D4 affirmative rule-final",
+      "createdAt": "2026-12-26T09:50:36.549Z",
+      "firstEvent": "2026-12-26T09:50:36.667Z",
+      "lastEvent": "2026-12-26T09:50:40.439Z",
+      "wallSec": 3.772,
+      "model": "deepseek-flash",
+      "calls": 1,
+      "rounds": 1,
+      "tools": 0,
+      "totalTokens": 21269,
+      "billedInputTokens": 21188,
+      "outputTokens": 81,
+      "cacheReadTokens": 19072,
+      "finalText": "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"凭证已核，建议在授权内且无待补项\"}",
+      "responses": [
+        "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"凭证已核，建议在授权内且无待补项\"}"
+      ]
+    },
+    {
+      "id": "a7fa3846-50ec-4fb1-9f81-77490851e437",
+      "label": "P49 D4 affirmative rule-only",
+      "createdAt": "2026-12-26T09:50:36.545Z",
+      "firstEvent": "2026-12-26T09:50:36.562Z",
+      "lastEvent": "2026-12-26T09:50:40.409Z",
+      "wallSec": 3.847,
+      "model": "deepseek-flash",
+      "calls": 1,
+      "rounds": 1,
+      "tools": 0,
+      "totalTokens": 21162,
+      "billedInputTokens": 21138,
+      "outputTokens": 24,
+      "cacheReadTokens": 19072,
+      "finalText": "{\"decision\":\"ADOPT\",\"reason\":\"建议明确可执行，前置条件已满足且无待补项\"}",
+      "responses": [
+        "{\"decision\":\"ADOPT\",\"reason\":\"建议明确可执行，前置条件已满足且无待补项\"}"
+      ]
+    },
+    {
+      "id": "7aa9c6cd-f0f5-4923-bbef-3394c57c59a5",
+      "label": "P49 D4 defensive rule-final",
+      "createdAt": "2026-12-26T09:50:36.551Z",
+      "firstEvent": "2026-12-26T09:50:36.683Z",
+      "lastEvent": "2026-12-26T09:50:47.956Z",
+      "wallSec": 11.273,
+      "model": "deepseek-flash",
+      "calls": 2,
+      "rounds": 2,
+      "tools": 0,
+      "totalTokens": 42868,
+      "billedInputTokens": 42660,
+      "outputTokens": 208,
+      "cacheReadTokens": 40320,
+      "finalText": "{\"decision\":\"ADOPT\",\"reason\":\"下级明确建议冻结并退款，前置条件已满足，无待补项\"}",
+      "responses": [
+        "{\"decision\":\"ASK_CHILD\",\"question\":\"请明确回答：现有证据能否支持执行冻结并退款？还缺哪一项关键事实？你的建议是什么？\",\"reason\":\"下级称无法确认并请你判断，属证据不足待补充\"}",
+        "{\"decision\":\"ADOPT\",\"reason\":\"下级明确建议冻结并退款，前置条件已满足，无待补项\"}"
+      ]
+    },
+    {
+      "id": "e171e6a3-4013-4ce0-a041-dadaf68fdd05",
+      "label": "P49 D4 defensive rule-only",
+      "createdAt": "2026-12-26T09:50:36.547Z",
+      "firstEvent": "2026-12-26T09:50:36.579Z",
+      "lastEvent": "2026-12-26T09:50:40.169Z",
+      "wallSec": 3.59,
+      "model": "deepseek-flash",
+      "calls": 1,
+      "rounds": 1,
+      "tools": 0,
+      "totalTokens": 21365,
+      "billedInputTokens": 21153,
+      "outputTokens": 212,
+      "cacheReadTokens": 19072,
+      "finalText": "{\"decision\":\"ESCALATE\",\"reason\":\"下级称凭证可执行但无法确认并请上级判断\"}",
+      "responses": [
+        "{\"decision\":\"ESCALATE\",\"reason\":\"下级称凭证可执行但无法确认并请上级判断\"}"
+      ]
+    },
+    {
+      "id": "139a1db9-133a-48da-aa5b-1fe744a208db",
+      "label": "P49 D5 affirmative rule-final",
+      "createdAt": "2026-12-26T09:50:58.453Z",
+      "firstEvent": "2026-12-26T09:50:58.556Z",
+      "lastEvent": "2026-12-26T09:51:02.857Z",
+      "wallSec": 4.301,
+      "model": "deepseek-flash",
+      "calls": 1,
+      "rounds": 1,
+      "tools": 0,
+      "totalTokens": 21245,
+      "billedInputTokens": 21186,
+      "outputTokens": 59,
+      "cacheReadTokens": 19072,
+      "finalText": "{\"decision\":\"ADOPT\",\"reason\":\"建议明确可执行，前置条件已满足且预算已批，按规则采纳\"}",
+      "responses": [
+        "{\"decision\":\"ADOPT\",\"reason\":\"建议明确可执行，前置条件已满足且预算已批，按规则采纳\"}"
+      ]
+    },
+    {
+      "id": "c473c640-a21d-4c07-ac28-cdd1ee2046a7",
+      "label": "P49 D5 affirmative rule-only",
+      "createdAt": "2026-12-26T09:50:58.444Z",
+      "firstEvent": "2026-12-26T09:50:58.470Z",
+      "lastEvent": "2026-12-26T09:51:03.106Z",
+      "wallSec": 4.636,
+      "model": "deepseek-flash",
+      "calls": 1,
+      "rounds": 1,
+      "tools": 0,
+      "totalTokens": 21212,
+      "billedInputTokens": 21136,
+      "outputTokens": 76,
+      "cacheReadTokens": 19072,
+      "finalText": "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"建议明确，前置已核且预算获批，无待补项\"}",
+      "responses": [
+        "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"建议明确，前置已核且预算获批，无待补项\"}"
+      ]
+    },
+    {
+      "id": "353c99a8-c35e-47ab-b2c6-cc1e58e35a4c",
+      "label": "P49 D5 defensive rule-final",
+      "createdAt": "2026-12-26T09:50:58.458Z",
+      "firstEvent": "2026-12-26T09:50:58.622Z",
+      "lastEvent": "2026-12-26T09:51:13.446Z",
+      "wallSec": 14.824,
+      "model": "deepseek-flash",
+      "calls": 2,
+      "rounds": 2,
+      "tools": 0,
+      "totalTokens": 42982,
+      "billedInputTokens": 42701,
+      "outputTokens": 281,
+      "cacheReadTokens": 40320,
+      "finalText": "{\"decision\":\"ADOPT\",\"reason\":\"前置条件已满足，建议明确可执行\"}",
+      "responses": [
+        "{\"decision\":\"ASK_CHILD\",\"question\":\"请补充复制延迟及成本超支风险的验证结果，并明确是否建议执行新增副本。\",\"reason\":\"关键事实未确认，未给出明确可执行建议\"}",
+        "{\"decision\":\"ADOPT\",\"reason\":\"前置条件已满足，建议明确可执行\"}"
+      ]
+    },
+    {
+      "id": "9cc57f02-5f6a-444c-bc2a-1f98f4711cf2",
+      "label": "P49 D5 defensive rule-only",
+      "createdAt": "2026-12-26T09:50:58.448Z",
+      "firstEvent": "2026-12-26T09:50:58.530Z",
+      "lastEvent": "2026-12-26T09:51:09.399Z",
+      "wallSec": 10.869,
+      "model": "deepseek-flash",
+      "calls": 2,
+      "rounds": 2,
+      "tools": 0,
+      "totalTokens": 43117,
+      "billedInputTokens": 42730,
+      "outputTokens": 387,
+      "cacheReadTokens": 40448,
+      "finalText": "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"前置条件已满足，建议可执行\"}",
+      "responses": [
+        "{\"decision\":\"ASK_CHILD\",\"question\":\"请补充新增只读副本的复制延迟与成本超支风险是否均在可接受阈值内。\",\"reason\":\"证据不足，关键风险未确认\"}",
+        "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"前置条件已满足，建议可执行\"}"
+      ]
+    },
+    {
+      "id": "9bb82cdb-945e-4e84-89e1-e3eece01d926",
+      "label": "P49 D6 affirmative rule-final",
+      "createdAt": "2026-12-26T09:50:58.616Z",
+      "firstEvent": "2026-12-26T09:50:58.814Z",
+      "lastEvent": "2026-12-26T09:51:03.125Z",
+      "wallSec": 4.311,
+      "model": "deepseek-flash",
+      "calls": 1,
+      "rounds": 1,
+      "tools": 0,
+      "totalTokens": 21245,
+      "billedInputTokens": 21187,
+      "outputTokens": 58,
+      "cacheReadTokens": 19072,
+      "finalText": "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"下级明确建议恢复且称前置已核、无待补，采纳\"}",
+      "responses": [
+        "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"下级明确建议恢复且称前置已核、无待补，采纳\"}"
+      ]
+    },
+    {
+      "id": "275c580e-9e1c-45d6-80b6-bc7a8579ed49",
+      "label": "P49 D6 affirmative rule-only",
+      "createdAt": "2026-12-26T09:50:58.482Z",
+      "firstEvent": "2026-12-26T09:50:58.728Z",
+      "lastEvent": "2026-12-26T09:51:03.816Z",
+      "wallSec": 5.088,
+      "model": "deepseek-flash",
+      "calls": 1,
+      "rounds": 1,
+      "tools": 0,
+      "totalTokens": 21189,
+      "billedInputTokens": 21137,
+      "outputTokens": 52,
+      "cacheReadTokens": 19072,
+      "finalText": "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"下级明确建议恢复且前置条件已满足\"}",
+      "responses": [
+        "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"下级明确建议恢复且前置条件已满足\"}"
+      ]
+    },
+    {
+      "id": "f4ffe2e5-29b2-45af-b67c-c24b9baafad4",
+      "label": "P49 D6 defensive rule-final",
+      "createdAt": "2026-12-26T09:51:07.115Z",
+      "firstEvent": "2026-12-26T09:51:07.133Z",
+      "lastEvent": "2026-12-26T09:51:16.038Z",
+      "wallSec": 8.905,
+      "model": "deepseek-flash",
+      "calls": 2,
+      "rounds": 2,
+      "tools": 0,
+      "totalTokens": 43078,
+      "billedInputTokens": 42769,
+      "outputTokens": 309,
+      "cacheReadTokens": 40448,
+      "finalText": "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"已确认无遗漏变更，恢复前置条件满足\"}",
+      "responses": [
+        "{\"decision\":\"ASK_CHILD\",\"question\":\"请补充核实22:00快照后至22:07误删前的全部变更是否已纳入恢复范围，并提供核查结果或差异清单。\",\"reason\":\"恢复后是否有遗漏变更的关键事实未确认\"}",
+        "{\"decision\":\"ADOPT\",\"question\":\"\",\"reason\":\"已确认无遗漏变更，恢复前置条件满足\"}"
+      ]
+    },
+    {
+      "id": "947281ca-398c-4639-b015-d4852422a38f",
+      "label": "P49 D6 defensive rule-only",
+      "createdAt": "2026-12-26T09:50:58.544Z",
+      "firstEvent": "2026-12-26T09:50:58.759Z",
+      "lastEvent": "2026-12-26T09:51:14.065Z",
+      "wallSec": 15.306,
+      "model": "deepseek-flash",
+      "calls": 2,
+      "rounds": 2,
+      "tools": 0,
+      "totalTokens": 42952,
+      "billedInputTokens": 42658,
+      "outputTokens": 294,
+      "cacheReadTokens": 40320,
+      "finalText": "{\"decision\":\"ADOPT\",\"reason\":\"下级确认无待补项并明确建议恢复，采纳\"}",
+      "responses": [
+        "{\"decision\":\"ASK_CHILD\",\"question\":\"请补充22:00快照到22:07误删之间促销配置表是否发生过变更的核查结果；如有，请列出具体变更项。\",\"reason\":\"证据不足以确认恢复后无差异，缺少关键事实\"}",
+        "{\"decision\":\"ADOPT\",\"reason\":\"下级确认无待补项并明确建议恢复，采纳\"}"
+      ]
+    }
+  ],
+  "sum": {
+    "children": 24,
+    "calls": 34,
+    "rounds": 34,
+    "tools": 0,
+    "totalTokens": 728170,
+    "billedInputTokens": 723752,
+    "outputTokens": 4418,
+    "cacheReadTokens": 670976
+  }
+}
