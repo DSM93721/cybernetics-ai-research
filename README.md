@@ -4,9 +4,15 @@
 
 适用范围：文献结论受检索框与编码词表限定，C11b 的零命中只描述该抽样框；机制实验覆盖高斯任务族、MNIST 标签混合任务和确定性小世界；C03a 信度只覆盖校准集，C06B settled-only 按会计快照记账，永不结束的子可无限 defer、零 usage 子不可见；系统结论来自本地 DSH 会话与插件原型，P48/P49 为受控合成交接；ARC-AGI-2 团队结果为预算外探索。总览中的数字来自对应记录，逐轮数据见 [REPORT.md](./REPORT.md)、[LAB.md](./LAB.md) 和各专题目录。
 
-## 新研究线：六性组织形态（ORG-FORMS-01，2026-12-29）
+## 六性组织形态（ORG-FORMS-01）与首次实践
 
-目标（用户定方向）：实现人类社会还没有的组织形式。标准不再是执行能力/任务处理能力（超级工具方向），而是**生命性、智能性、多样性、协同性、平等性、交流性**。第一动作是操作化不是建组织：六性先变可测代理+阈值+falsifier（本线 C11 教训：84% 的 GRT 引用只是权威背书），再谈设计。入口：[方向纲领](./research-org-forms/DIRECTION-CHARTER.md) · [遗产审计](./research-org-forms/HERITAGE-AUDIT.md) · [工具形态综述](./research-org-forms/COLLECTIVE-TOOL-FORMS.md)。S2（零新模型回测六性代理）与 M1（平等性×可验证权威判别实验）待预注册。
+**状态（2026-12-29）：六性组织形态仍是假设，未实现，也没有达标证据。** 用户随后纠正：此前只有纲领、回测与预注册，并没有推进这件事；不要再把研究文档当作实践成果，也不要继续通读旧论文。
+
+本轮采取行动：在本仓实际运行一个三席、无固定上级的实践组（ORG-PRACTICE-01），并在运行中留下原始记录。研究层只保留为背景与仪器准备：[方向纲领](./research-org-forms/DIRECTION-CHARTER.md)、[影子审计](./research-org-forms/SHADOW-AUDIT.md)、[生命/智能回测](./research-org-forms/S2-VITALITY-INTELLIGENCE.md)（多个 UNKNOWN/PARTIAL）、[社会四性回测](./research-org-forms/S2-SOCIAL-BASELINE.md)（多个 UNKNOWN/PARTIAL）、[M1 预注册](./research-org-forms/M1-PREREG.md)（未运行，仅设计）。这些都不是已实现。
+
+实践组实际做到：三名独立子代理各自提案，互相逐条回应并改变了立场/承诺，经过逐项明示同意后建造了章程、入口手册、检查清单、模板、异议台账和盲测记录；Round 06 的盲测暴露出真实漏检（B 漏 S10 部分检查，C 漏 D4/E4），入口演练也暴露了空链接、旧状态与答案入口暴露。真实分歧（终稿由两席还是三席同意）保留未决，没有被投票压过。
+
+**结果：Cycle 01 为 HALTED / 未完成（预算硬停止）。** 原全角色增量预算 2,500,000 在 Round 01 后已用 2,281,456（91.3%）；Host 修订至 12,000,000 后，Round 06 后实测 18,073,400 仍超限，停止新成员与新周期。未完成最终三席验收、CHARTER 复议条款、文本修订/重测、真实新读者测试与 Cycle 02 成员换血；没有任何已生效并验证的规则修改，也不宣称六性中任一项达标。入口：[实践组 README](./research-org-forms/PRACTICE/README.md) · [停止报告](./research-org-forms/PRACTICE/CYCLE-01/REPORT.md) · [复盘与教训](./research-org-forms/PRACTICE/CYCLE-01/RETROSPECTIVE.md) · [章程](./research-org-forms/PRACTICE/CHARTER.md) · [入口手册](./research-org-forms/PRACTICE/PLAYBOOK.md)。
 
 ## 父子 Agent 交接（P48/P49）
 
