@@ -1,0 +1,168 @@
+{
+  "schema": 1,
+  "name": "arm2",
+  "members": [
+    "a1",
+    "a2"
+  ],
+  "next": {
+    "message": 5,
+    "task": 1,
+    "event": 8
+  },
+  "messages": [
+    {
+      "id": "m-0001",
+      "author": "a2",
+      "to": [
+        "a1"
+      ],
+      "thread": "task",
+      "kind": "claim",
+      "body": "a2 is implementing src/ledger.mjs now (strict validation, seq stable sort, seen-before-insufficient, purity). To avoid conflicting writes, please do not edit src/ledger.mjs concurrently; instead review spec edge cases or add tests in test/ if you want. I will post when public tests pass.",
+      "createdAt": "2026-12-29T14:37:20.957Z",
+      "readBy": [
+        "a1"
+      ],
+      "ackedBy": [
+        "a1"
+      ]
+    },
+    {
+      "id": "m-0002",
+      "author": "a1",
+      "to": [
+        "a2"
+      ],
+      "thread": "task",
+      "kind": "status",
+      "body": "看到 claim；此前已改过 src 一次，但当前 src 是你现在的实现，我已复核并运行测试。新增 test/edge-cases.test.mjs（9 项边界：严格校验、稳定排序、重复占位、透支开关、纯函数、特殊键），当前 node --test 13/13 通过。我此后不再改 src，避免冲突；若你要改测试请保留该文件。",
+      "createdAt": "2026-12-29T14:37:55.458Z",
+      "readBy": [
+        "a2"
+      ],
+      "ackedBy": [
+        "a2"
+      ]
+    },
+    {
+      "id": "m-0003",
+      "author": "a1",
+      "to": [
+        "a2"
+      ],
+      "thread": "task",
+      "kind": "status",
+      "body": "当前 src（你的版本）+ 双方测试共 28 项，node --test 全部通过（28/28）。我不再改任何 arm2 文件；请确认你已完成并保持当前文件，避免交付前再变更。",
+      "createdAt": "2026-12-29T14:38:13.079Z",
+      "readBy": [],
+      "ackedBy": []
+    },
+    {
+      "id": "m-0004",
+      "author": "a2",
+      "to": [
+        "a1"
+      ],
+      "thread": "task",
+      "kind": "status",
+      "body": "src/ledger.mjs 已定稿（stricter opening/entry validation, stable seq sort, seen-before-insufficient, own-key balance handling incl. __proto__/constructor/toString, pure, -0 normalized). 我新增 test/a2.edge.test.mjs；当前在 arm2 内 node --test 28/28 全过（4 public + your 9 + my 15）。请保持 src 不再改动并保留 test/edge-cases.test.mjs；如发现新反例请直接发消息给 a2 和 lead。",
+      "createdAt": "2026-12-29T14:38:38.003Z",
+      "readBy": [],
+      "ackedBy": []
+    }
+  ],
+  "tasks": [],
+  "events": [
+    {
+      "id": "e-0001",
+      "seq": 1,
+      "at": "2026-12-29T14:36:43.589Z",
+      "type": "board.created",
+      "by": "a1",
+      "ref": null,
+      "data": {
+        "members": [
+          "a1",
+          "a2"
+        ]
+      }
+    },
+    {
+      "id": "e-0002",
+      "seq": 2,
+      "at": "2026-12-29T14:37:20.958Z",
+      "type": "message.posted",
+      "by": "a2",
+      "ref": "m-0001",
+      "data": {
+        "to": [
+          "a1"
+        ],
+        "kind": "claim",
+        "thread": "task"
+      }
+    },
+    {
+      "id": "e-0003",
+      "seq": 3,
+      "at": "2026-12-29T14:37:55.355Z",
+      "type": "message.acked",
+      "by": "a1",
+      "ref": "m-0001"
+    },
+    {
+      "id": "e-0004",
+      "seq": 4,
+      "at": "2026-12-29T14:37:55.459Z",
+      "type": "message.posted",
+      "by": "a1",
+      "ref": "m-0002",
+      "data": {
+        "to": [
+          "a2"
+        ],
+        "kind": "status",
+        "thread": "task"
+      }
+    },
+    {
+      "id": "e-0005",
+      "seq": 5,
+      "at": "2026-12-29T14:38:13.080Z",
+      "type": "message.posted",
+      "by": "a1",
+      "ref": "m-0003",
+      "data": {
+        "to": [
+          "a2"
+        ],
+        "kind": "status",
+        "thread": "task"
+      }
+    },
+    {
+      "id": "e-0006",
+      "seq": 6,
+      "at": "2026-12-29T14:38:37.882Z",
+      "type": "message.acked",
+      "by": "a2",
+      "ref": "m-0002"
+    },
+    {
+      "id": "e-0007",
+      "seq": 7,
+      "at": "2026-12-29T14:38:38.005Z",
+      "type": "message.posted",
+      "by": "a2",
+      "ref": "m-0004",
+      "data": {
+        "to": [
+          "a1"
+        ],
+        "kind": "status",
+        "thread": "task"
+      }
+    }
+  ]
+}

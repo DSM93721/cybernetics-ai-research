@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "name": "arm3",
+  "members": [
+    "b1",
+    "b2",
+    "b3"
+  ],
+  "next": {
+    "message": 1,
+    "task": 1,
+    "event": 2
+  },
+  "messages": [],
+  "tasks": [],
+  "events": [
+    {
+      "id": "e-0001",
+      "seq": 1,
+      "at": "2026-12-29T14:36:43.656Z",
+      "type": "board.created",
+      "by": "b1",
+      "ref": null,
+      "data": {
+        "members": [
+          "b1",
+          "b2",
+          "b3"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "kind": "fieldwork-03 descriptive arm summary",
+  "date": "2026-12-29",
+  "method": {
+    "task": "ledger replay coding task; starter 4/10 hidden before edits, reference 10/10; every arm scored on its final src/ledger.mjs with the same 10-case hidden judge",
+    "start": "2026-12-29T22:36:53+08:00",
+    "units": "wallMs = earliest member createdAt to latest member endedAt; tokens = sum of direct child totalTokens from agent:cost (subagents only, input+output+cache); no host cost in arm comparisons",
+    "note": "n=1 per arm, same model, single task, no statistical claim; public test counts include tests added by that arm"
+  },
+  "arms": [
+    {
+      "arm": "solo",
+      "members": 1,
+      "wallMs": 65686,
+      "subagentTotalTokens": 340303,
+      "relativeTokens": 1.0,
+      "relativeWall": 1.0,
+      "hiddenTests": { "passed": 10, "total": 10 },
+      "publicTests": { "passed": 15, "total": 15 },
+      "blackboard": { "available": false, "messages": 0, "tasks": 0 }
+    },
+    {
+      "arm": "two-agents",
+      "members": 2,
+      "wallMs": 113165,
+      "subagentTotalTokens": 1139371,
+      "relativeTokens": 3.348,
+      "relativeWall": 1.723,
+      "memberTokens": { "a1": 565685, "a2": 573686 },
+      "hiddenTests": { "passed": 10, "total": 10 },
+      "publicTests": { "passed": 28, "total": 28 },
+      "blackboard": { "available": true, "messages": 4, "tasks": 0, "ackedMessages": 2 }
+    },
+    {
+      "arm": "three-agents",
+      "members": 3,
+      "wallMs": 167415,
+      "subagentTotalTokens": 1330211,
+      "relativeTokens": 3.909,
+      "relativeWall": 2.549,
+      "memberTokens": { "b1": 454186, "b2": 512830, "b3": 363195 },
+      "hiddenTests": { "passed": 10, "total": 10 },
+      "publicTests": { "passed": 23, "total": 23 },
+      "blackboard": { "available": true, "messages": 0, "tasks": 0 }
+    }
+  ],
+  "hostContext": {
+    "since": "2026-12-29T14:36:00Z",
+    "readAt": "2026-12-29T14:39:40Z",
+    "hostOwnTokens": 4500452,
+    "allRoleTokens": 7310337,
+    "note": "includes setup/reading/scoring around the arms; not attributable per arm; final report writing after the read is not included"
+  },
+  "boundary": "No quality gain from adding agents on this clear single-file task; do not generalize to all tasks or claim efficiency."
+}

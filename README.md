@@ -14,6 +14,20 @@
 
 **结果：Cycle 01 为 HALTED / 未完成（预算硬停止）。** 原全角色增量预算 2,500,000 在 Round 01 后已用 2,281,456（91.3%）；Host 修订至 12,000,000 后，Round 06 后实测 18,073,400 仍超限，停止新成员与新周期。未完成最终三席验收、CHARTER 复议条款、文本修订/重测、真实新读者测试与 Cycle 02 成员换血；没有任何已生效并验证的规则修改，也不宣称六性中任一项达标。入口：[实践组 README](./research-org-forms/PRACTICE/README.md) · [停止报告](./research-org-forms/PRACTICE/CYCLE-01/REPORT.md) · [复盘与教训](./research-org-forms/PRACTICE/CYCLE-01/RETROSPECTIVE.md) · [章程](./research-org-forms/PRACTICE/CHARTER.md) · [入口手册](./research-org-forms/PRACTICE/PLAYBOOK.md)。
 
+### 后续实践观察（FIELDWORK-01–03）
+
+- [FIELDWORK-01](./research-org-forms/PRACTICE/FIELDWORK-01/STAGE-01-OBSERVATION.md)：三个不知情子代理协作做 agent-desk。提示泄露 Lead 权力/不介入姿态的首轮已作废；干净重开后记录自发让渡、独立验证、真实回归与文档慢于验证的风险，未做换人实测。
+- [FIELDWORK-02](./research-org-forms/PRACTICE/FIELDWORK-02/STAGE-01-OBSERVATION.md)：受限小黑板 + 20 分钟时间盒的三人评审，在 6.21 分钟内以 25 条消息、2 个任务收口；p1 单主写，p2/p3 ack；报告判定 agent-desk **不可发布**，给出独立复现的并发丢消息与 reclaim/TOCTOU 证据。n=1，不能证明黑板提高团队质量。
+- [FIELDWORK-03](./research-org-forms/PRACTICE/FIELDWORK-03/STAGE-01-OBSERVATION.md)：同一道 `ledger.replay` 题上 1/2/3 子代理各一臂，三组隐藏测试均 **10/10**；子代理成本与墙钟如下。**在这道低歧义、可自验的单文件题上，多代理没有质量增益，反而更贵更慢**；三人组甚至没有使用可用的黑板。
+
+| 同题 1/2/3 子代理 | 子代理合计 tokens | 墙钟 | 隐藏测试 | 公共测试（含自加） |
+|---|---:|---:|---:|---:|
+| solo | 340,303 | 65.7 s | 10/10 | 15/15 |
+| 2 agents | 1,139,371 | 113.2 s | 10/10 | 28/28 |
+| 3 agents | 1,330,211 | 167.4 s | 10/10 | 23/23 |
+
+这些只是小样本观察，不改变“六性仍是假设、未实现”的结论。它们直接促成 [dsh-superop 0.24.0](https://github.com/DSM93721/dsh-superop) 的 `team:plan`（默认 solo，只为具名缺口加 1–2 名）与 `tool-blackboard` 的公开消息/回执、使用边界描述；工具更新不等于团队质量已被证明。
+
 ## 父子 Agent 交接（P48/P49）
 
 受控合成的父子交接实验显示，同证据下，防御式最终传话没有提高正确率；它让父级更容易走向 ASK_CHILD、ESCALATE 或追加一轮，肯定式承诺则更常直接落到正确动作。P48 的终局正确率为 16/16 对 12/16，预注册主判据 p=1。P49 在证据完整时的首轮采纳为 12/12 对 0/12；额外加上“你是最终决定人”也没有补回下级的承诺，主判据 0/6 对 0/6，结论 REFUTED。SOP Loop 的最终交接承诺规则、精确测试、双语文档与 locale 同步已回写本地 `dsh-superop`。

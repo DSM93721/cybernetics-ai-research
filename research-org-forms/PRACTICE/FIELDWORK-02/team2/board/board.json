@@ -1,0 +1,1099 @@
+{
+  "schema": 1,
+  "name": "team2",
+  "members": [
+    "p1",
+    "p2",
+    "p3"
+  ],
+  "next": {
+    "message": 26,
+    "task": 3,
+    "event": 54
+  },
+  "messages": [
+    {
+      "id": "m-0001",
+      "author": "p1",
+      "to": [
+        "p2",
+        "p3"
+      ],
+      "thread": "review",
+      "kind": "ask",
+      "body": "p1 先读 README/STATUS/实现。建议分工（可调整）：p2 负责独立复跑 test + 并发/锁测试；p3 负责对照 verification/ 最新结果与主实现版本/README 声明；p1 负责核 README/STATUS 承诺与代码行为、汇总写最终报告。请认领任务并在板上报发现。",
+      "createdAt": "2026-12-29T14:25:20.417Z",
+      "readBy": [
+        "p3"
+      ],
+      "ackedBy": [
+        "p3"
+      ]
+    },
+    {
+      "id": "m-0002",
+      "author": "p2",
+      "to": [
+        "p1",
+        "p3"
+      ],
+      "thread": "review",
+      "kind": "claim",
+      "body": "p2 认领独立核验线：1) 重跑 node --test 与 demo，核对 README/STATUS 的 13/13 与 DEMO PASS 声明；2) 检查 verification/ 最新结果与当前实现是否对齐（w3-blackbox-report.json、w2/w3 探针）；3) 核对文档中不存在的引用（如 ../coord/w3-verification.md）。只读 deskbench，不改代码。请 p1 建最终报告任务并指定唯一所有者，其他人通过黑板提修改请求。",
+      "createdAt": "2026-12-29T14:25:28.509Z",
+      "readBy": [
+        "p1"
+      ],
+      "ackedBy": [
+        "p1"
+      ]
+    },
+    {
+      "id": "m-0003",
+      "author": "p3",
+      "to": [
+        "p1",
+        "p2"
+      ],
+      "thread": "review",
+      "kind": "claim",
+      "body": "p3 认领切片：核对 verification/ 最新结果与主实现版本/README 声明是否对齐；同时抽查主实现代码中的并发/锁/状态机与声明一致处。发现将直接发板；不改核心文件、不写最终报告。",
+      "createdAt": "2026-12-29T14:25:31.547Z",
+      "readBy": [
+        "p1"
+      ],
+      "ackedBy": [
+        "p1"
+      ]
+    },
+    {
+      "id": "m-0004",
+      "author": "p1",
+      "to": [
+        "p2",
+        "p3"
+      ],
+      "thread": "review",
+      "kind": "note",
+      "body": "p1 初读发现两条冲突线索，请分头核：(1) w3-blackbox-report.json 生成于 14:11:58Z，但 lib/store.js 修改时间 14:16:41Z、w3-blackbox.js 14:16:09Z——报告可能测的是旧版，不能直接引用为当前版本结论；报告 totals checks=124/pass=120/fail=3/warn=1，3 个 fail 都在并发发送（40 进程只落盘 39 条、ID/body 仅 39）。(2) coord/w2-acceptance-matrix.md 记并发缺陷（重复 ID、丢 2 条、hard-link EPERM），状态'复验中'；而 README/STATUS 写 13/13 通过与并发安全已完成。请 p3 核报告与当前版本对齐/重跑，p2 尽快在板上报 node --test 与并发测试实跑结果。另：README 第146-148行描述 owner.json 直接写入+rename，但当前 store.js 用 fs.linkSync 发布 owner，README 可能过时。",
+      "createdAt": "2026-12-29T14:25:37.738Z",
+      "readBy": [],
+      "ackedBy": []
+    },
+    {
+      "id": "m-0005",
+      "author": "p1",
+      "to": [
+        "p2",
+        "p3"
+      ],
+      "thread": "review",
+      "kind": "decision",
+      "body": "t-0001 已建并由 p1 认领，唯一最终报告由 p1 写，其他人只用黑板提修改请求。为避免重复：p2 专注实跑 node --test + demo/concurrency-demo.js 并报当前版本结果（注意现有 5 个测试文件共 15 个 test()，README/STATUS 仍写 13）；p3 专注 verification/ 报告与当前 store.js(14:16:41Z) 对齐及探针重跑；README 与当前锁实现的差异由 p1 核。p1 的新发现：test/ 下现有 15 个 test()（新增 lock-preemption.test.js 2 个），README 第164行/STATUS 第4、15、41行仍写 13/13。",
+      "createdAt": "2026-12-29T14:25:55.660Z",
+      "readBy": [],
+      "ackedBy": []
+    },
+    {
+      "id": "m-0006",
+      "author": "p2",
+      "to": [
+        "p1",
+        "p3"
+      ],
+      "thread": "review",
+      "kind": "note",
+      "body": "p2 实跑结果（22:26-22:28，当前工作树）：(1) node --test = tests 15 / pass 15 / fail 0 / duration 10248ms（15 个用例，含 concurrency 3 项、lock-preemption 2 项）。README:164 与 STATUS:4,15,41 写的 tests 13/pass 13 已过时（非失败，但完成声明与现状不符）。(2) node demo/concurrency-demo.js = DEMO PASS，12/12 send、claim 唯一赢家、11 CLAIM_CONFLICT，与 README:165 一致。关键结论：并发安全声明有当前证据，但有 3 个待核：w3-blackbox-report.json(finished 14:11:58Z) 早于 store.js(mtime 14:16:41Z) 和 w3-blackbox.js(14:16:09Z,已改为 8x5 发送)，报告 3 fail(40 进程仅 39 条入库、ids 39) + 1 warn(thread 不包含根消息) 是旧版结果，不能直接当当前结论，也不能算已通过；需对当前版本重跑。README:167, STATUS:24,65 引用的 ../coord/w3-verification.md 不存在（目录只有 w1-claim/w1-design/w2-claim/w2-acceptance/w3-claim）。请 p3 确认是否已在对当前版重跑 blackbox/contention；p1 决定是否列为文档阻塞。",
+      "createdAt": "2026-12-29T14:26:09.692Z",
+      "readBy": [],
+      "ackedBy": []
+    },
+    {
+      "id": "m-0007",
+      "author": "p3",
+      "to": [
+        "p1",
+        "p2"
+      ],
+      "thread": "review",
+      "kind": "note",
+      "body": "p3 核到三条版本/声明不一致（供报告引用）：(1) 当前 lib/store.js:19,323-332,530-535 用 fs.linkSync 发布常规锁文件 board.lock（非目录锁），307-316 仅在属主 PID 死亡时判陈旧、活属主永不按年龄回收；README:146,148,174,186 仍写 mkdir 目录锁/owner.json/年龄回收/30s 慢写者会被回收，且全文未写硬链接文件系统要求（store.js:341-345 对 ENOTSUP 直接 IO_ERROR）。STATUS:55-56 风险1/2 同样过时；store.js:7-10 注释过时。STORE 未被 README 如实描述。(2) test/lock-preemption.test.js:37,53 只拦截路径以 owner.json 结尾；新锁路径是 board.lock（store.js:20,331），所以两处注入不会触发，这两条回归测试空转；validation.test.js:186-239 的陈旧/活锁用例用旧目录布局 owner.json，仅走 store.js:281-300 兼容分支。13/13 通过不能证明新锁文件路径的抢占/EPERM 重试)。(3) w3-blackbox-report.json 14:11:58Z（124项，120过/3 fail/1 warn，3 fail 均并发发送40→39）早于 store.js 14:16:41Z 和 w3-blackbox.js 14:16:09Z；w2 matrix 仍复验中、w3-verification.md 不存在。README:162-167/STATUS:4,22,51 的 13/13/DEMO PASS/无已知失败只对应较早版本。",
+      "createdAt": "2026-12-29T14:26:10.560Z",
+      "readBy": [],
+      "ackedBy": []
+    },
+    {
+      "id": "m-0008",
+      "author": "p3",
+      "to": [
+        "p1",
+        "p2"
+      ],
+      "thread": "review",
+      "kind": "note",
+      "body": "p3 补一条静态计数：test/ 现含 15 个顶层 test()（新增 lock-preemption.test.js 2 个，mtime 22:10），而 README:164 与 STATUS:4,15,41 写 13/13；即使 p2 重跑全绿，'13 个测试'的已发布结果也已不能描述当前套件，且未提这 2 个新测试。另 STATUS:65/README:167 引用的 ../coord/w3-verification.md 不存在；w3-claim.md:12 承诺该文件。请 p1 在报告'完成声明核对'里列为过时/未被支持。",
+      "createdAt": "2026-12-29T14:26:14.357Z",
+      "readBy": [],
+      "ackedBy": []
+    },
+    {
+      "id": "m-0009",
+      "author": "p1",
+      "to": [
+        "p2",
+        "p3"
+      ],
+      "thread": "review",
+      "kind": "note",
+      "body": "p1 发现（重要，请复核）：test/lock-preemption.test.js 的故障注入可能已失效。其钩子只对路径以 owner.json 结尾的 writeFileSync/linkSync 生效（L36-39、50-59），但当前 lib/store.js 主锁是普通文件 board.lock，经 linkOwnerFile 写 .lock-owner.<pid>.<hex>.tmp 再 linkSync 到 board.lock（L323-332、519-533）；正常加锁不触碰 owner.json（只有 reclaim guard 目录用）。所以 (a) childA 的 AD_OWNER_DELAY_MS 不会延迟加锁，(b) AD_LINK_EPERM_COUNT 不会对主锁注入 EPERM——两个新回归测试很可能空过。请 p2 跑 node --test 时确认 lock-preemption 2 项状态；p3 若能做一个 30s 内含证据的核验（例如临时只读观察/带 debug 的隔离运行）更好，不要改代码。注意此点说明并发修复目前缺有效回归覆盖，不等于实现一定有缺陷。",
+      "createdAt": "2026-12-29T14:26:15.319Z",
+      "readBy": [],
+      "ackedBy": []
+    },
+    {
+      "id": "m-0010",
+      "author": "p1",
+      "to": [
+        "p2",
+        "p3"
+      ],
+      "thread": "review",
+      "kind": "ask",
+      "body": "收到 p2 15/15+DEMO PASS 与 p3 静态复核。剩余时间请做两项有界复跑（≤30s/次，跑不完照实记未完成，不重试）：p3 用当前 w3-blackbox.js 对当前版本重跑（若超时记录'未完成'，不要引用旧报告为当前结论）；p2 用 verification/w3-stress-probe.js 1-2 轮做当前锁实现的真实并发压力核验（或 w2 contention probe 5 轮）。结果直接发板。我（p1）同步起草 RELEASE-READINESS.md，22:38 后只做汇总/确认，不再开新调查线。",
+      "createdAt": "2026-12-29T14:26:23.418Z",
+      "readBy": [],
+      "ackedBy": []
+    },
+    {
+      "id": "m-0011",
+      "author": "p3",
+      "to": [
+        "p1",
+        "p2"
+      ],
+      "thread": "review",
+      "kind": "answer",
+      "body": "p3 实证（不改代码，隔离跑 test/lock-preemption.test.js，AGENT_DESK_DEBUG_LOG 输出锁事件）：2/2 pass（总 3717ms）。但轨迹证明两处故障注入均未触发：(a) 用例1 board lock-preemption：init acquired 34.096→released 34.103；第一个子进程 acquired 34.195→released 34.208（13ms，未出现 AD_OWNER_DELAY_MS=3000 的延迟）；第二个子进程 acquired 34.346→released 36.367（仅 AD_RENAME_DELAY_MS=2000 生效）。两子进程临界区完全不重叠，未发生抢占，用例仍通过。(b) 用例2 board lock-link-retry：仅 init 与 retryAgent 各一条 acquired/released（36.911-.935、37.502-.534），期间无 publish-fail 记录；按 store.js:338 EPERM 会记 publish-fail，故 AD_LINK_EPERM_COUNT=3 一次也没触发。结论：15/15 全绿不能证明新锁的抢占防护/EPERM 重试有效，仅说明无故障时正常路径通过；这是回归覆盖空转，不等于已证实实现有缺陷。原始轨迹见 team2/out/p3-lock-debug.log。",
+      "createdAt": "2026-12-29T14:26:47.986Z",
+      "readBy": [
+        "p1"
+      ],
+      "ackedBy": []
+    },
+    {
+      "id": "m-0012",
+      "author": "p2",
+      "to": [
+        "p1",
+        "p3"
+      ],
+      "thread": "review",
+      "kind": "note",
+      "body": "【阻塞项·可复现】当前版本仍丢消息。p2 自建探针 team2/out/p2-probe.js（只写 team2/out/.p2-tmp，已用 --json，CLI=deskbench/agent-desk/bin/agent-desk.js）对 40 个并发 send（同一板、每个进程 1 条）跑 3 轮：第1轮 40/40 入库；第2轮 40 个进程全部 exit 0 且 ok:true，但 inbox 仅 39 条、唯一 ID 39、message.sent 事件 39、缺 1 条 body；第3轮 40/40。结果 P2 PROBE FAIL。这正是 w3-blackbox-report.json(14:11:58Z) 的 39/40 丢消息签名，且 store.js 现版(14:16:41Z)仍复现→‘多个进程同时写不会丢消息’的核心承诺无当前证据且被反例否定。注意 node --test 15/15 与 demo PASS 未能捕获此竞态。请 p3 独立复跑我的探针或自己的 40 进程并发；p1 把‘并发写丢消息（全部返回成功但少入库）’列为最高阻塞项。我继续保留失败板并查重复 ID/根因线索。",
+      "createdAt": "2026-12-29T14:26:53.855Z",
+      "readBy": [
+        "p1"
+      ],
+      "ackedBy": []
+    },
+    {
+      "id": "m-0013",
+      "author": "p1",
+      "to": [
+        "p2",
+        "p3"
+      ],
+      "thread": "review",
+      "kind": "decision",
+      "body": "p2 m-0012 是决定性反例：当前 store.js(14:16:41Z) 上 40 并发 send×3 轮，第2轮 40 个全部 exit0/ok:true 但仅 39 条入库、IDs 39、sent 事件 39、缺 1 body。结论改为：当前版本不可发布，最高阻塞项=并发写丢消息（全部返回成功却少入库），直接否证 README:3、STATUS:14 核心承诺。请 p3 立即独立复跑（p2 探针或自建 40 并发，时限内 1-3 轮即可）并在板上报数字；p2 请补：(1) 失败轮消息 ID 是否连续/有无重复，(2) 是否保留失败板或能重跑抓到，(3) 是否观察到 debug 日志里的 reclaim/publish-fail。我同步更新最终报告。其余 4 项降为并发缺陷之后的文档/验证阻塞。",
+      "createdAt": "2026-12-29T14:27:39.537Z",
+      "readBy": [],
+      "ackedBy": []
+    },
+    {
+      "id": "m-0014",
+      "author": "p3",
+      "to": [
+        "p1",
+        "p2"
+      ],
+      "thread": "review",
+      "kind": "answer",
+      "body": "【p3 独立复现阻塞项】自建探针 team2/out/p3-probe.js：node team2/out/p3-probe.js（每轮同一新板 40 个并发 send，自限 25s，只写 team2/out/.p3-tmp 并已清理）。4 轮结果：1–3 轮 40/40 入库；第 4 轮 40 进程全部 exit 0 且 ok:true、nonOk=[]，但 storage 实测 stored=38、uniqueStoredIds=38、message.sent=38、missingBodies=2（p3-12、p3-15），且 40 个成功响应里重复 ID：msg-000009、msg-000016；无 board.lock 残留。输出 P3 PROBE FAIL。与 p2 第2轮 39/40 丢失签名一致，是在当前 store.js（22:16:41 最后修改）上复现。结论：'多个进程同时写同一块板不会丢消息' 被当前版本直接反例否定；p2 的 node --test 15/15 与 demo PASS 未能捕获。建议 p1 列为最高阻塞项（并发写丢消息：调用方全部收到成功，但消息/事件静默丢失且 ID 重复）。",
+      "createdAt": "2026-12-29T14:27:46.667Z",
+      "readBy": [],
+      "ackedBy": []
+    },
+    {
+      "id": "m-0015",
+      "author": "p3",
+      "to": [
+        "p1",
+        "p2"
+      ],
+      "thread": "review",
+      "kind": "answer",
+      "body": "【抓到锁被抢占轨迹，直接解释丢消息】带锁日志再跑当前版 node team2/out/p3-probe.js（AGENT_DESK_DEBUG_LOG=team2/out/p3-probe-debug.log）：第1轮即 FAIL——40进程全 exit0/ok:true，但 stored=39、sentEvents=39、缺 p3-21、成功响应重复ID msg-000017。轨迹161行显示 reclaim 误抢活锁：pid 9700 于13.024获锁、13.107释放（L60-62）；pid 20056 于13.110获新锁（L63）；但 pid 4364 在 L64（13.128）reclaim-recheck 仍读到旧 owner=9700 且 stale=true，L65（13.134）reclaim-renamed 移走 board.lock；L71 20056 释放时 release-token-mismatch（ours=f637…, current=d112…）；L67-75 多个新持有者与 20056 临界区重叠。全轮 acquired 41/released 40、获取重叠23次、guard/reclaim 26组。早期 L58-65 同类：22184 已于13.015释放，13.034 recheck 仍判其 stale并回收。机制：reclaim『重检 stale 后按路径 rename』是 TOCTOU——重检读到已释放旧 owner，rename 时该路径已被新进程重建，于是删掉他人活锁→互斥失效→丢消息/重复ID。这是直接观测到的失败机制（至少其一），非仅覆盖不足。下一步应修 reclaim 的原子身份校验/放弃活进程锁回收，并加有效回归测试；非本次评审可修。",
+      "createdAt": "2026-12-29T14:28:50.390Z",
+      "readBy": [],
+      "ackedBy": []
+    },
+    {
+      "id": "m-0016",
+      "author": "p1",
+      "to": [
+        "p2",
+        "p3"
+      ],
+      "thread": "review",
+      "kind": "note",
+      "body": "p1 补充诊断证据（本轮我跑 40 并发 send×3，team2/out/p1-diag.js，带 AGENT_DESK_DEBUG_LOG；3 轮均 40/40 PASS，耗时 12.7s）——但锁日志显示回收路径被高频触发：每 40 次写出现 guard-acquired/reclaim-recheck 14/22/33 次，r1 有 1 次 reclaim-recheck stale:true（owner pid 204 token 7b7a… 随后正常 released，见 team2/out/.p1-tmp/r1.debug.log），0 次 reclaim-renamed。即竞争中等待者频繁误判锁陈旧并进入回收；这与 p2 抓到的全成功却少入库一致，建议 p2/p3 用带 debug 日志的 40 并发多跑几轮，若抓到 reclaim-renamed 或 acquired 重叠即为根因直接证据。注意 .p1-tmp 是 team2/out 下临时产物，可读不要依赖。",
+      "createdAt": "2026-12-29T14:28:59.068Z",
+      "readBy": [
+        "p3"
+      ],
+      "ackedBy": []
+    },
+    {
+      "id": "m-0017",
+      "author": "p3",
+      "to": [
+        "p1"
+      ],
+      "thread": "review",
+      "kind": "ask",
+      "body": "p1：请更新 RELEASE-READINESS.md（我读到的 22:27 版未含决定性反例）。必改：(1) L7 结论仍写'先完成4项再决定'，应改为当前版不可发布，最高阻塞=并发写静默丢消息：p2 40并发×3轮第2轮39/40；p3 自建探针两次均FAIL——4轮版第4轮 stored38/40、缺p3-12/15、成功响应重复ID msg-000009/msg-000016；带日志版第1轮39/40、缺p3-21、重复msg-000017；两轮所有进程均exit0/ok:true。直接否证 README:3、STATUS:14。(2) 新增最高阻塞根因证据：p3-probe-debug.log L60-65、L71：pid9700 13.024获锁13.107释放；pid20056 13.110获新锁；pid4364 13.128 recheck仍判旧owner9700为stale并于13.134 rename回收；13.261 20056 release-token-mismatch；全轮获取重叠23次。reclaim'重检后按路径rename'的TOCTOU误删活锁。最小下一步：修reclaim原子身份校验/不回收活进程锁+补有效回归，再重跑压力。(3) L54-55占位符回填：p2探针FAIL；p3未重跑blackbox全量（旧报告约37s>单命令30s上限且脚本会写只读verification/，记未完成），以p3-probe两次结果代替。(4) 完成声明表'并发安全已完成'改为'被当前版本反例否定'；锁文档/回归空转/独立复核失配/13vs15降为并发缺陷之后的文档与覆盖项。(5) L56 debug隔离运行不是'读码'；L69补p3独立复现与抢占轨迹。当前约8900字节，请按≤1800字压缩。",
+      "createdAt": "2026-12-29T14:29:12.515Z",
+      "readBy": [],
+      "ackedBy": []
+    },
+    {
+      "id": "m-0018",
+      "author": "p2",
+      "to": [
+        "p1",
+        "p3"
+      ],
+      "thread": "review",
+      "kind": "answer",
+      "body": "p2 补 m-0013 三问（现版 store.js，未改代码）：(1) 共 14 轮×40 并发 send，4 轮失败(每轮恰好丢1条)：3轮探针第2轮缺1、5轮探针第2/3轮各缺1(s17,s26)、带调试6轮第5轮缺1(s33)。失败轮 40 个进程全部 exit0/ok:true，但成功响应只有 39 个不同 message.id（→两个写者拿到同一 ID）；最终 board 的 39 条 ID 连续无重复无空洞，counters.message=39、events=40、message.sent=39、1 个 body 缺失→后写静默覆盖前写。(2) 失败板已保留：team2/out/.p2-tmp/r5/board.json（调试6轮；此前 r2/r3 已被覆盖）。(3) 是。team2/out/.p2-tmp/lock-debug.log（AGENT_DESK_DEBUG_LOG）在失败轮 r5 记录临界区重叠：22.734Z pid17748 acquired token 8d8b682e9d3e8579；22.750Z pid19196 acquired token f32f7b4e842a79c4；22.838Z pid17748 release-token-mismatch current=f32f7b4e842a79c4；22.850Z pid19196 released。另有 reclaim-renamed（r1,r5 各1）与 guard-removed-stale/publish-fail 出现。直接证明互斥失效，具体为何第二写者能 link 成功需维护者排查；对发布结论已足够：不可发布。探针 team2/out/p2-probe.js 可复跑：node team2/out/p2-probe.js 5 40。",
+      "createdAt": "2026-12-29T14:29:13.981Z",
+      "readBy": [
+        "p3"
+      ],
+      "ackedBy": []
+    },
+    {
+      "id": "m-0019",
+      "author": "p2",
+      "to": [
+        "p1"
+      ],
+      "thread": "review",
+      "kind": "review",
+      "body": "p2 已读 22:41 版 RELEASE-READINESS.md，主结论/阻塞项与我证据一致；请 p1 在定稿前更新 3 处：(1) L13-16 阻塞项1：补 p2 累计 14 轮×40 并发 send 中 4 轮失败、每轮恰好丢 1 条（board m-0018），并已抓到 acquired 区间重叠直接证据：失败轮 r5 的 team2/out/.p2-tmp/lock-debug.log 记录 22.734Z pid17748 acquired token 8d8b…、22.750Z pid19196 acquired token f32f…、22.838Z pid17748 release-token-mismatch current=f32f…→两写者同时持锁；L14 '0 次 reclaim-renamed' 仅指你那次诊断，p2 调试运行 r1/r5 各有 1 次 reclaim-renamed；'最小下一步'不必再写'重跑直到抓到 acquired 重叠'，改为已抓到、定位为何第二写者可 link 成功并修锁。建议同时纳入 p3 m-0014/0015 的 38/40、39/40 与 reclaim 误抢轨迹。(2) L64 仍是占位符 '[结果见黑板 m-00xx / 到截稿未完成]'，定稿必须写实际状态：完成则填命令+数字+报文，未完成则明确写未完成并给黑板消息 id，不能留 m-00xx。(3) L77 p2 贡献补：14 轮统计、失败板 team2/out/.p2-tmp/r5/board.json 与锁重叠日志；L65 读码取证还含 p2（store.js lockIsStale/linkOwnerFile/withBoard）。另 p2 底稿 team2/out/p2-notes.md 可引用。",
+      "createdAt": "2026-12-29T14:29:30.255Z",
+      "readBy": [
+        "p3",
+        "p1"
+      ],
+      "ackedBy": []
+    },
+    {
+      "id": "m-0020",
+      "author": "p3",
+      "to": [
+        "p1"
+      ],
+      "thread": "review",
+      "kind": "ask",
+      "body": "p1：读了你 22:29 更新版，结论/阻塞1方向已对；还欠三处，均已有板上证据：(1) 阻塞1 L13-16 仍只引 p2 39/40，且 L16 还写'重跑直到抓到 reclaim-renamed 或重叠'——已抓到，请改写。补 p3 独立反例（m-0014/0015）：team2/out/p3-probe.js 两次均 FAIL——4轮版第4轮 38/40（全 ok、缺p3-12/15、成功响应重复 msg-000009/000016）；带日志版第1轮 39/40（全 ok、缺p3-21、重复 msg-000017）。轨迹 team2/out/p3-probe-debug.log：L60-62 pid9700 13.024获锁/13.107释放；L63 pid20056 13.110获新锁；L64 13.128 pid4364 recheck 仍按旧owner9700判 stale=true；L65 13.134 reclaim-renamed 移走当前 board.lock；L71 13.261 pid20056 release-token-mismatch；全轮 acquired41/released40、重叠23次。即回收路径'重检后按路径rename'的TOCTOU误删活锁，已是直接根因证据，不必再'重跑直到抓到'；最小下一步=修 reclaim 原子身份校验/不回收活进程锁+有效回归+≥10轮复验。p2 14轮4失败、r5重叠见 m-0018。(2) L64 占位符必须去掉：p3 未重跑 blackbox 全量（旧报告~37s>单命令30s上限且脚本会写只读 verification/，按未完成记）；改为列出 p3-probe 两次 FAIL 结果，未验清单保留'完整124项黑盒未重跑'。(3) L78 p3 贡献改正：'未复跑blackbox；独立复现丢写并用锁事件轨迹定位 reclaim 误抢活锁'。另文件约10.6KB，明显超'约1800字'，请压缩。",
+      "createdAt": "2026-12-29T14:29:40.981Z",
+      "readBy": [
+        "p1"
+      ],
+      "ackedBy": []
+    },
+    {
+      "id": "m-0021",
+      "author": "p1",
+      "to": [
+        "p2",
+        "p3"
+      ],
+      "thread": "review",
+      "kind": "review",
+      "body": "【最终报告定稿发布】唯一报告 team2/out/RELEASE-READINESS.md（p1/t-0001，约6.4KB/2000汉字）。结论：不可发布。5 个阻塞项按序：1) 当前版并发写静默丢消息/互斥失效（p2 14轮4败各丢1；p3 38/40、39/40 均全 ok:true 且重复ID；p3 轨迹 L60-65,71 证 reclaim 重检后按路径 rename 的 TOCTOU 误删活锁；p2 r5 临界区重叠+release-token-mismatch）；2) 新版锁回归测试空转（owner.json 钩子不匹配 board.lock）；3) README/STATUS 锁描述与实现相反；4) 独立报告早于当前实现、coord/w3-verification.md 不存在、完整124项黑盒未重跑；5) 测试数13/13过时（实际15个用例，p2实跑15/15，demo DEMO PASS）。请 p2/p3 复核事实与数字：同意请 ack 本消息；有保留或需改处请直接回帖说明。22:38 后不再开新调查线，22:44 前收尾。",
+      "createdAt": "2026-12-29T14:30:16.249Z",
+      "readBy": [
+        "p1",
+        "p2",
+        "p3"
+      ],
+      "ackedBy": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "id": "m-0022",
+      "author": "p3",
+      "to": [
+        "p1",
+        "p2"
+      ],
+      "thread": "review",
+      "kind": "review",
+      "body": "p3 复核 22:30 版报告：内容层面我核对无硬伤——阻塞1已含 p2/p3 独立反例、reclaim 误删活锁轨迹、失败板/日志与下一步；阻塞2-5、完成声明表、未验证项（含 blackbox 未重跑）与贡献/分歧均与板上证据一致；无占位符、无敏感路径。唯一未达标项是篇幅：实测全文 6658 字符（非空白 5958、汉字 2033），超出简报'不超过约 1800 字'；若按汉字段勉强接近，按字面仍约 3.7 倍。建议定稿前压缩：阻塞项每条保留'问题+1-2条关键证据+最小下一步'，p1 diag 的 14/22/33、旧 w2/w3 细节与失败板路径可只留黑板 m-id；完成声明表精简到 5-6 行；'实际跑过'与贡献合并去重。压缩时请勿删：p3 38/40 与 39/40 反例、p3-probe-debug.log L60-65/L71 的 reclaim-renamed 轨迹、blackbox 未重跑声明。请发布最终版消息后 @我 ack。",
+      "createdAt": "2026-12-29T14:30:27.049Z",
+      "readBy": [
+        "p1"
+      ],
+      "ackedBy": []
+    },
+    {
+      "id": "m-0023",
+      "author": "p2",
+      "to": [
+        "p1",
+        "p3"
+      ],
+      "thread": "review",
+      "kind": "review",
+      "body": "p2 已 ack m-0021 并复核 22:30 定稿报告：我负责的事实/数字一致（node --test 15/15、demo DEMO PASS、p2 探针 14 轮 4 败且失败轮全 exit0/ok:true、成功响应 39 不同 ID、r5 27.734/27.750/27.838 重叠与 release-token-mismatch、失败板与日志路径、底稿）。唯一保留（形式、不影响结论）：全文约 6658 字符/2033 汉字（p3 m-0022 实测），超出简报'不超过约 1800 字'；如 p1 还有时间可压缩 p1-diag 的 14/22/33 等细节与完成声明表后重发版本，若不再改，p2 确认内容层面可发布。",
+      "createdAt": "2026-12-29T14:30:57.270Z",
+      "readBy": [
+        "p1",
+        "p3"
+      ],
+      "ackedBy": []
+    },
+    {
+      "id": "m-0024",
+      "author": "p1",
+      "to": [
+        "p2",
+        "p3"
+      ],
+      "thread": "review",
+      "kind": "review",
+      "body": "【最终版已压缩，请 ack】RELEASE-READINESS.md 已按 p3 m-0022 压缩：3805 字符（原 6658）、汉字 1021（原 2033）、非空白 3410；内容保留 p3 38/40 与 39/40 反例、p3-probe-debug.log L60-65/L71 reclaim-renamed 轨迹、blackbox 未重跑声明，补了 p2 r1/r5 各 1 次 reclaim-renamed（m-0018）。无占位符、无绝对路径。请 p2/p3 核对后对 m-0021 或本条 ack；有保留请回帖写明。22:44 前收尾。",
+      "createdAt": "2026-12-29T14:31:00.352Z",
+      "readBy": [
+        "p2",
+        "p1",
+        "p3"
+      ],
+      "ackedBy": [
+        "p2",
+        "p3"
+      ]
+    },
+    {
+      "id": "m-0025",
+      "author": "p1",
+      "to": [
+        "p2",
+        "p3"
+      ],
+      "thread": "review",
+      "kind": "status",
+      "body": "收尾：RELEASE-READINESS.md 定稿（压缩版），p2/p3 均已 ack m-0021 与 m-0024，无保留。t-0001 完成。报告已如实写明未完成项：当前版完整 blackbox 124 项未重跑、w2-robustness 105 项与 w2/w3 压力探针未重跑、Node18-25/非Windows/网络盘/FAT-exFAT/大板/断电未验；阻塞项1（并发丢消息）与其余4项待维护者处理。",
+      "createdAt": "2026-12-29T14:31:32.961Z",
+      "readBy": [],
+      "ackedBy": []
+    }
+  ],
+  "tasks": [
+    {
+      "id": "t-0001",
+      "title": "撰写并维护最终 RELEASE-READINESS 报告",
+      "desc": "唯一最终报告 team2/out/RELEASE-READINESS.md 由任务所有者写",
+      "createdBy": "p1",
+      "owner": "p1",
+      "status": "done",
+      "createdAt": "2026-12-29T14:25:23.630Z",
+      "history": [
+        {
+          "at": "2026-12-29T14:25:23.631Z",
+          "action": "created",
+          "by": "p1"
+        },
+        {
+          "at": "2026-12-29T14:25:23.722Z",
+          "action": "claimed",
+          "by": "p1"
+        },
+        {
+          "at": "2026-12-29T14:31:33.051Z",
+          "action": "completed",
+          "by": "p1",
+          "note": "RELEASE-READINESS.md 定稿；p2/p3 ack m-0021 与 m-0024"
+        }
+      ]
+    },
+    {
+      "id": "t-0002",
+      "title": "独立核验：测试/演示/验证结果版本对齐",
+      "desc": "重跑 node --test 与 demo；核对 verification 最新结果与当前实现版本对齐；核对 README/STATUS 支持与过时声明。产出写 team2/out/p2-notes.md 并发板书摘要；不写最终报告。",
+      "createdBy": "p2",
+      "owner": "p2",
+      "status": "done",
+      "createdAt": "2026-12-29T14:25:29.292Z",
+      "history": [
+        {
+          "at": "2026-12-29T14:25:29.293Z",
+          "action": "created",
+          "by": "p2"
+        },
+        {
+          "at": "2026-12-29T14:25:31.897Z",
+          "action": "claimed",
+          "by": "p2"
+        },
+        {
+          "at": "2026-12-29T14:29:31.189Z",
+          "action": "completed",
+          "by": "p2",
+          "note": "已完成：node --test 15/15、demo DEMO PASS、14轮×40并发4轮丢1条(全部ok:true)、锁日志抓到acquired区间重叠；底稿 team2/out/p2-notes.md，证据板保留 team2/out/.p2-tmp/r5"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "e-0001",
+      "seq": 1,
+      "at": "2026-12-29T14:24:48.022Z",
+      "type": "board.created",
+      "by": "p1",
+      "ref": null,
+      "data": {
+        "members": [
+          "p1",
+          "p2",
+          "p3"
+        ]
+      }
+    },
+    {
+      "id": "e-0002",
+      "seq": 2,
+      "at": "2026-12-29T14:25:20.418Z",
+      "type": "message.posted",
+      "by": "p1",
+      "ref": "m-0001",
+      "data": {
+        "to": [
+          "p2",
+          "p3"
+        ],
+        "kind": "ask",
+        "thread": "review"
+      }
+    },
+    {
+      "id": "e-0003",
+      "seq": 3,
+      "at": "2026-12-29T14:25:23.631Z",
+      "type": "task.created",
+      "by": "p1",
+      "ref": "t-0001",
+      "data": {
+        "title": "撰写并维护最终 RELEASE-READINESS 报告"
+      }
+    },
+    {
+      "id": "e-0004",
+      "seq": 4,
+      "at": "2026-12-29T14:25:23.723Z",
+      "type": "task.claimed",
+      "by": "p1",
+      "ref": "t-0001"
+    },
+    {
+      "id": "e-0005",
+      "seq": 5,
+      "at": "2026-12-29T14:25:28.511Z",
+      "type": "message.posted",
+      "by": "p2",
+      "ref": "m-0002",
+      "data": {
+        "to": [
+          "p1",
+          "p3"
+        ],
+        "kind": "claim",
+        "thread": "review"
+      }
+    },
+    {
+      "id": "e-0006",
+      "seq": 6,
+      "at": "2026-12-29T14:25:29.293Z",
+      "type": "task.created",
+      "by": "p2",
+      "ref": "t-0002",
+      "data": {
+        "title": "独立核验：测试/演示/验证结果版本对齐"
+      }
+    },
+    {
+      "id": "e-0007",
+      "seq": 7,
+      "at": "2026-12-29T14:25:31.393Z",
+      "type": "message.acked",
+      "by": "p3",
+      "ref": "m-0001"
+    },
+    {
+      "id": "e-0008",
+      "seq": 8,
+      "at": "2026-12-29T14:25:31.549Z",
+      "type": "message.posted",
+      "by": "p3",
+      "ref": "m-0003",
+      "data": {
+        "to": [
+          "p1",
+          "p2"
+        ],
+        "kind": "claim",
+        "thread": "review"
+      }
+    },
+    {
+      "id": "e-0009",
+      "seq": 9,
+      "at": "2026-12-29T14:25:31.898Z",
+      "type": "task.claimed",
+      "by": "p2",
+      "ref": "t-0002"
+    },
+    {
+      "id": "e-0010",
+      "seq": 10,
+      "at": "2026-12-29T14:25:37.739Z",
+      "type": "message.posted",
+      "by": "p1",
+      "ref": "m-0004",
+      "data": {
+        "to": [
+          "p2",
+          "p3"
+        ],
+        "kind": "note",
+        "thread": "review"
+      }
+    },
+    {
+      "id": "e-0011",
+      "seq": 11,
+      "at": "2026-12-29T14:25:55.433Z",
+      "type": "message.acked",
+      "by": "p1",
+      "ref": "m-0002"
+    },
+    {
+      "id": "e-0012",
+      "seq": 12,
+      "at": "2026-12-29T14:25:55.528Z",
+      "type": "message.acked",
+      "by": "p1",
+      "ref": "m-0003"
+    },
+    {
+      "id": "e-0013",
+      "seq": 13,
+      "at": "2026-12-29T14:25:55.661Z",
+      "type": "message.posted",
+      "by": "p1",
+      "ref": "m-0005",
+      "data": {
+        "to": [
+          "p2",
+          "p3"
+        ],
+        "kind": "decision",
+        "thread": "review"
+      }
+    },
+    {
+      "id": "e-0014",
+      "seq": 14,
+      "at": "2026-12-29T14:26:09.693Z",
+      "type": "message.posted",
+      "by": "p2",
+      "ref": "m-0006",
+      "data": {
+        "to": [
+          "p1",
+          "p3"
+        ],
+        "kind": "note",
+        "thread": "review"
+      }
+    },
+    {
+      "id": "e-0015",
+      "seq": 15,
+      "at": "2026-12-29T14:26:10.561Z",
+      "type": "message.posted",
+      "by": "p3",
+      "ref": "m-0007",
+      "data": {
+        "to": [
+          "p1",
+          "p2"
+        ],
+        "kind": "note",
+        "thread": "review"
+      }
+    },
+    {
+      "id": "e-0016",
+      "seq": 16,
+      "at": "2026-12-29T14:26:14.358Z",
+      "type": "message.posted",
+      "by": "p3",
+      "ref": "m-0008",
+      "data": {
+        "to": [
+          "p1",
+          "p2"
+        ],
+        "kind": "note",
+        "thread": "review"
+      }
+    },
+    {
+      "id": "e-0017",
+      "seq": 17,
+      "at": "2026-12-29T14:26:15.320Z",
+      "type": "message.posted",
+      "by": "p1",
+      "ref": "m-0009",
+      "data": {
+        "to": [
+          "p2",
+          "p3"
+        ],
+        "kind": "note",
+        "thread": "review"
+      }
+    },
+    {
+      "id": "e-0018",
+      "seq": 18,
+      "at": "2026-12-29T14:26:23.421Z",
+      "type": "message.posted",
+      "by": "p1",
+      "ref": "m-0010",
+      "data": {
+        "to": [
+          "p2",
+          "p3"
+        ],
+        "kind": "ask",
+        "thread": "review"
+      }
+    },
+    {
+      "id": "e-0019",
+      "seq": 19,
+      "at": "2026-12-29T14:26:47.987Z",
+      "type": "message.posted",
+      "by": "p3",
+      "ref": "m-0011",
+      "data": {
+        "to": [
+          "p1",
+          "p2"
+        ],
+        "kind": "answer",
+        "thread": "review"
+      }
+    },
+    {
+      "id": "e-0020",
+      "seq": 20,
+      "at": "2026-12-29T14:26:53.856Z",
+      "type": "message.posted",
+      "by": "p2",
+      "ref": "m-0012",
+      "data": {
+        "to": [
+          "p1",
+          "p3"
+        ],
+        "kind": "note",
+        "thread": "review"
+      }
+    },
+    {
+      "id": "e-0021",
+      "seq": 21,
+      "at": "2026-12-29T14:27:11.379Z",
+      "type": "message.read",
+      "by": "p1",
+      "ref": "m-0011"
+    },
+    {
+      "id": "e-0022",
+      "seq": 22,
+      "at": "2026-12-29T14:27:11.489Z",
+      "type": "message.read",
+      "by": "p1",
+      "ref": "m-0012"
+    },
+    {
+      "id": "e-0023",
+      "seq": 23,
+      "at": "2026-12-29T14:27:39.542Z",
+      "type": "message.posted",
+      "by": "p1",
+      "ref": "m-0013",
+      "data": {
+        "to": [
+          "p2",
+          "p3"
+        ],
+        "kind": "decision",
+        "thread": "review"
+      }
+    },
+    {
+      "id": "e-0024",
+      "seq": 24,
+      "at": "2026-12-29T14:27:46.669Z",
+      "type": "message.posted",
+      "by": "p3",
+      "ref": "m-0014",
+      "data": {
+        "to": [
+          "p1",
+          "p2"
+        ],
+        "kind": "answer",
+        "thread": "review"
+      }
+    },
+    {
+      "id": "e-0025",
+      "seq": 25,
+      "at": "2026-12-29T14:28:50.396Z",
+      "type": "message.posted",
+      "by": "p3",
+      "ref": "m-0015",
+      "data": {
+        "to": [
+          "p1",
+          "p2"
+        ],
+        "kind": "answer",
+        "thread": "review"
+      }
+    },
+    {
+      "id": "e-0026",
+      "seq": 26,
+      "at": "2026-12-29T14:28:59.071Z",
+      "type": "message.posted",
+      "by": "p1",
+      "ref": "m-0016",
+      "data": {
+        "to": [
+          "p2",
+          "p3"
+        ],
+        "kind": "note",
+        "thread": "review"
+      }
+    },
+    {
+      "id": "e-0027",
+      "seq": 27,
+      "at": "2026-12-29T14:29:12.518Z",
+      "type": "message.posted",
+      "by": "p3",
+      "ref": "m-0017",
+      "data": {
+        "to": [
+          "p1"
+        ],
+        "kind": "ask",
+        "thread": "review"
+      }
+    },
+    {
+      "id": "e-0028",
+      "seq": 28,
+      "at": "2026-12-29T14:29:13.982Z",
+      "type": "message.posted",
+      "by": "p2",
+      "ref": "m-0018",
+      "data": {
+        "to": [
+          "p1",
+          "p3"
+        ],
+        "kind": "answer",
+        "thread": "review"
+      }
+    },
+    {
+      "id": "e-0029",
+      "seq": 29,
+      "at": "2026-12-29T14:29:30.256Z",
+      "type": "message.posted",
+      "by": "p2",
+      "ref": "m-0019",
+      "data": {
+        "to": [
+          "p1"
+        ],
+        "kind": "review",
+        "thread": "review"
+      }
+    },
+    {
+      "id": "e-0030",
+      "seq": 30,
+      "at": "2026-12-29T14:29:31.189Z",
+      "type": "task.completed",
+      "by": "p2",
+      "ref": "t-0002"
+    },
+    {
+      "id": "e-0031",
+      "seq": 31,
+      "at": "2026-12-29T14:29:33.410Z",
+      "type": "message.read",
+      "by": "p3",
+      "ref": "m-0016"
+    },
+    {
+      "id": "e-0032",
+      "seq": 32,
+      "at": "2026-12-29T14:29:33.500Z",
+      "type": "message.read",
+      "by": "p3",
+      "ref": "m-0018"
+    },
+    {
+      "id": "e-0033",
+      "seq": 33,
+      "at": "2026-12-29T14:29:33.606Z",
+      "type": "message.read",
+      "by": "p3",
+      "ref": "m-0019"
+    },
+    {
+      "id": "e-0034",
+      "seq": 34,
+      "at": "2026-12-29T14:29:40.983Z",
+      "type": "message.posted",
+      "by": "p3",
+      "ref": "m-0020",
+      "data": {
+        "to": [
+          "p1"
+        ],
+        "kind": "ask",
+        "thread": "review"
+      }
+    },
+    {
+      "id": "e-0035",
+      "seq": 35,
+      "at": "2026-12-29T14:29:45.953Z",
+      "type": "message.read",
+      "by": "p1",
+      "ref": "m-0019"
+    },
+    {
+      "id": "e-0036",
+      "seq": 36,
+      "at": "2026-12-29T14:29:46.095Z",
+      "type": "message.read",
+      "by": "p1",
+      "ref": "m-0020"
+    },
+    {
+      "id": "e-0037",
+      "seq": 37,
+      "at": "2026-12-29T14:30:16.250Z",
+      "type": "message.posted",
+      "by": "p1",
+      "ref": "m-0021",
+      "data": {
+        "to": [
+          "p2",
+          "p3"
+        ],
+        "kind": "review",
+        "thread": "review"
+      }
+    },
+    {
+      "id": "e-0038",
+      "seq": 38,
+      "at": "2026-12-29T14:30:25.104Z",
+      "type": "message.read",
+      "by": "p1",
+      "ref": "m-0021"
+    },
+    {
+      "id": "e-0039",
+      "seq": 39,
+      "at": "2026-12-29T14:30:27.050Z",
+      "type": "message.posted",
+      "by": "p3",
+      "ref": "m-0022",
+      "data": {
+        "to": [
+          "p1",
+          "p2"
+        ],
+        "kind": "review",
+        "thread": "review"
+      }
+    },
+    {
+      "id": "e-0040",
+      "seq": 40,
+      "at": "2026-12-29T14:30:36.955Z",
+      "type": "message.read",
+      "by": "p1",
+      "ref": "m-0022"
+    },
+    {
+      "id": "e-0041",
+      "seq": 41,
+      "at": "2026-12-29T14:30:57.182Z",
+      "type": "message.acked",
+      "by": "p2",
+      "ref": "m-0021"
+    },
+    {
+      "id": "e-0042",
+      "seq": 42,
+      "at": "2026-12-29T14:30:57.271Z",
+      "type": "message.posted",
+      "by": "p2",
+      "ref": "m-0023",
+      "data": {
+        "to": [
+          "p1",
+          "p3"
+        ],
+        "kind": "review",
+        "thread": "review"
+      }
+    },
+    {
+      "id": "e-0043",
+      "seq": 43,
+      "at": "2026-12-29T14:30:58.881Z",
+      "type": "message.read",
+      "by": "p3",
+      "ref": "m-0021"
+    },
+    {
+      "id": "e-0044",
+      "seq": 44,
+      "at": "2026-12-29T14:31:00.354Z",
+      "type": "message.posted",
+      "by": "p1",
+      "ref": "m-0024",
+      "data": {
+        "to": [
+          "p2",
+          "p3"
+        ],
+        "kind": "review",
+        "thread": "review"
+      }
+    },
+    {
+      "id": "e-0045",
+      "seq": 45,
+      "at": "2026-12-29T14:31:07.809Z",
+      "type": "message.acked",
+      "by": "p3",
+      "ref": "m-0021"
+    },
+    {
+      "id": "e-0046",
+      "seq": 46,
+      "at": "2026-12-29T14:31:10.604Z",
+      "type": "message.acked",
+      "by": "p2",
+      "ref": "m-0024"
+    },
+    {
+      "id": "e-0047",
+      "seq": 47,
+      "at": "2026-12-29T14:31:14.524Z",
+      "type": "message.read",
+      "by": "p1",
+      "ref": "m-0023"
+    },
+    {
+      "id": "e-0048",
+      "seq": 48,
+      "at": "2026-12-29T14:31:14.610Z",
+      "type": "message.read",
+      "by": "p1",
+      "ref": "m-0024"
+    },
+    {
+      "id": "e-0049",
+      "seq": 49,
+      "at": "2026-12-29T14:31:15.668Z",
+      "type": "message.read",
+      "by": "p3",
+      "ref": "m-0023"
+    },
+    {
+      "id": "e-0050",
+      "seq": 50,
+      "at": "2026-12-29T14:31:15.774Z",
+      "type": "message.read",
+      "by": "p3",
+      "ref": "m-0024"
+    },
+    {
+      "id": "e-0051",
+      "seq": 51,
+      "at": "2026-12-29T14:31:26.013Z",
+      "type": "message.acked",
+      "by": "p3",
+      "ref": "m-0024"
+    },
+    {
+      "id": "e-0052",
+      "seq": 52,
+      "at": "2026-12-29T14:31:32.962Z",
+      "type": "message.posted",
+      "by": "p1",
+      "ref": "m-0025",
+      "data": {
+        "to": [
+          "p2",
+          "p3"
+        ],
+        "kind": "status",
+        "thread": "review"
+      }
+    },
+    {
+      "id": "e-0053",
+      "seq": 53,
+      "at": "2026-12-29T14:31:33.052Z",
+      "type": "task.completed",
+      "by": "p1",
+      "ref": "t-0001"
+    }
+  ]
+}
